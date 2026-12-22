@@ -1,0 +1,5 @@
+path	word	speaker	split
+recordings/ray_vesi_01.wav	vesi	speaker01	train
+recordings/ray_pallo_01.wav	pallo	speaker01	train
+recordings/other_vesi_01.wav	vesi	speaker02	test
+recordings/other_pallo_01.wav	pallo	speaker02	test

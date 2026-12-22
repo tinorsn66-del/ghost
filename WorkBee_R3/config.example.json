@@ -1,0 +1,32 @@
+{
+  "providers": {
+    "chatgpt": {
+      "enabled": true,
+      "model": "",
+      "max_tokens": 4096
+    },
+    "gemini": {
+      "enabled": true,
+      "model": "",
+      "max_tokens": 4096
+    },
+    "grok": {
+      "enabled": true,
+      "model": "",
+      "max_tokens": 4096
+    }
+  },
+  "rounds": 2,
+  "max_calls": 12,
+  "timeout_seconds": 90,
+  "test_timeout_seconds": 60,
+  "container_image": "docker.io/library/python:3.12-slim",
+  "memory_mb": 768,
+  "cpus": 2,
+  "context_chars": 24000,
+  "local_role_models": {
+    "chatgpt": "",
+    "gemini": "",
+    "grok": ""
+  }
+}

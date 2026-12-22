@@ -7,3 +7,21 @@ Kokeissa seuraamme, miten hermosolujen aktiivisuus ja yhteyksien muutokset vaiku
 Tavoitteena on kehittää kielellistä kykyä verkon omassa oppimisprosessissa. Työ on kokeellista. Yksittäisessä tehtävässä onnistuminen ei vielä osoita, että opittu taito siirtyisi uuteen tilanteeseen.
 
 [Ghost-Mobile](https://github.com/tinorsn66-del/Ghost-Mobile) yhdistää Android-puhelimen tietokoneella toimivaan järjestelmään.
+
+## Kokeet ja lähdekoodi
+
+| Kansio | Mitä tutkitaan |
+| --- | --- |
+| [BN09 R14](BN09_R14/README_FI.md) | Tehtävien vaihtelu ilman verkon nollaamista |
+| [NC10 Mega](Ghost_NN_Integrated_1.1_NC10_Mega/README_NC10_MEGA.md) | Suuren verkon aktiivisuus ja neurokemia |
+| [Unified Core 1.7](Ghost_Unified_Core_1.7_Qwen) | Aiempi integrointikoe, johon sisältyy Qwen-liitäntä |
+| [Academy 06](Ghost_Academy_06_Mega500K) | Kielellinen harjoittelu |
+| [Neural Academy 2.12](Ghost_Neural_Academy_2.12) | Muisti ja unohtaminen |
+| [Merkitys 37](Ghost_Merkitys_37_R1) | Synapsien palautuminen |
+
+## Erilliset sivuprojektit
+
+- [Android AI Engine R24.3](Android_AI_Engine_R24_3) tutkii puhelimessa toimivaa käyttöliittymää ja hahmoa. Mukana on myös [R2-työkalut](Android_AI_Engine_R2).
+- [WorkBee R3](WorkBee_R3/README_R3_FI.md) on paikallinen työkalu ohjelmointitehtäviin ja projektihistorian hallintaan.
+
+Kansiot ovat erillisiä kehitysversioita. Osa kokeista edellyttää aiempia harjoitusaineistoja tai erikseen hankittavia malleja. Yksityisiä muistitietokantoja, laiteasetuksia, mallipainoja ja ajolokeja ei ole mukana. Alkuperäisten ohjeiden viittaukset tulostiedostoihin koskevat paikallisia ajoja.

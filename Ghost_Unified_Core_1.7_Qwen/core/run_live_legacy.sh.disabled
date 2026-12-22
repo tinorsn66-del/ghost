@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd -- "$(dirname -- "$0")"
+umask 077
+if [[ ! -x neural/ghost_nn_live || neural/ghost_nn_live.cpp -nt neural/ghost_nn_live ]]; then
+  g++ -O3 -std=c++17 -ffp-contract=off neural/ghost_nn_live.cpp -o neural/ghost_nn_live.tmp -lOpenCL
+  mv neural/ghost_nn_live.tmp neural/ghost_nn_live
+fi
+exec python3 -u ghost_recovery.py "$@"
