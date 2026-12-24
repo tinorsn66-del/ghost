@@ -1,0 +1,45 @@
+Atomic05 repeated measurements (median displayed ns/tick and all checksums)
+base 10 3 (32.12, {639375000})
+base 45 3 (32.6, {977499988})
+base 90 3 (33.69, {2155624119})
+event 10 3 (7.69, {639375000})
+event 45 3 (9.58, {977499988})
+event 90 3 (14.31, {2155624119})
+speed ratio 10 4.176853055916775
+speed ratio 45 3.4029227557411277
+speed ratio 90 2.3542976939203353
+R14 locked reference:
+('continuous_locked',) 46 / 132
+R15 successful parity rows: 288
+R15 factorial:
+('0', '0') 50 / 132
+('0', '1') 46 / 132
+('1', '0') 46 / 132
+('1', '1') 25 / 132
+R15 learning:
+('0',) 25 / 132
+('1',) 47 / 132
+('2',) 45 / 132
+('3',) 15 / 132
+('4',) 51 / 132
+('5',) 50 / 132
+R16 core:
+('1', '0') 48 / 132
+('1', '1') 48 / 132
+('2', '1') 49 / 132
+('3', '0') 47 / 132
+('3', '1') 50 / 132
+('4', '1') 25 / 132
+R16 live stratified:
+('5',) 51 / 132
+R16 timing:
+('0',) 25 / 132
+('1',) 23 / 132
+('2',) 26 / 132
+R16 inhibition:
+('6',) 25 / 132
+('7',) 17 / 132
+('8',) 29 / 132
+R16 C-Z new route counts:
+0 {'initial_zero': 45726, 'new_nonzero': 24682, 'abs_ge_001': 0, 'abs_ge_01': 0, 'abs_ge_1': 0}
+1 {'initial_zero': 45726, 'new_nonzero': 36848, 'abs_ge_001': 2577, 'abs_ge_01': 289, 'abs_ge_1': 1}

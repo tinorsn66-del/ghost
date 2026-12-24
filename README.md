@@ -25,3 +25,7 @@ Tavoitteena on kehittää kielellistä kykyä verkon omassa oppimisprosessissa. 
 - [WorkBee R3](WorkBee_R3/README_R3_FI.md) on paikallinen työkalu ohjelmointitehtäviin ja projektihistorian hallintaan.
 
 Kansiot ovat erillisiä kehitysversioita. Osa kokeista edellyttää aiempia harjoitusaineistoja tai erikseen hankittavia malleja. Yksityisiä muistitietokantoja, laiteasetuksia, mallipainoja ja ajolokeja ei ole mukana. Alkuperäisten ohjeiden viittaukset tulostiedostoihin koskevat paikallisia ajoja.
+
+## Open Research Archive R1 — tutkimusaineisto / research archive
+
+[Suomi / English: Open Research Archive R1](Open_Research_Archive_R1/README.md) kokoaa tietosuojatarkastetun teknisen tutkimusosajulkaisun varhaisista Ghost- ja Micro Ghost -versioista NSP–NSI-R1:een. Mukana on onnistuneita, epäonnistuneita ja keskeneräisiä kokeita, varmennettuja raakadataosajoukkoja, lähdekoodia ja tutkimusäänitteitä. Täydellisen paikallisen aineiston julkaisurajaukset ja tarkistamatta jääneet väitteet on dokumentoitu. No historical commit is rewritten and no license is changed.

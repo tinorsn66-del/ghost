@@ -1,0 +1,2 @@
+Ghost 2.0 Neural Core 0.2
+Logical hemisphere partition: blocks 0–3 left, 4–7 right. 1M neurons each. Existing graph, chemistry, checkpoint format and computation unchanged. Added per-hemisphere activity reports and consistency validation. No functional specialization or growth yet. Build bash build.sh in bc250-rusticl. run.py SOURCE --seconds 60; Rusticl radeonsi default. Uses separate checkpoint copy.

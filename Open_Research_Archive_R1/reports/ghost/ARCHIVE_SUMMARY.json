@@ -1,0 +1,19 @@
+{
+  "folder_roots": 299,
+  "archive_packages": 525,
+  "file_and_member_records": 91069,
+  "public_files": 828,
+  "public_bytes": 4400482,
+  "staged_projects": 62,
+  "all_archives_original_unpublished": true,
+  "archive_member_paths_read": 26867,
+  "archive_candidate_contents_scanned": 879,
+  "nested_archive_members_withheld": 344,
+  "archive_read_error_count": 0,
+  "archive_total_bytes": 1426402153,
+  "archive_uncompressed_members_bytes": 2177637331,
+  "initial_public_files": 828,
+  "initial_public_bytes": 4400482,
+  "final_public_files_excluding_checksum_manifest": 851,
+  "final_total_bytes_excluding_summary_and_checksum_manifest": 37465511
+}

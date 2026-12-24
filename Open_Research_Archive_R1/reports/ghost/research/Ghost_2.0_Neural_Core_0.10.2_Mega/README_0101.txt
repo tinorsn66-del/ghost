@@ -1,0 +1,3 @@
+Diagnostic follow-up to 0.10 (15/24, failed threshold). No changes to weights or dynamics.
+Readout is now right frontal/temporal, input remains left frontal/temporal. Same initial checkpoint for zero input and actual input. Absolute post-cue state is primary; no subtraction of pre-cue state. Fixed ridge readout and predeclared threshold; 40 train and 24 heldout per arm. 999 permutations. Success indicates delayed distal decodability only, not synaptic or semantic learning. One seed is exploratory; repeat independently before architecture decisions.
+Run bash build.sh then python distal_probe.py PATH_TO_0.9_FEEDBACK_CHECKPOINT . Requires numpy and at least 16 GiB free disk space. Two runs of 1280 cycles. No Qwen loaded.

@@ -1,0 +1,3 @@
+0.9: synchronous numerical closed loop, five rounds by default, 20 GPU steps per round.
+Run bash build.sh then python continuous.py SOURCE MODEL --rounds 5 in qwen-env.
+Both trials start from identical checkpoint; Qwen is loaded once on CPU and its internal context cleared before each inference. Control executes Qwen but sends zeros. Feedback sends bounded fixed random projection. Both save separate checkpoints. This does not train either network, establish semantics, or establish independent thought. GPU waits for Qwen; this is not asynchronous real-time fusion. Timeout 180 s per reply. Keep old checkpoint. Allow at least 16 GiB free disk space. CPU/GPU coexistence is untested; if OOM, stop and diagnose before retrying. Do not use prior run.py for this experiment.
