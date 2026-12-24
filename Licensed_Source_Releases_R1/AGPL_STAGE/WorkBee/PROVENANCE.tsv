@@ -1,0 +1,3 @@
+release_path	prior_reviewed_archive_relative_path	original_sha256	release_sha256	change
+bridge.py	WorkBee_MultiAgent_R1/bridge.py	cb8718d70319cf9099f24381c0931ccabab7e38f8aa691006434c8daff787808	04e84dc8e0a4275d36f93e0c619a11f4b4a698b804fc0b5b552965f69eae8efe	license header; fresh queue STOP; local/simulated modes only; external labels disabled; UI clarification
+test_bridge.py	WorkBee_MultiAgent_R1/test_bridge.py	0c4d5b8c2bbd28a0ad53990d2976adeac80213ad522d9beb51f5b582bf8c4ecd	b341ea9027c600145991ebdf4df20f840d32fdb7ca860cd6ff2e5251cf0b5199	license header; explicit temporary resume; generic third actor; test rejected external mode

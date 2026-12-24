@@ -1,0 +1,2 @@
+GCC 16.2.1 / host toolchain on Bazzite; all tests from staged copies.
+NATIVE_CPU_HEADERS_PASS two-region chemical field and readout; count.cpp and callosal_audit.cpp compile OK. Full GPU omitted (OpenCL dev headers absent).

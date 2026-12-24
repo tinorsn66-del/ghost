@@ -1,0 +1,2 @@
+GCC 16.2.1 / host toolchain on Bazzite; all tests from staged copies.
+ROUTES_PASS 1600000 signed-zero and subnorm-bit-patterns, invalid=4, last_offset=5499999989; cpu_full compiled; all 11 shaders validated; OpFDiv=0 each; Vulkan host linked with existing C macro redefinition warning (not changed, not a runtime verification).

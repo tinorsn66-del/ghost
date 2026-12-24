@@ -1,0 +1,2 @@
+GCC 16.2.1 / host toolchain on Bazzite; all tests from staged copies.
+GNCA_TRACE_OFF_SMOKE_PASS one neutral tick exact; CLI printed usage and exited 2. First build test adapter main macro collision resolved by generating separate temporary translation unit with final entry renamed; original GNCA source unmodified except license notice.

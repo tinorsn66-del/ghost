@@ -1,0 +1,8 @@
+test_external_import_blocked (test_gateway.GatewayTests.test_external_import_blocked) ... ok
+test_stop_locked (test_gateway.GatewayTests.test_stop_locked) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.012s
+
+OK
+{'classification': 'local synthetic cases only', 'STOP': 1, 'external_calls': 0, 'passed': 162, 'rounds': 558, 'fixture_databases': 18, 'wall_s': 0.9396067960187793, 'peak_rss_kib': 20388, 'plan_sha256': '0900ca1fe13b558c904b042abce05bb5c93839eca5ac22f893080df6f61a2fcc'}

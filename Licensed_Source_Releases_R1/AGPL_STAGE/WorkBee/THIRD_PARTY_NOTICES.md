@@ -1,0 +1,5 @@
+# Third-party notices / Kolmansien osapuolten huomautukset
+
+No third-party source is bundled; review found standard-library imports only. Python and SQLite are runtime dependencies, not distributed here. Python is distributed under the Python Software Foundation license (https://docs.python.org/3/license.html); upstream SQLite is public domain (https://www.sqlite.org/copyright.html). No ownership is claimed in either dependency. The AGPL license text is reproduced unmodified from the SPDX license-list-data AGPL-3.0-only licenseText field (https://github.com/spdx/license-list-data/blob/main/json/details/AGPL-3.0-only.json), copyright Free Software Foundation, Inc. as stated in the license text. LICENSE SHA-256: d8a6cc31abc16b6748c7a21f21611f5a1ec33f67d22ca23d7da1c19b95496bee.
+
+Tässä ei toimiteta kolmansien osapuolten lähdekoodia. Python ja SQLite ovat ajoympäristön riippuvuuksia, eivät mukana jaettavia komponentteja; niiden omat oikeudet ja lisenssiehdot eivät muutu. LICENSE on AGPLv3-teksti muuttamattomana SPDX:n ylläpitämästä lähteestä.

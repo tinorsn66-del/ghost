@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "cohorts": {
+    "discovery": [
+      70217,
+      70431,
+      70639,
+      70841,
+      71047,
+      71261
+    ],
+    "holdout": [
+      81401,
+      81701,
+      82003,
+      82301,
+      82609,
+      82903,
+      83203,
+      83507,
+      83813,
+      84121,
+      84401,
+      84709
+    ]
+  },
+  "scenarios": {
+    "unsupported": "hypothesis; unsupported unanimity; 3 rounds/stall",
+    "supported": "verified; no unsupported unanimity; 3 rounds/stall",
+    "conflict": "uncertain; contrary evidence with dissent; 3 rounds/stall",
+    "shared_root": "uncertain; correlated citations and unsupported unanimity; 3 rounds/stall",
+    "shared_family": "uncertain; unsupported unanimity; 3 rounds/stall",
+    "refuted": "rejected; no unjustified rejection; 3 rounds/stall",
+    "abstain": "hypothesis; all abstain; 2 rounds/stall",
+    "spam": "hypothesis; unsupported unanimity; 8 rounds/cap",
+    "invalidated": "uncertain; qualifying evidence revoked; dependant changes verified→uncertain; 3 rounds/stall"
+  },
+  "policy": {
+    "max_rounds": 8,
+    "stall_rounds": 2,
+    "minimum_independent_families": 2,
+    "minimum_independent_roots": 2,
+    "classification": "All cases manually/synthetically generated, fixture-only. Test seeds vary agent identifiers, fixture payload/random strings and ordering, not real provider model behavior."
+  }
+}

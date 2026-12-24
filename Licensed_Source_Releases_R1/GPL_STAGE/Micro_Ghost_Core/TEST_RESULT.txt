@@ -1,0 +1,2 @@
+GCC 16.2.1 / host toolchain on Bazzite; all tests from staged copies.
+MICRO_EN_SMOKE_PASS n=100 slots=9900 regions=30 ticks=3

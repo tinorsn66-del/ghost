@@ -1,0 +1,20 @@
+test_ui (test_bridge.HTTPTests.test_ui) ... ok
+test_concurrent_idempotency (test_bridge.QueueTests.test_concurrent_idempotency) ... ok
+test_extension (test_bridge.QueueTests.test_extension) ... ok
+test_hop_limit (test_bridge.QueueTests.test_hop_limit) ... ok
+test_invalid (test_bridge.QueueTests.test_invalid) ... ok
+test_public_release_no_live_mode (test_bridge.QueueTests.test_public_release_no_live_mode) ... ok
+test_repeat_loop (test_bridge.QueueTests.test_repeat_loop) ... ok
+test_replay_and_claim (test_bridge.QueueTests.test_replay_and_claim) ... ok
+test_roundtrip (test_bridge.QueueTests.test_roundtrip) ... ok
+test_stop_persistent (test_bridge.QueueTests.test_stop_persistent) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.152s
+
+OK
+{"stopped": true}
+Fresh CLI queue denies send under STOP
+{"stopped": false}
+{"stopped": true}
+CLI simulated roundtrip=2 records; STOP restored
