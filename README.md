@@ -29,3 +29,12 @@ Kansiot ovat erillisiä kehitysversioita. Osa kokeista edellyttää aiempia harj
 ## Open Research Archive R1 — tutkimusaineisto / research archive
 
 [Suomi / English: Open Research Archive R1](Open_Research_Archive_R1/README.md) kokoaa tietosuojatarkastetun teknisen tutkimusosajulkaisun varhaisista Ghost- ja Micro Ghost -versioista NSP–NSI-R1:een. Mukana on onnistuneita, epäonnistuneita ja keskeneräisiä kokeita, varmennettuja raakadataosajoukkoja, lähdekoodia ja tutkimusäänitteitä. Täydellisen paikallisen aineiston julkaisurajaukset ja tarkistamatta jääneet väitteet on dokumentoitu. No historical commit is rewritten and no license is changed.
+
+## Open Research Archive R2 — latest verified public research
+
+- [Archive R2: bilingual study index, architecture, provenance and reproducibility notes](Open_Research_Archive_R2/README.md).
+- [GPU-first R2 Full Tick: technical evidence and limitations (pinned revision)](https://github.com/tinorsn66-del/ghost/tree/94aa43e6d47bd7fd413f82944e4d7d3dfe80ff4f/Open_Research_Archive_R2/R2_FULL_TICK_UPDATE).
+
+The full-tick supplement records 32 byte-exact CPU–Vulkan comparison cases on the 100-neuron reference network, plus one system no-dispatch STOP sentinel. It preserves FP32 weights and eligibility and FP64 chemical accounting. This does not establish task STOP, general learning, large-network throughput or energy efficiency. The sources and selected numerical data are public; some original local fixtures are not distributed, so the package is not standalone. Larger-scale and continuous-dynamics validation are separate stages.
+
+Suomeksi: täydennys sisältää 32 bittitarkkaa CPU–Vulkan-vertailua sadan neuronin verkossa sekä yhden järjestelmän pysäytyskontrollin. Suuren verkon suorituskykyä ja energiatehokkuutta ei vielä osoiteta näillä kokeilla. Toistettavuuden rajaukset on kuvattu täydennyksen README-tiedostossa.
