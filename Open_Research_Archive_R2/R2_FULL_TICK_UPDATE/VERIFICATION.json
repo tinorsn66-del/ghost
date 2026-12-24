@@ -1,0 +1,308 @@
+{
+  "cases": 32,
+  "full_tick_v4_EN_cpu_gpu_restore_exact": 32,
+  "STOP_no_tick_full_buffer_and_checkpoint_exact": true,
+  "canonical_v4_bytes": 182114,
+  "EN_bytes": 73424,
+  "named_buffer_request_bytes": 599928,
+  "allocation_bytes": 599936,
+  "all_invalid_flags_zero": true,
+  "source_archive": {
+    "sha256": "6afadd2136af66799629f56d94f7aa02d8cf81bf7575486fe03cbf387bc3f359",
+    "size": 16395908,
+    "members": 441,
+    "crc": "PASS",
+    "reviewed_member_matches": 82
+  },
+  "results": [
+    {
+      "case": "r0-l0-i0",
+      "v4_exact": true,
+      "EN_exact": true,
+      "original_CPU_restore_exact": true,
+      "tick_before": 102300,
+      "tick_after": 102301,
+      "invalid": 0
+    },
+    {
+      "case": "r0-l0-i1",
+      "v4_exact": true,
+      "EN_exact": true,
+      "original_CPU_restore_exact": true,
+      "tick_before": 102300,
+      "tick_after": 102301,
+      "invalid": 0
+    },
+    {
+      "case": "r0-l1-i0",
+      "v4_exact": true,
+      "EN_exact": true,
+      "original_CPU_restore_exact": true,
+      "tick_before": 102300,
+      "tick_after": 102301,
+      "invalid": 0
+    },
+    {
+      "case": "r0-l1-i1",
+      "v4_exact": true,
+      "EN_exact": true,
+      "original_CPU_restore_exact": true,
+      "tick_before": 102300,
+      "tick_after": 102301,
+      "invalid": 0
+    },
+    {
+      "case": "r1-l0-i0",
+      "v4_exact": true,
+      "EN_exact": true,
+      "original_CPU_restore_exact": true,
+      "tick_before": 106696,
+      "tick_after": 106697,
+      "invalid": 0
+    },
+    {
+      "case": "r1-l0-i1",
+      "v4_exact": true,
+      "EN_exact": true,
+      "original_CPU_restore_exact": true,
+      "tick_before": 106696,
+      "tick_after": 106697,
+      "invalid": 0
+    },
+    {
+      "case": "r1-l1-i0",
+      "v4_exact": true,
+      "EN_exact": true,
+      "original_CPU_restore_exact": true,
+      "tick_before": 106696,
+      "tick_after": 106697,
+      "invalid": 0
+    },
+    {
+      "case": "r1-l1-i1",
+      "v4_exact": true,
+      "EN_exact": true,
+      "original_CPU_restore_exact": true,
+      "tick_before": 106696,
+      "tick_after": 106697,
+      "invalid": 0
+    },
+    {
+      "case": "r2-l0-i0",
+      "v4_exact": true,
+      "EN_exact": true,
+      "original_CPU_restore_exact": true,
+      "tick_before": 104744,
+      "tick_after": 104745,
+      "invalid": 0
+    },
+    {
+      "case": "r2-l0-i1",
+      "v4_exact": true,
+      "EN_exact": true,
+      "original_CPU_restore_exact": true,
+      "tick_before": 104744,
+      "tick_after": 104745,
+      "invalid": 0
+    },
+    {
+      "case": "r2-l1-i0",
+      "v4_exact": true,
+      "EN_exact": true,
+      "original_CPU_restore_exact": true,
+      "tick_before": 104744,
+      "tick_after": 104745,
+      "invalid": 0
+    },
+    {
+      "case": "r2-l1-i1",
+      "v4_exact": true,
+      "EN_exact": true,
+      "original_CPU_restore_exact": true,
+      "tick_before": 104744,
+      "tick_after": 104745,
+      "invalid": 0
+    },
+    {
+      "case": "r3-l0-i0",
+      "v4_exact": true,
+      "EN_exact": true,
+      "original_CPU_restore_exact": true,
+      "tick_before": 104004,
+      "tick_after": 104005,
+      "invalid": 0
+    },
+    {
+      "case": "r3-l0-i1",
+      "v4_exact": true,
+      "EN_exact": true,
+      "original_CPU_restore_exact": true,
+      "tick_before": 104004,
+      "tick_after": 104005,
+      "invalid": 0
+    },
+    {
+      "case": "r3-l1-i0",
+      "v4_exact": true,
+      "EN_exact": true,
+      "original_CPU_restore_exact": true,
+      "tick_before": 104004,
+      "tick_after": 104005,
+      "invalid": 0
+    },
+    {
+      "case": "r3-l1-i1",
+      "v4_exact": true,
+      "EN_exact": true,
+      "original_CPU_restore_exact": true,
+      "tick_before": 104004,
+      "tick_after": 104005,
+      "invalid": 0
+    },
+    {
+      "case": "r4-l0-i0",
+      "v4_exact": true,
+      "EN_exact": true,
+      "original_CPU_restore_exact": true,
+      "tick_before": 104860,
+      "tick_after": 104861,
+      "invalid": 0
+    },
+    {
+      "case": "r4-l0-i1",
+      "v4_exact": true,
+      "EN_exact": true,
+      "original_CPU_restore_exact": true,
+      "tick_before": 104860,
+      "tick_after": 104861,
+      "invalid": 0
+    },
+    {
+      "case": "r4-l1-i0",
+      "v4_exact": true,
+      "EN_exact": true,
+      "original_CPU_restore_exact": true,
+      "tick_before": 104860,
+      "tick_after": 104861,
+      "invalid": 0
+    },
+    {
+      "case": "r4-l1-i1",
+      "v4_exact": true,
+      "EN_exact": true,
+      "original_CPU_restore_exact": true,
+      "tick_before": 104860,
+      "tick_after": 104861,
+      "invalid": 0
+    },
+    {
+      "case": "r5-l0-i0",
+      "v4_exact": true,
+      "EN_exact": true,
+      "original_CPU_restore_exact": true,
+      "tick_before": 109164,
+      "tick_after": 109165,
+      "invalid": 0
+    },
+    {
+      "case": "r5-l0-i1",
+      "v4_exact": true,
+      "EN_exact": true,
+      "original_CPU_restore_exact": true,
+      "tick_before": 109164,
+      "tick_after": 109165,
+      "invalid": 0
+    },
+    {
+      "case": "r5-l1-i0",
+      "v4_exact": true,
+      "EN_exact": true,
+      "original_CPU_restore_exact": true,
+      "tick_before": 109164,
+      "tick_after": 109165,
+      "invalid": 0
+    },
+    {
+      "case": "r5-l1-i1",
+      "v4_exact": true,
+      "EN_exact": true,
+      "original_CPU_restore_exact": true,
+      "tick_before": 109164,
+      "tick_after": 109165,
+      "invalid": 0
+    },
+    {
+      "case": "r6-l0-i0",
+      "v4_exact": true,
+      "EN_exact": true,
+      "original_CPU_restore_exact": true,
+      "tick_before": 105916,
+      "tick_after": 105917,
+      "invalid": 0
+    },
+    {
+      "case": "r6-l0-i1",
+      "v4_exact": true,
+      "EN_exact": true,
+      "original_CPU_restore_exact": true,
+      "tick_before": 105916,
+      "tick_after": 105917,
+      "invalid": 0
+    },
+    {
+      "case": "r6-l1-i0",
+      "v4_exact": true,
+      "EN_exact": true,
+      "original_CPU_restore_exact": true,
+      "tick_before": 105916,
+      "tick_after": 105917,
+      "invalid": 0
+    },
+    {
+      "case": "r6-l1-i1",
+      "v4_exact": true,
+      "EN_exact": true,
+      "original_CPU_restore_exact": true,
+      "tick_before": 105916,
+      "tick_after": 105917,
+      "invalid": 0
+    },
+    {
+      "case": "r7-l0-i0",
+      "v4_exact": true,
+      "EN_exact": true,
+      "original_CPU_restore_exact": true,
+      "tick_before": 105352,
+      "tick_after": 105353,
+      "invalid": 0
+    },
+    {
+      "case": "r7-l0-i1",
+      "v4_exact": true,
+      "EN_exact": true,
+      "original_CPU_restore_exact": true,
+      "tick_before": 105352,
+      "tick_after": 105353,
+      "invalid": 0
+    },
+    {
+      "case": "r7-l1-i0",
+      "v4_exact": true,
+      "EN_exact": true,
+      "original_CPU_restore_exact": true,
+      "tick_before": 105352,
+      "tick_after": 105353,
+      "invalid": 0
+    },
+    {
+      "case": "r7-l1-i1",
+      "v4_exact": true,
+      "EN_exact": true,
+      "original_CPU_restore_exact": true,
+      "tick_before": 105352,
+      "tick_after": 105353,
+      "invalid": 0
+    }
+  ],
+  "scope": "existing data bytewise verification only; binary states withheld; no new run"
+}

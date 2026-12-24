@@ -1,0 +1,4 @@
+device=AMD BC-250 (RADV GFX1013)
+requested=599928 allocation=599936 memoryType=3 heap=1 flags=0x7
+dispatch_wait_ns=7252219
+VK_COMPLETE
