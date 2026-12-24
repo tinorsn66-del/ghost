@@ -1,0 +1,100 @@
+{
+  "native_gpu_full_exact": true,
+  "previous_prefix": {
+    "ticks": 1000,
+    "spikes": 14000,
+    "last256_spikes": 3584,
+    "gpu_mean_us": 7081.491342,
+    "cpu_mean_us": 119.47174199999999,
+    "compare_mean_us": 7006.732574
+  },
+  "continued": {
+    "ticks": 99000,
+    "spikes": 1379691,
+    "last256_spikes": 3437,
+    "gpu_mean_us": 7071.914434969697,
+    "cpu_mean_us": 110.43388564646465,
+    "compare_mean_us": 6838.248890575757
+  },
+  "total": {
+    "ticks": 100000,
+    "spikes": 1393691,
+    "last256_spikes": 3437,
+    "gpu_mean_us": 7072.010204040001,
+    "cpu_mean_us": 110.52426421,
+    "compare_mean_us": 6839.93372741
+  },
+  "resource_samples": 990,
+  "min_available_kib": 4766116,
+  "min_swap_free_percent": 53.14350540875166,
+  "max_gpu_mC": 47000,
+  "max_cpu_mC": 47125,
+  "swapout_delta_sum": 0,
+  "min_disk_free_B": 539632844800,
+  "maxrss_kib": 40728,
+  "checkpoint_pairs": [
+    {
+      "ordinal": 10000,
+      "canonical_sha256": "ef9bcb8a9f95e2fdfb6619b22cee6f194ae4280d756ae08da661a18a580c2833",
+      "EN_sha256": "eb57e5590ff2cc94a5f87cc85a432decb6c04564535e1727e96ecb02816e1937",
+      "raw_gpu_sha256": "53f8176efe12a8e689dd0c5b3dfe3e0cccf9b9079625be078272c79ee2b37c34"
+    },
+    {
+      "ordinal": 20000,
+      "canonical_sha256": "ccd1f23d89f2a444d5adf01579485efb2c247e4d91fb7fd5238a8463a3a055f3",
+      "EN_sha256": "c6153e3bdc5b4c660962c8c0c7be4a35f5d45bc566ecfe685b45c0b700fca408",
+      "raw_gpu_sha256": "27b07800674c52d95b454fe1945fa6d59c4542f0ecc42a0c7d333d6e2d775a5e"
+    },
+    {
+      "ordinal": 30000,
+      "canonical_sha256": "39f56718e29f1ef9ffc2b0dec51a3c3cdc4d6922fba6553ca60ba6a6e621837f",
+      "EN_sha256": "5ced9ede1c1899704f7b0e16427167043b5188ce0bc609820e89152a364e74ad",
+      "raw_gpu_sha256": "37ac10f0b999a6a1c2be07e25e77cec8f407daf6bf1985b4113fb87ba1ad4a30"
+    },
+    {
+      "ordinal": 40000,
+      "canonical_sha256": "fc916101a9a32e34c01cd5f53fd51371e3758517a523a94cd9fdd757e6fd187f",
+      "EN_sha256": "f54b4adfe53ebb860b04210914075ba4b58f39da1cb893a46af530d4becb44d3",
+      "raw_gpu_sha256": "f801b1f7da85eddcd7301e465ef1b3c093a3c24cab2b268d8e4a13528326742c"
+    },
+    {
+      "ordinal": 50000,
+      "canonical_sha256": "af7f6e3a9f9a98ecc02f9793219c094b109f629fff049480f132a6872ada5f14",
+      "EN_sha256": "22d597dca1e685ff574bb074061c81edaddd166fe86f45906c1d224417436211",
+      "raw_gpu_sha256": "40661fd9ee5a902a72016fb3b463d16936ec06b6377359dd46c8b87ffd4093ce"
+    },
+    {
+      "ordinal": 60000,
+      "canonical_sha256": "9a265ffc107107a5729da7aaf45745ee13bfbce89f4ece765596e77828d8e055",
+      "EN_sha256": "1a052864b7377ba009c86d9d0b65f4a8ef52b471c59ba82fc43ff688e9c1ec8c",
+      "raw_gpu_sha256": "6c28fe04cff2464ea82ca3f81fcd59fa1cc672d8d8256613484ffdf6cce46d5e"
+    },
+    {
+      "ordinal": 70000,
+      "canonical_sha256": "9417b4d0aff76993b4d8999431c66fa0fe412a08c65d8b7b82ab1f3895d6d35a",
+      "EN_sha256": "f5a96579025b2aa516143c412c951dbea58aed64158dc3f461f066b76c6ab9f3",
+      "raw_gpu_sha256": "0f69274ef97950419605ab36aa6098ac4dd35d9694296c6fb317992e90cb69bf"
+    },
+    {
+      "ordinal": 80000,
+      "canonical_sha256": "83a1e5410f9e228e469b75ba2cc0271d8686175947f92194dc6fbbce1b816df5",
+      "EN_sha256": "5c1667efb425ca0e834c5f42ca3a9376e4a52812fe20592d548c96e8c944ad01",
+      "raw_gpu_sha256": "4afd8c501f95b63927c155a6ec7f642091783f2bf016728b8b4a5f46586def16"
+    },
+    {
+      "ordinal": 90000,
+      "canonical_sha256": "7cecd223e5e34d0af7330f0beafdfa6905b26a2dc65a3116ea8d4afdd745a289",
+      "EN_sha256": "200bfbcc48a090828c63adb0c72762810264626b317106d8916a9390a1f8d7ed",
+      "raw_gpu_sha256": "daf190a98ffc59f298a1011d6a233ea697373fecbcc1aa1efcd4cd50c7af3a6d"
+    },
+    {
+      "ordinal": 100000,
+      "canonical_sha256": "0c1093faf2ca76163fabc62e7c3ceb527e70277cb614bd545c463ccf3df8cfc4",
+      "EN_sha256": "0a74f7028bc624267499024f4969dd70e8f2e5d90ebf1558272d1e7c4941bba8",
+      "raw_gpu_sha256": "b5d9ecf4316d083f852030f92538e209918c2ec322a9e35ef5459fc84ee3f8c7"
+    }
+  ],
+  "first_clock": 102301,
+  "last_clock": 202300,
+  "start_state_confirmed_against_prior": true
+}

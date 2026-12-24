@@ -1,0 +1,37 @@
+[
+  {
+    "file": "r0-l0-ticks.csv",
+    "entries": 1000,
+    "bytes": 88968,
+    "sha256": "9951550570bda02bd19e6d0e8f7291e5a08236d7a74ddbc6933c8bed12b7083a",
+    "public": "all rows, split into 250-row CSV files"
+  },
+  {
+    "file": "r0-l1-ticks.csv",
+    "entries": 1000,
+    "bytes": 89968,
+    "sha256": "cc6ff0864db05838e0c77439cfb7a9be5b73fb5c880b7f643f3bd4498be5ed69",
+    "public": "all rows, split into 250-row CSV files"
+  },
+  {
+    "file": "r2-l0-ticks.csv",
+    "entries": 1000,
+    "bytes": 87968,
+    "sha256": "96928ea7eeea9ca841bb5f7aa422bbfa4d3e5e4f4fe1744f190b1310173837f4",
+    "public": "all rows, split into 250-row CSV files"
+  },
+  {
+    "file": "r2-l1-ticks.csv",
+    "entries": 1000,
+    "bytes": 88956,
+    "sha256": "5074463671f6ec106a1aea89b6318ecd546ae98553f0a812ace7856a7a5b1909",
+    "public": "all rows, split into 250-row CSV files"
+  },
+  {
+    "file": "r0-l1-long-ticks.csv",
+    "entries": 99000,
+    "bytes": 9097735,
+    "sha256": "bf345039a0b19f542097a9a445148fdd2b8330e0f060c850cff0a20c83169599",
+    "public": "1000-tick block aggregates plus first and every 1000th row; full 99,000-row file held locally, not distributed"
+  }
+]

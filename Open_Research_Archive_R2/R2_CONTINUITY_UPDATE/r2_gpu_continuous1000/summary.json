@@ -1,0 +1,35 @@
+{
+  "r0-l0": {
+    "ticks": 1000,
+    "spikes": 14000,
+    "last256": 3584,
+    "cpu_mean_us": 58.939172,
+    "gpu_mean_us": 7040.433731,
+    "comparator_mean_us": 7111.765002
+  },
+  "r0-l1": {
+    "ticks": 1000,
+    "spikes": 14000,
+    "last256": 3584,
+    "cpu_mean_us": 119.47174199999999,
+    "gpu_mean_us": 7081.491342,
+    "comparator_mean_us": 7006.732574
+  },
+  "r2-l0": {
+    "ticks": 1000,
+    "spikes": 0,
+    "last256": 0,
+    "cpu_mean_us": 51.660449,
+    "gpu_mean_us": 6612.067201000001,
+    "comparator_mean_us": 6823.469016
+  },
+  "r2-l1": {
+    "ticks": 1000,
+    "spikes": 0,
+    "last256": 0,
+    "cpu_mean_us": 103.04127199999999,
+    "gpu_mean_us": 6649.402882,
+    "comparator_mean_us": 6832.777178
+  },
+  "restored_exact_64": true
+}
