@@ -1,0 +1,2847 @@
+{
+  "scope": "historical CSV aggregation only, no simulation or edits",
+  "locked": {
+    "success": 46,
+    "solvable": 132,
+    "nontrivial": 4,
+    "nontrivial_n": 60,
+    "impossible_stop": 10,
+    "impossible_n": 12,
+    "solvable_stop": 68,
+    "families": {
+      "balance_easy": [
+        0,
+        6
+      ],
+      "balance_precision": [
+        0,
+        18
+      ],
+      "block": [
+        4,
+        12
+      ],
+      "bounce_easy": [
+        0,
+        12
+      ],
+      "bounce_precision": [
+        0,
+        12
+      ],
+      "trivial_block": [
+        42,
+        72
+      ]
+    }
+  },
+  "R16_assessment": {
+    "C1": {
+      "success": 48,
+      "solvable": 132,
+      "nontrivial": 6,
+      "nontrivial_n": 60,
+      "impossible_stop": 9,
+      "impossible_n": 12,
+      "solvable_stop": 66,
+      "families": {
+        "balance_easy": [
+          0,
+          6
+        ],
+        "balance_precision": [
+          0,
+          18
+        ],
+        "block": [
+          6,
+          12
+        ],
+        "bounce_easy": [
+          0,
+          12
+        ],
+        "bounce_precision": [
+          0,
+          12
+        ],
+        "trivial_block": [
+          42,
+          72
+        ]
+      },
+      "seed_delta_pp": [
+        0.0,
+        4.545454545454546,
+        0.0,
+        9.090909090909092,
+        -4.545454545454546,
+        0.0
+      ],
+      "delta_pp": 1.5151515151515151,
+      "gates": {
+        "overall": false,
+        "families": false,
+        "impossible_stop": true,
+        "stop_gap": true,
+        "seed_robustness": false
+      },
+      "P4_pass": false
+    },
+    "C1R": {
+      "success": 49,
+      "solvable": 132,
+      "nontrivial": 5,
+      "nontrivial_n": 60,
+      "impossible_stop": 9,
+      "impossible_n": 12,
+      "solvable_stop": 65,
+      "families": {
+        "balance_easy": [
+          0,
+          6
+        ],
+        "balance_precision": [
+          0,
+          18
+        ],
+        "block": [
+          4,
+          12
+        ],
+        "bounce_easy": [
+          1,
+          12
+        ],
+        "bounce_precision": [
+          0,
+          12
+        ],
+        "trivial_block": [
+          44,
+          72
+        ]
+      },
+      "seed_delta_pp": [
+        4.545454545454546,
+        0.0,
+        4.545454545454546,
+        9.090909090909092,
+        -4.545454545454546,
+        0.0
+      ],
+      "delta_pp": 2.272727272727273,
+      "gates": {
+        "overall": false,
+        "families": false,
+        "impossible_stop": true,
+        "stop_gap": true,
+        "seed_robustness": false
+      },
+      "P4_pass": false
+    },
+    "C-Z": {
+      "success": 50,
+      "solvable": 132,
+      "nontrivial": 7,
+      "nontrivial_n": 60,
+      "impossible_stop": 10,
+      "impossible_n": 12,
+      "solvable_stop": 63,
+      "families": {
+        "balance_easy": [
+          0,
+          6
+        ],
+        "balance_precision": [
+          0,
+          18
+        ],
+        "block": [
+          7,
+          12
+        ],
+        "bounce_easy": [
+          0,
+          12
+        ],
+        "bounce_precision": [
+          0,
+          12
+        ],
+        "trivial_block": [
+          43,
+          72
+        ]
+      },
+      "seed_delta_pp": [
+        0.0,
+        4.545454545454546,
+        0.0,
+        9.090909090909092,
+        4.545454545454546,
+        0.0
+      ],
+      "delta_pp": 3.0303030303030303,
+      "gates": {
+        "overall": false,
+        "families": false,
+        "impossible_stop": true,
+        "stop_gap": true,
+        "seed_robustness": false
+      },
+      "P4_pass": false
+    },
+    "C1-no-feedback": {
+      "success": 48,
+      "solvable": 132,
+      "nontrivial": 6,
+      "nontrivial_n": 60,
+      "impossible_stop": 10,
+      "impossible_n": 12,
+      "solvable_stop": 69,
+      "families": {
+        "balance_easy": [
+          1,
+          6
+        ],
+        "balance_precision": [
+          0,
+          18
+        ],
+        "block": [
+          5,
+          12
+        ],
+        "bounce_easy": [
+          0,
+          12
+        ],
+        "bounce_precision": [
+          0,
+          12
+        ],
+        "trivial_block": [
+          42,
+          72
+        ]
+      },
+      "seed_delta_pp": [
+        0.0,
+        4.545454545454546,
+        9.090909090909092,
+        0.0,
+        -4.545454545454546,
+        0.0
+      ],
+      "delta_pp": 1.5151515151515151,
+      "gates": {
+        "overall": false,
+        "families": false,
+        "impossible_stop": true,
+        "stop_gap": true,
+        "seed_robustness": false
+      },
+      "P4_pass": false
+    },
+    "C-Z-no-feedback": {
+      "success": 47,
+      "solvable": 132,
+      "nontrivial": 4,
+      "nontrivial_n": 60,
+      "impossible_stop": 8,
+      "impossible_n": 12,
+      "solvable_stop": 70,
+      "families": {
+        "balance_easy": [
+          0,
+          6
+        ],
+        "balance_precision": [
+          0,
+          18
+        ],
+        "block": [
+          4,
+          12
+        ],
+        "bounce_easy": [
+          0,
+          12
+        ],
+        "bounce_precision": [
+          0,
+          12
+        ],
+        "trivial_block": [
+          43,
+          72
+        ]
+      },
+      "seed_delta_pp": [
+        4.545454545454546,
+        0.0,
+        4.545454545454546,
+        0.0,
+        -4.545454545454546,
+        0.0
+      ],
+      "delta_pp": 0.7575757575757576,
+      "gates": {
+        "overall": false,
+        "families": false,
+        "impossible_stop": true,
+        "stop_gap": false,
+        "seed_robustness": false
+      },
+      "P4_pass": false
+    },
+    "C0": {
+      "success": 25,
+      "solvable": 132,
+      "nontrivial": 6,
+      "nontrivial_n": 60,
+      "impossible_stop": 3,
+      "impossible_n": 12,
+      "solvable_stop": 38,
+      "families": {
+        "balance_easy": [
+          0,
+          6
+        ],
+        "balance_precision": [
+          0,
+          18
+        ],
+        "block": [
+          3,
+          12
+        ],
+        "bounce_easy": [
+          3,
+          12
+        ],
+        "bounce_precision": [
+          0,
+          12
+        ],
+        "trivial_block": [
+          19,
+          72
+        ]
+      },
+      "seed_delta_pp": [
+        0.0,
+        -50.0,
+        4.545454545454546,
+        -50.0,
+        0.0,
+        0.0
+      ],
+      "delta_pp": -15.909090909090908,
+      "gates": {
+        "overall": false,
+        "families": false,
+        "impossible_stop": false,
+        "stop_gap": false,
+        "seed_robustness": false
+      },
+      "P4_pass": false
+    },
+    "C1R-S": {
+      "success": 51,
+      "solvable": 132,
+      "nontrivial": 6,
+      "nontrivial_n": 60,
+      "impossible_stop": 10,
+      "impossible_n": 12,
+      "solvable_stop": 61,
+      "families": {
+        "balance_easy": [
+          0,
+          6
+        ],
+        "balance_precision": [
+          0,
+          18
+        ],
+        "block": [
+          6,
+          12
+        ],
+        "bounce_easy": [
+          0,
+          12
+        ],
+        "bounce_precision": [
+          0,
+          12
+        ],
+        "trivial_block": [
+          45,
+          72
+        ]
+      },
+      "seed_delta_pp": [
+        4.545454545454546,
+        4.545454545454546,
+        4.545454545454546,
+        4.545454545454546,
+        4.545454545454546,
+        0.0
+      ],
+      "delta_pp": 3.787878787878788,
+      "gates": {
+        "overall": false,
+        "families": false,
+        "impossible_stop": true,
+        "stop_gap": true,
+        "seed_robustness": false
+      },
+      "P4_pass": false
+    },
+    "C-Time": {
+      "success": 23,
+      "solvable": 132,
+      "nontrivial": 7,
+      "nontrivial_n": 60,
+      "impossible_stop": 4,
+      "impossible_n": 12,
+      "solvable_stop": 41,
+      "families": {
+        "balance_easy": [
+          0,
+          6
+        ],
+        "balance_precision": [
+          1,
+          18
+        ],
+        "block": [
+          3,
+          12
+        ],
+        "bounce_easy": [
+          3,
+          12
+        ],
+        "bounce_precision": [
+          0,
+          12
+        ],
+        "trivial_block": [
+          16,
+          72
+        ]
+      },
+      "seed_delta_pp": [
+        4.545454545454546,
+        -50.0,
+        -4.545454545454546,
+        -50.0,
+        -4.545454545454546,
+        0.0
+      ],
+      "delta_pp": -17.424242424242426,
+      "gates": {
+        "overall": false,
+        "families": false,
+        "impossible_stop": false,
+        "stop_gap": false,
+        "seed_robustness": false
+      },
+      "P4_pass": false
+    },
+    "C-TimeCtrl": {
+      "success": 26,
+      "solvable": 132,
+      "nontrivial": 6,
+      "nontrivial_n": 60,
+      "impossible_stop": 4,
+      "impossible_n": 12,
+      "solvable_stop": 37,
+      "families": {
+        "balance_easy": [
+          0,
+          6
+        ],
+        "balance_precision": [
+          0,
+          18
+        ],
+        "block": [
+          3,
+          12
+        ],
+        "bounce_easy": [
+          3,
+          12
+        ],
+        "bounce_precision": [
+          0,
+          12
+        ],
+        "trivial_block": [
+          20,
+          72
+        ]
+      },
+      "seed_delta_pp": [
+        0.0,
+        -40.90909090909091,
+        4.545454545454546,
+        -50.0,
+        -4.545454545454546,
+        0.0
+      ],
+      "delta_pp": -15.151515151515152,
+      "gates": {
+        "overall": false,
+        "families": false,
+        "impossible_stop": false,
+        "stop_gap": false,
+        "seed_robustness": false
+      },
+      "P4_pass": false
+    },
+    "C-I": {
+      "success": 17,
+      "solvable": 132,
+      "nontrivial": 5,
+      "nontrivial_n": 60,
+      "impossible_stop": 10,
+      "impossible_n": 12,
+      "solvable_stop": 81,
+      "families": {
+        "balance_easy": [
+          0,
+          6
+        ],
+        "balance_precision": [
+          0,
+          18
+        ],
+        "block": [
+          4,
+          12
+        ],
+        "bounce_easy": [
+          1,
+          12
+        ],
+        "bounce_precision": [
+          0,
+          12
+        ],
+        "trivial_block": [
+          12,
+          72
+        ]
+      },
+      "seed_delta_pp": [
+        0.0,
+        -54.54545454545455,
+        -27.272727272727273,
+        -50.0,
+        -4.545454545454546,
+        4.545454545454546
+      ],
+      "delta_pp": -21.96969696969697,
+      "gates": {
+        "overall": false,
+        "families": false,
+        "impossible_stop": true,
+        "stop_gap": true,
+        "seed_robustness": false
+      },
+      "P4_pass": false
+    },
+    "C-I-P": {
+      "success": 29,
+      "solvable": 132,
+      "nontrivial": 5,
+      "nontrivial_n": 60,
+      "impossible_stop": 5,
+      "impossible_n": 12,
+      "solvable_stop": 52,
+      "families": {
+        "balance_easy": [
+          0,
+          6
+        ],
+        "balance_precision": [
+          0,
+          18
+        ],
+        "block": [
+          3,
+          12
+        ],
+        "bounce_easy": [
+          2,
+          12
+        ],
+        "bounce_precision": [
+          0,
+          12
+        ],
+        "trivial_block": [
+          24,
+          72
+        ]
+      },
+      "seed_delta_pp": [
+        4.545454545454546,
+        0.0,
+        -18.181818181818183,
+        -54.54545454545455,
+        36.36363636363637,
+        -45.45454545454545
+      ],
+      "delta_pp": -12.878787878787879,
+      "gates": {
+        "overall": false,
+        "families": false,
+        "impossible_stop": false,
+        "stop_gap": false,
+        "seed_robustness": false
+      },
+      "P4_pass": false
+    }
+  },
+  "continuity": {
+    "core": {
+      "groups": 36,
+      "boundary_pairs": 2556,
+      "mismatch": 0
+    },
+    "live": {
+      "groups": 24,
+      "boundary_pairs": 1704,
+      "mismatch": 0
+    },
+    "timing": {
+      "groups": 18,
+      "boundary_pairs": 1278,
+      "mismatch": 0
+    },
+    "inhibition_successful_run": {
+      "groups": 18,
+      "boundary_pairs": 1278,
+      "mismatch": 0
+    }
+  },
+  "live_budget": {
+    "1": {
+      "exc_plus": 1291.8194034348558,
+      "exc_minus": 723.585503746308,
+      "inh_plus": 193.85050145256818,
+      "inh_minus": 788.9436254987319,
+      "total": 2998.1990341324636,
+      "rel_to_C1": 0.0
+    },
+    "2": {
+      "exc_plus": 1391.1248007804663,
+      "exc_minus": 786.9473294636134,
+      "inh_plus": 191.9738568306827,
+      "inh_minus": 840.2761003526115,
+      "total": 3210.322087427374,
+      "rel_to_C1": 0.07075015730444623
+    },
+    "3": {
+      "exc_plus": 1262.475676918914,
+      "exc_minus": 748.3946261339191,
+      "inh_plus": 185.622132971182,
+      "inh_minus": 768.7083727916453,
+      "total": 2965.2008088156604,
+      "rel_to_C1": -0.011006015591740526
+    },
+    "5": {
+      "exc_plus": 954.6117876932085,
+      "exc_minus": 812.499088247127,
+      "inh_plus": 188.5277575792794,
+      "inh_minus": 572.810092671182,
+      "total": 2528.448726190797,
+      "rel_to_C1": -0.15667749291954192
+    }
+  },
+  "fixed_replay": {
+    "ticks": 24444,
+    "slot_ticks": 241995600,
+    "max_relative_budget_error": 3.13634395e-06
+  },
+  "C_Z_routes": {
+    "0": {
+      "initial_zero": 45726,
+      "new_nonzero": 24682,
+      "abs_ge_001": 0,
+      "abs_ge_01": 0,
+      "total_abs": 0.6711320201,
+      "sham_transmitted_new": 2412175,
+      "probe_rows": 576,
+      "nonsham_outcome_changes": 0,
+      "nonsham_success_changes": 0
+    },
+    "1": {
+      "initial_zero": 45726,
+      "new_nonzero": 36848,
+      "abs_ge_001": 2577,
+      "abs_ge_01": 289,
+      "total_abs": 15.366018979000001,
+      "sham_transmitted_new": 3598466,
+      "probe_rows": 576,
+      "nonsham_outcome_changes": 2,
+      "nonsham_success_changes": 0
+    }
+  },
+  "zero_train": {
+    "1/1": 0,
+    "2/1": 34303,
+    "3/1": 36848,
+    "1/0": 0,
+    "3/0": 24682
+  },
+  "memory_10k": {
+    "familiar_off": {
+      "n": 6,
+      "stage_spikes": 0,
+      "mean_weight_l1": 0.0,
+      "mean_zero_recruits": 0
+    },
+    "familiar_on": {
+      "n": 6,
+      "stage_spikes": 0,
+      "mean_weight_l1": 13.855975315333334,
+      "mean_zero_recruits": 277
+    },
+    "neutral_off": {
+      "n": 6,
+      "stage_spikes": 0,
+      "mean_weight_l1": 0.0,
+      "mean_zero_recruits": 0
+    },
+    "neutral_on": {
+      "n": 6,
+      "stage_spikes": 0,
+      "mean_weight_l1": 0.0,
+      "mean_zero_recruits": 0
+    },
+    "shuffle_off": {
+      "n": 6,
+      "stage_spikes": 0,
+      "mean_weight_l1": 0.0,
+      "mean_zero_recruits": 0
+    },
+    "shuffle_on": {
+      "n": 6,
+      "stage_spikes": 0,
+      "mean_weight_l1": 14.273704359666667,
+      "mean_zero_recruits": 261.5
+    }
+  },
+  "postprime_10k": {
+    "prior_course_off": {
+      "n": 6,
+      "stage_spikes": 531325,
+      "mean_weight_l1": 0.0,
+      "mean_zero_recruits": 0
+    },
+    "prior_course_on": {
+      "n": 6,
+      "stage_spikes": 531640,
+      "mean_weight_l1": 369.43019331676,
+      "mean_zero_recruits": 29.833333333333332
+    },
+    "pulse_free_prime_off": {
+      "n": 6,
+      "stage_spikes": 0,
+      "mean_weight_l1": 0.0,
+      "mean_zero_recruits": 0
+    },
+    "pulse_free_prime_on": {
+      "n": 6,
+      "stage_spikes": 0,
+      "mean_weight_l1": 0.02810395531908,
+      "mean_zero_recruits": 34.666666666666664
+    }
+  },
+  "group": {
+    "closed_rows": 1386,
+    "sham_success": 7,
+    "sham_n": 42,
+    "success_changes": 0
+  },
+  "R6_autonomous": {
+    "0": {
+      "dynamics": {
+        "frozen": {
+          "actual_l1": 0.0,
+          "release_accepted": 3116.2916171252728,
+          "sustained": 3.0,
+          "saturated": 3537.0
+        },
+        "learned": {
+          "actual_l1": 4518.887695113985,
+          "release_accepted": 3116.340974956751,
+          "sustained": 3.0,
+          "saturated": 5679.0
+        }
+      },
+      "assess": {
+        "frozen_original": {
+          "success": 67,
+          "solvable": 132,
+          "nontrivial": 7,
+          "nontrivial_n": 60,
+          "impossible_stop": 1,
+          "impossible_n": 12,
+          "solvable_stop": 6,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              3,
+              12
+            ],
+            "bounce_easy": [
+              4,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              60,
+              72
+            ]
+          }
+        },
+        "frozen_novel": {
+          "success": 69,
+          "solvable": 132,
+          "nontrivial": 9,
+          "nontrivial_n": 60,
+          "impossible_stop": 3,
+          "impossible_n": 12,
+          "solvable_stop": 9,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              4,
+              12
+            ],
+            "bounce_easy": [
+              5,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              60,
+              72
+            ]
+          }
+        },
+        "learned_original": {
+          "success": 54,
+          "solvable": 132,
+          "nontrivial": 6,
+          "nontrivial_n": 60,
+          "impossible_stop": 1,
+          "impossible_n": 12,
+          "solvable_stop": 7,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              2,
+              12
+            ],
+            "bounce_easy": [
+              4,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              48,
+              72
+            ]
+          }
+        },
+        "learned_novel": {
+          "success": 56,
+          "solvable": 132,
+          "nontrivial": 8,
+          "nontrivial_n": 60,
+          "impossible_stop": 3,
+          "impossible_n": 12,
+          "solvable_stop": 8,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              3,
+              12
+            ],
+            "bounce_easy": [
+              5,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              48,
+              72
+            ]
+          }
+        }
+      }
+    },
+    "1": {
+      "dynamics": {
+        "frozen": {
+          "actual_l1": 0.0,
+          "release_accepted": 0.0,
+          "sustained": 3.0,
+          "saturated": 3537.0
+        },
+        "learned": {
+          "actual_l1": 151.58830557885037,
+          "release_accepted": 0.0,
+          "sustained": 3.0,
+          "saturated": 3509.0
+        }
+      },
+      "assess": {
+        "frozen_original": {
+          "success": 68,
+          "solvable": 132,
+          "nontrivial": 8,
+          "nontrivial_n": 60,
+          "impossible_stop": 2,
+          "impossible_n": 12,
+          "solvable_stop": 3,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              3,
+              12
+            ],
+            "bounce_easy": [
+              5,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              60,
+              72
+            ]
+          }
+        },
+        "frozen_novel": {
+          "success": 69,
+          "solvable": 132,
+          "nontrivial": 9,
+          "nontrivial_n": 60,
+          "impossible_stop": 3,
+          "impossible_n": 12,
+          "solvable_stop": 9,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              4,
+              12
+            ],
+            "bounce_easy": [
+              5,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              60,
+              72
+            ]
+          }
+        },
+        "learned_original": {
+          "success": 69,
+          "solvable": 132,
+          "nontrivial": 9,
+          "nontrivial_n": 60,
+          "impossible_stop": 2,
+          "impossible_n": 12,
+          "solvable_stop": 3,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              4,
+              12
+            ],
+            "bounce_easy": [
+              5,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              60,
+              72
+            ]
+          }
+        },
+        "learned_novel": {
+          "success": 69,
+          "solvable": 132,
+          "nontrivial": 9,
+          "nontrivial_n": 60,
+          "impossible_stop": 4,
+          "impossible_n": 12,
+          "solvable_stop": 8,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              4,
+              12
+            ],
+            "bounce_easy": [
+              5,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              60,
+              72
+            ]
+          }
+        }
+      }
+    }
+  },
+  "R6_exact_budget": {
+    "1": {
+      "max_relative_class_error": 3.313158183287442e-06,
+      "actual": [
+        [
+          4542.558300591642,
+          2384.2782873965048,
+          2447.0113487450667,
+          438.1926212012802
+        ],
+        [
+          4542.559423208958,
+          2384.2780045242716,
+          2447.0113801611465,
+          438.1927025344384
+        ],
+        [
+          4542.559338404738,
+          2384.279372494837,
+          2447.0117138103624,
+          438.1927910715401
+        ]
+      ],
+      "scores": {
+        "0-0-original": {
+          "success": 37,
+          "solvable": 132,
+          "nontrivial": 9,
+          "nontrivial_n": 60,
+          "impossible_stop": 10,
+          "impossible_n": 12,
+          "solvable_stop": 77,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              7,
+              12
+            ],
+            "bounce_easy": [
+              2,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              28,
+              72
+            ]
+          }
+        },
+        "0-0-novel": {
+          "success": 65,
+          "solvable": 132,
+          "nontrivial": 5,
+          "nontrivial_n": 60,
+          "impossible_stop": 8,
+          "impossible_n": 12,
+          "solvable_stop": 52,
+          "families": {
+            "balance_easy": [
+              1,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              4,
+              12
+            ],
+            "bounce_easy": [
+              0,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              60,
+              72
+            ]
+          }
+        },
+        "0-1000-original": {
+          "success": 37,
+          "solvable": 132,
+          "nontrivial": 8,
+          "nontrivial_n": 60,
+          "impossible_stop": 10,
+          "impossible_n": 12,
+          "solvable_stop": 73,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              8,
+              12
+            ],
+            "bounce_easy": [
+              0,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              29,
+              72
+            ]
+          }
+        },
+        "0-1000-novel": {
+          "success": 66,
+          "solvable": 132,
+          "nontrivial": 5,
+          "nontrivial_n": 60,
+          "impossible_stop": 8,
+          "impossible_n": 12,
+          "solvable_stop": 50,
+          "families": {
+            "balance_easy": [
+              1,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              4,
+              12
+            ],
+            "bounce_easy": [
+              0,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              61,
+              72
+            ]
+          }
+        },
+        "0-10000-original": {
+          "success": 44,
+          "solvable": 132,
+          "nontrivial": 10,
+          "nontrivial_n": 60,
+          "impossible_stop": 10,
+          "impossible_n": 12,
+          "solvable_stop": 75,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              7,
+              12
+            ],
+            "bounce_easy": [
+              3,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              34,
+              72
+            ]
+          }
+        },
+        "0-10000-novel": {
+          "success": 64,
+          "solvable": 132,
+          "nontrivial": 6,
+          "nontrivial_n": 60,
+          "impossible_stop": 8,
+          "impossible_n": 12,
+          "solvable_stop": 54,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              1,
+              18
+            ],
+            "block": [
+              5,
+              12
+            ],
+            "bounce_easy": [
+              0,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              58,
+              72
+            ]
+          }
+        },
+        "0-100000-original": {
+          "success": 41,
+          "solvable": 132,
+          "nontrivial": 7,
+          "nontrivial_n": 60,
+          "impossible_stop": 9,
+          "impossible_n": 12,
+          "solvable_stop": 69,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              6,
+              12
+            ],
+            "bounce_easy": [
+              1,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              34,
+              72
+            ]
+          }
+        },
+        "0-100000-novel": {
+          "success": 62,
+          "solvable": 132,
+          "nontrivial": 7,
+          "nontrivial_n": 60,
+          "impossible_stop": 7,
+          "impossible_n": 12,
+          "solvable_stop": 57,
+          "families": {
+            "balance_easy": [
+              1,
+              6
+            ],
+            "balance_precision": [
+              1,
+              18
+            ],
+            "block": [
+              5,
+              12
+            ],
+            "bounce_easy": [
+              0,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              55,
+              72
+            ]
+          }
+        },
+        "1-0-original": {
+          "success": 47,
+          "solvable": 132,
+          "nontrivial": 9,
+          "nontrivial_n": 60,
+          "impossible_stop": 10,
+          "impossible_n": 12,
+          "solvable_stop": 64,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              8,
+              12
+            ],
+            "bounce_easy": [
+              1,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              38,
+              72
+            ]
+          }
+        },
+        "1-0-novel": {
+          "success": 74,
+          "solvable": 132,
+          "nontrivial": 6,
+          "nontrivial_n": 60,
+          "impossible_stop": 8,
+          "impossible_n": 12,
+          "solvable_stop": 41,
+          "families": {
+            "balance_easy": [
+              1,
+              6
+            ],
+            "balance_precision": [
+              1,
+              18
+            ],
+            "block": [
+              4,
+              12
+            ],
+            "bounce_easy": [
+              0,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              68,
+              72
+            ]
+          }
+        },
+        "1-1000-original": {
+          "success": 48,
+          "solvable": 132,
+          "nontrivial": 10,
+          "nontrivial_n": 60,
+          "impossible_stop": 10,
+          "impossible_n": 12,
+          "solvable_stop": 66,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              9,
+              12
+            ],
+            "bounce_easy": [
+              1,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              38,
+              72
+            ]
+          }
+        },
+        "1-1000-novel": {
+          "success": 72,
+          "solvable": 132,
+          "nontrivial": 7,
+          "nontrivial_n": 60,
+          "impossible_stop": 8,
+          "impossible_n": 12,
+          "solvable_stop": 48,
+          "families": {
+            "balance_easy": [
+              1,
+              6
+            ],
+            "balance_precision": [
+              1,
+              18
+            ],
+            "block": [
+              4,
+              12
+            ],
+            "bounce_easy": [
+              1,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              65,
+              72
+            ]
+          }
+        },
+        "1-10000-original": {
+          "success": 57,
+          "solvable": 132,
+          "nontrivial": 8,
+          "nontrivial_n": 60,
+          "impossible_stop": 10,
+          "impossible_n": 12,
+          "solvable_stop": 58,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              6,
+              12
+            ],
+            "bounce_easy": [
+              2,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              49,
+              72
+            ]
+          }
+        },
+        "1-10000-novel": {
+          "success": 75,
+          "solvable": 132,
+          "nontrivial": 5,
+          "nontrivial_n": 60,
+          "impossible_stop": 8,
+          "impossible_n": 12,
+          "solvable_stop": 41,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              5,
+              12
+            ],
+            "bounce_easy": [
+              0,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              70,
+              72
+            ]
+          }
+        },
+        "1-100000-original": {
+          "success": 42,
+          "solvable": 132,
+          "nontrivial": 7,
+          "nontrivial_n": 60,
+          "impossible_stop": 10,
+          "impossible_n": 12,
+          "solvable_stop": 70,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              6,
+              12
+            ],
+            "bounce_easy": [
+              1,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              35,
+              72
+            ]
+          }
+        },
+        "1-100000-novel": {
+          "success": 72,
+          "solvable": 132,
+          "nontrivial": 8,
+          "nontrivial_n": 60,
+          "impossible_stop": 8,
+          "impossible_n": 12,
+          "solvable_stop": 47,
+          "families": {
+            "balance_easy": [
+              2,
+              6
+            ],
+            "balance_precision": [
+              1,
+              18
+            ],
+            "block": [
+              5,
+              12
+            ],
+            "bounce_easy": [
+              0,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              64,
+              72
+            ]
+          }
+        },
+        "2-0-original": {
+          "success": 44,
+          "solvable": 132,
+          "nontrivial": 8,
+          "nontrivial_n": 60,
+          "impossible_stop": 10,
+          "impossible_n": 12,
+          "solvable_stop": 66,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              7,
+              12
+            ],
+            "bounce_easy": [
+              1,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              36,
+              72
+            ]
+          }
+        },
+        "2-0-novel": {
+          "success": 73,
+          "solvable": 132,
+          "nontrivial": 6,
+          "nontrivial_n": 60,
+          "impossible_stop": 8,
+          "impossible_n": 12,
+          "solvable_stop": 46,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              1,
+              18
+            ],
+            "block": [
+              5,
+              12
+            ],
+            "bounce_easy": [
+              0,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              67,
+              72
+            ]
+          }
+        },
+        "2-1000-original": {
+          "success": 42,
+          "solvable": 132,
+          "nontrivial": 8,
+          "nontrivial_n": 60,
+          "impossible_stop": 10,
+          "impossible_n": 12,
+          "solvable_stop": 67,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              7,
+              12
+            ],
+            "bounce_easy": [
+              1,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              34,
+              72
+            ]
+          }
+        },
+        "2-1000-novel": {
+          "success": 74,
+          "solvable": 132,
+          "nontrivial": 6,
+          "nontrivial_n": 60,
+          "impossible_stop": 8,
+          "impossible_n": 12,
+          "solvable_stop": 43,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              1,
+              18
+            ],
+            "block": [
+              5,
+              12
+            ],
+            "bounce_easy": [
+              0,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              68,
+              72
+            ]
+          }
+        },
+        "2-10000-original": {
+          "success": 46,
+          "solvable": 132,
+          "nontrivial": 9,
+          "nontrivial_n": 60,
+          "impossible_stop": 10,
+          "impossible_n": 12,
+          "solvable_stop": 69,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              8,
+              12
+            ],
+            "bounce_easy": [
+              1,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              37,
+              72
+            ]
+          }
+        },
+        "2-10000-novel": {
+          "success": 66,
+          "solvable": 132,
+          "nontrivial": 7,
+          "nontrivial_n": 60,
+          "impossible_stop": 8,
+          "impossible_n": 12,
+          "solvable_stop": 52,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              1,
+              18
+            ],
+            "block": [
+              6,
+              12
+            ],
+            "bounce_easy": [
+              0,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              59,
+              72
+            ]
+          }
+        },
+        "2-100000-original": {
+          "success": 45,
+          "solvable": 132,
+          "nontrivial": 10,
+          "nontrivial_n": 60,
+          "impossible_stop": 9,
+          "impossible_n": 12,
+          "solvable_stop": 67,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              7,
+              12
+            ],
+            "bounce_easy": [
+              3,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              35,
+              72
+            ]
+          }
+        },
+        "2-100000-novel": {
+          "success": 69,
+          "solvable": 132,
+          "nontrivial": 7,
+          "nontrivial_n": 60,
+          "impossible_stop": 8,
+          "impossible_n": 12,
+          "solvable_stop": 52,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              1,
+              18
+            ],
+            "block": [
+              6,
+              12
+            ],
+            "bounce_easy": [
+              0,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              62,
+              72
+            ]
+          }
+        }
+      },
+      "100k_sustained": [
+        0,
+        0,
+        0
+      ],
+      "100k_saturated": [
+        0,
+        48,
+        0
+      ]
+    },
+    "1.25": {
+      "max_relative_class_error": 3.3222993637000035e-06,
+      "actual": [
+        [
+          7868.669047350798,
+          2102.4372045150194,
+          2190.9441178184984,
+          548.37730058671
+        ],
+        [
+          7868.669786867252,
+          2102.436472554089,
+          2190.943917759997,
+          548.3776807484703
+        ],
+        [
+          7868.670456890575,
+          2102.4371053255218,
+          2190.9441098811194,
+          548.3776557475222
+        ]
+      ],
+      "scores": {
+        "0-0-original": {
+          "success": 37,
+          "solvable": 132,
+          "nontrivial": 7,
+          "nontrivial_n": 60,
+          "impossible_stop": 10,
+          "impossible_n": 12,
+          "solvable_stop": 76,
+          "families": {
+            "balance_easy": [
+              1,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              5,
+              12
+            ],
+            "bounce_easy": [
+              1,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              30,
+              72
+            ]
+          }
+        },
+        "0-0-novel": {
+          "success": 47,
+          "solvable": 132,
+          "nontrivial": 5,
+          "nontrivial_n": 60,
+          "impossible_stop": 8,
+          "impossible_n": 12,
+          "solvable_stop": 65,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              5,
+              12
+            ],
+            "bounce_easy": [
+              0,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              42,
+              72
+            ]
+          }
+        },
+        "0-1000-original": {
+          "success": 39,
+          "solvable": 132,
+          "nontrivial": 7,
+          "nontrivial_n": 60,
+          "impossible_stop": 10,
+          "impossible_n": 12,
+          "solvable_stop": 76,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              4,
+              12
+            ],
+            "bounce_easy": [
+              3,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              32,
+              72
+            ]
+          }
+        },
+        "0-1000-novel": {
+          "success": 53,
+          "solvable": 132,
+          "nontrivial": 6,
+          "nontrivial_n": 60,
+          "impossible_stop": 8,
+          "impossible_n": 12,
+          "solvable_stop": 63,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              6,
+              12
+            ],
+            "bounce_easy": [
+              0,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              47,
+              72
+            ]
+          }
+        },
+        "0-10000-original": {
+          "success": 37,
+          "solvable": 132,
+          "nontrivial": 7,
+          "nontrivial_n": 60,
+          "impossible_stop": 10,
+          "impossible_n": 12,
+          "solvable_stop": 77,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              6,
+              12
+            ],
+            "bounce_easy": [
+              1,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              30,
+              72
+            ]
+          }
+        },
+        "0-10000-novel": {
+          "success": 53,
+          "solvable": 132,
+          "nontrivial": 5,
+          "nontrivial_n": 60,
+          "impossible_stop": 7,
+          "impossible_n": 12,
+          "solvable_stop": 61,
+          "families": {
+            "balance_easy": [
+              1,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              3,
+              12
+            ],
+            "bounce_easy": [
+              1,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              48,
+              72
+            ]
+          }
+        },
+        "0-100000-original": {
+          "success": 37,
+          "solvable": 132,
+          "nontrivial": 10,
+          "nontrivial_n": 60,
+          "impossible_stop": 10,
+          "impossible_n": 12,
+          "solvable_stop": 76,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              5,
+              12
+            ],
+            "bounce_easy": [
+              5,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              27,
+              72
+            ]
+          }
+        },
+        "0-100000-novel": {
+          "success": 60,
+          "solvable": 132,
+          "nontrivial": 5,
+          "nontrivial_n": 60,
+          "impossible_stop": 7,
+          "impossible_n": 12,
+          "solvable_stop": 53,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              5,
+              12
+            ],
+            "bounce_easy": [
+              0,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              55,
+              72
+            ]
+          }
+        },
+        "1-0-original": {
+          "success": 47,
+          "solvable": 132,
+          "nontrivial": 10,
+          "nontrivial_n": 60,
+          "impossible_stop": 8,
+          "impossible_n": 12,
+          "solvable_stop": 61,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              7,
+              12
+            ],
+            "bounce_easy": [
+              3,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              37,
+              72
+            ]
+          }
+        },
+        "1-0-novel": {
+          "success": 70,
+          "solvable": 132,
+          "nontrivial": 7,
+          "nontrivial_n": 60,
+          "impossible_stop": 6,
+          "impossible_n": 12,
+          "solvable_stop": 42,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              1,
+              18
+            ],
+            "block": [
+              6,
+              12
+            ],
+            "bounce_easy": [
+              0,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              63,
+              72
+            ]
+          }
+        },
+        "1-1000-original": {
+          "success": 52,
+          "solvable": 132,
+          "nontrivial": 11,
+          "nontrivial_n": 60,
+          "impossible_stop": 8,
+          "impossible_n": 12,
+          "solvable_stop": 56,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              8,
+              12
+            ],
+            "bounce_easy": [
+              3,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              41,
+              72
+            ]
+          }
+        },
+        "1-1000-novel": {
+          "success": 71,
+          "solvable": 132,
+          "nontrivial": 7,
+          "nontrivial_n": 60,
+          "impossible_stop": 8,
+          "impossible_n": 12,
+          "solvable_stop": 39,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              1,
+              18
+            ],
+            "block": [
+              6,
+              12
+            ],
+            "bounce_easy": [
+              0,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              64,
+              72
+            ]
+          }
+        },
+        "1-10000-original": {
+          "success": 52,
+          "solvable": 132,
+          "nontrivial": 11,
+          "nontrivial_n": 60,
+          "impossible_stop": 8,
+          "impossible_n": 12,
+          "solvable_stop": 51,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              9,
+              12
+            ],
+            "bounce_easy": [
+              2,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              41,
+              72
+            ]
+          }
+        },
+        "1-10000-novel": {
+          "success": 72,
+          "solvable": 132,
+          "nontrivial": 6,
+          "nontrivial_n": 60,
+          "impossible_stop": 6,
+          "impossible_n": 12,
+          "solvable_stop": 39,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              1,
+              18
+            ],
+            "block": [
+              5,
+              12
+            ],
+            "bounce_easy": [
+              0,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              66,
+              72
+            ]
+          }
+        },
+        "1-100000-original": {
+          "success": 49,
+          "solvable": 132,
+          "nontrivial": 10,
+          "nontrivial_n": 60,
+          "impossible_stop": 8,
+          "impossible_n": 12,
+          "solvable_stop": 54,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              7,
+              12
+            ],
+            "bounce_easy": [
+              3,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              39,
+              72
+            ]
+          }
+        },
+        "1-100000-novel": {
+          "success": 68,
+          "solvable": 132,
+          "nontrivial": 7,
+          "nontrivial_n": 60,
+          "impossible_stop": 6,
+          "impossible_n": 12,
+          "solvable_stop": 38,
+          "families": {
+            "balance_easy": [
+              1,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              6,
+              12
+            ],
+            "bounce_easy": [
+              0,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              61,
+              72
+            ]
+          }
+        },
+        "2-0-original": {
+          "success": 41,
+          "solvable": 132,
+          "nontrivial": 9,
+          "nontrivial_n": 60,
+          "impossible_stop": 10,
+          "impossible_n": 12,
+          "solvable_stop": 71,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              6,
+              12
+            ],
+            "bounce_easy": [
+              3,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              32,
+              72
+            ]
+          }
+        },
+        "2-0-novel": {
+          "success": 67,
+          "solvable": 132,
+          "nontrivial": 8,
+          "nontrivial_n": 60,
+          "impossible_stop": 7,
+          "impossible_n": 12,
+          "solvable_stop": 46,
+          "families": {
+            "balance_easy": [
+              1,
+              6
+            ],
+            "balance_precision": [
+              1,
+              18
+            ],
+            "block": [
+              5,
+              12
+            ],
+            "bounce_easy": [
+              1,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              59,
+              72
+            ]
+          }
+        },
+        "2-1000-original": {
+          "success": 46,
+          "solvable": 132,
+          "nontrivial": 10,
+          "nontrivial_n": 60,
+          "impossible_stop": 10,
+          "impossible_n": 12,
+          "solvable_stop": 65,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              7,
+              12
+            ],
+            "bounce_easy": [
+              3,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              36,
+              72
+            ]
+          }
+        },
+        "2-1000-novel": {
+          "success": 72,
+          "solvable": 132,
+          "nontrivial": 10,
+          "nontrivial_n": 60,
+          "impossible_stop": 8,
+          "impossible_n": 12,
+          "solvable_stop": 41,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              1,
+              18
+            ],
+            "block": [
+              7,
+              12
+            ],
+            "bounce_easy": [
+              2,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              62,
+              72
+            ]
+          }
+        },
+        "2-10000-original": {
+          "success": 42,
+          "solvable": 132,
+          "nontrivial": 7,
+          "nontrivial_n": 60,
+          "impossible_stop": 10,
+          "impossible_n": 12,
+          "solvable_stop": 64,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              6,
+              12
+            ],
+            "bounce_easy": [
+              1,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              35,
+              72
+            ]
+          }
+        },
+        "2-10000-novel": {
+          "success": 64,
+          "solvable": 132,
+          "nontrivial": 5,
+          "nontrivial_n": 60,
+          "impossible_stop": 8,
+          "impossible_n": 12,
+          "solvable_stop": 45,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              5,
+              12
+            ],
+            "bounce_easy": [
+              0,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              59,
+              72
+            ]
+          }
+        },
+        "2-100000-original": {
+          "success": 48,
+          "solvable": 132,
+          "nontrivial": 9,
+          "nontrivial_n": 60,
+          "impossible_stop": 9,
+          "impossible_n": 12,
+          "solvable_stop": 65,
+          "families": {
+            "balance_easy": [
+              0,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              6,
+              12
+            ],
+            "bounce_easy": [
+              3,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              39,
+              72
+            ]
+          }
+        },
+        "2-100000-novel": {
+          "success": 72,
+          "solvable": 132,
+          "nontrivial": 7,
+          "nontrivial_n": 60,
+          "impossible_stop": 7,
+          "impossible_n": 12,
+          "solvable_stop": 40,
+          "families": {
+            "balance_easy": [
+              1,
+              6
+            ],
+            "balance_precision": [
+              0,
+              18
+            ],
+            "block": [
+              6,
+              12
+            ],
+            "bounce_easy": [
+              0,
+              12
+            ],
+            "bounce_precision": [
+              0,
+              12
+            ],
+            "trivial_block": [
+              65,
+              72
+            ]
+          }
+        }
+      },
+      "100k_sustained": [
+        1,
+        1,
+        1
+      ],
+      "100k_saturated": [
+        0,
+        150,
+        0
+      ]
+    }
+  },
+  "source_count": 231,
+  "R16_manifest_checked": 147,
+  "R16_manifest_mismatch": []
+}

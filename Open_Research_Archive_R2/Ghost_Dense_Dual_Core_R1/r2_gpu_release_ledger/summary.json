@@ -1,0 +1,220 @@
+{
+  "roots": {
+    "0": {
+      "native_cell_modified_words": 11,
+      "en_cell_modified_words": 6,
+      "en_state_modified_words": 852
+    },
+    "1": {
+      "native_cell_modified_words": 0,
+      "en_cell_modified_words": 7,
+      "en_state_modified_words": 1129
+    },
+    "2": {
+      "native_cell_modified_words": 0,
+      "en_cell_modified_words": 0,
+      "en_state_modified_words": 32
+    },
+    "3": {
+      "native_cell_modified_words": 0,
+      "en_cell_modified_words": 0,
+      "en_state_modified_words": 32
+    },
+    "4": {
+      "native_cell_modified_words": 14,
+      "en_cell_modified_words": 6,
+      "en_state_modified_words": 980
+    },
+    "5": {
+      "native_cell_modified_words": 0,
+      "en_cell_modified_words": 8,
+      "en_state_modified_words": 1403
+    },
+    "6": {
+      "native_cell_modified_words": 0,
+      "en_cell_modified_words": 10,
+      "en_state_modified_words": 2056
+    },
+    "7": {
+      "native_cell_modified_words": 5,
+      "en_cell_modified_words": 10,
+      "en_state_modified_words": 2330
+    }
+  },
+  "release_totals": {
+    "GLU": {
+      "native_accepted": 0.0964520275592804,
+      "extra_accepted": 0.0,
+      "events": 10,
+      "synth": 0.0,
+      "refill": 0.0,
+      "loss": 0.0
+    },
+    "GABA": {
+      "native_accepted": 0.06180348992347717,
+      "extra_accepted": 0.0,
+      "events": 7,
+      "synth": 0.0,
+      "refill": 0.0,
+      "loss": 0.0
+    },
+    "ACH": {
+      "native_accepted": 0.02823631465435028,
+      "extra_accepted": 0.0,
+      "events": 1,
+      "synth": 0.0,
+      "refill": 0.0,
+      "loss": 0.0
+    },
+    "GLY": {
+      "native_accepted": 0.0,
+      "extra_accepted": 0.018652796745300293,
+      "events": 7,
+      "synth": 0.034006595611572266,
+      "refill": 0.0,
+      "loss": 0.0
+    },
+    "ADO": {
+      "native_accepted": 0.0,
+      "extra_accepted": 0.5304104089736938,
+      "events": 430,
+      "synth": 0.4690236449241638,
+      "refill": 0.529908585594967,
+      "loss": 0.0
+    },
+    "DA": {
+      "native_accepted": 0.07349565625190735,
+      "extra_accepted": 0.0,
+      "events": 7,
+      "synth": 0.0,
+      "refill": 0.0,
+      "loss": 0.0
+    },
+    "HT5": {
+      "native_accepted": 0.0,
+      "extra_accepted": 0.007262170314788818,
+      "events": 2,
+      "synth": 0.025548473000526428,
+      "refill": 0.0,
+      "loss": 0.0
+    },
+    "END": {
+      "native_accepted": 0.0,
+      "extra_accepted": 0.0,
+      "events": 0,
+      "synth": 0.002014055848121643,
+      "refill": 0.0,
+      "loss": 0.0
+    },
+    "AEA": {
+      "native_accepted": 0.0,
+      "extra_accepted": 0.0,
+      "events": 0,
+      "synth": 0.0,
+      "refill": 5.960464477539063e-08,
+      "loss": 0.0
+    },
+    "ENK": {
+      "native_accepted": 0.0,
+      "extra_accepted": 0.0,
+      "events": 0,
+      "synth": 0.00169333815574646,
+      "refill": 0.0,
+      "loss": 0.0
+    },
+    "OXT": {
+      "native_accepted": 0.0,
+      "extra_accepted": 0.0,
+      "events": 0,
+      "synth": 0.0007815659046173096,
+      "refill": 0.0,
+      "loss": 0.0
+    },
+    "AVP": {
+      "native_accepted": 0.0,
+      "extra_accepted": 0.0,
+      "events": 0,
+      "synth": 0.0006912350654602051,
+      "refill": 0.0,
+      "loss": 0.0
+    },
+    "PRL": {
+      "native_accepted": 0.0,
+      "extra_accepted": 0.043172046542167664,
+      "events": 150,
+      "synth": 0.041613489389419556,
+      "refill": 0.02414523344486952,
+      "loss": 0.0
+    },
+    "SP": {
+      "native_accepted": 0.0,
+      "extra_accepted": 0.0,
+      "events": 0,
+      "synth": 0.0023572593927383423,
+      "refill": 0.0,
+      "loss": 0.0
+    },
+    "DYN": {
+      "native_accepted": 0.0,
+      "extra_accepted": 0.0,
+      "events": 0,
+      "synth": 0.0009747147560119629,
+      "refill": 0.0,
+      "loss": 0.0
+    },
+    "NE": {
+      "native_accepted": 0.0631573498249054,
+      "extra_accepted": 0.0,
+      "events": 5,
+      "synth": 0.0,
+      "refill": 0.0,
+      "loss": 0.0
+    },
+    "EPI": {
+      "native_accepted": 0.0,
+      "extra_accepted": 0.009503021836280823,
+      "events": 5,
+      "synth": 0.019175395369529724,
+      "refill": 0.0,
+      "loss": 0.0
+    },
+    "CORT": {
+      "native_accepted": 0.0,
+      "extra_accepted": 0.06809303164482117,
+      "events": 180,
+      "synth": 0.06809317320585251,
+      "refill": 0.036904722452163696,
+      "loss": 0.0
+    },
+    "ORX": {
+      "native_accepted": 0.0,
+      "extra_accepted": 0.0,
+      "events": 0,
+      "synth": 0.0009942948818206787,
+      "refill": 0.0,
+      "loss": 0.0
+    },
+    "MEL": {
+      "native_accepted": 0.0,
+      "extra_accepted": 0.02641647309064865,
+      "events": 105,
+      "synth": 0.026416491717100143,
+      "refill": 0.018990784883499146,
+      "loss": 0.0
+    }
+  },
+  "channels_nonzero_accepted": [
+    "GLU",
+    "GABA",
+    "ACH",
+    "GLY",
+    "ADO",
+    "DA",
+    "HT5",
+    "PRL",
+    "NE",
+    "EPI",
+    "CORT",
+    "MEL"
+  ]
+}

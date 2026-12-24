@@ -1,0 +1,22 @@
+test_admin_cannot_worker (test_server.TestServer.test_admin_cannot_worker) ... ok
+test_bad_json (test_server.TestServer.test_bad_json) ... ok
+test_cross_worker_rejected (test_server.TestServer.test_cross_worker_rejected) ... ok
+test_fetch_and_cache (test_server.TestServer.test_fetch_and_cache) ... ok
+test_no_live_provider (test_server.TestServer.test_no_live_provider) ... ok
+test_no_raw_routes (test_server.TestServer.test_no_raw_routes) ... ok
+test_over_limit (test_server.TestServer.test_over_limit) ... ok
+test_page (test_server.TestServer.test_page) ... ok
+test_pending_cannot_connect (test_server.TestServer.test_pending_cannot_connect) ... ok
+test_restart_disconnect (test_server.TestServer.test_restart_disconnect) ... ok
+test_spoofed_identity_payload (test_server.TestServer.test_spoofed_identity_payload) ... ok
+test_stop_revokes_capability (test_server.TestServer.test_stop_revokes_capability) ... ok
+test_transitive_invalidation (test_server.TestServer.test_transitive_invalidation) ... ok
+test_unauth_status (test_server.TestServer.test_unauth_status) ... ok
+test_worker_cannot_admin (test_server.TestServer.test_worker_cannot_admin) ... ok
+test_wrong_host (test_server.TestServer.test_wrong_host) ... ok
+test_wrong_origin (test_server.TestServer.test_wrong_origin) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 2.232s
+
+OK

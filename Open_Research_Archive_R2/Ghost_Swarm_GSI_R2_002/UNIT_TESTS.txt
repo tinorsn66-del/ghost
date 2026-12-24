@@ -1,0 +1,25 @@
+test_auth (test_adapter.Tests.test_auth) ... ok
+test_conflicting_same_request (test_adapter.Tests.test_conflicting_same_request) ... ok
+test_denial (test_adapter.Tests.test_denial) ... ok
+test_duplicate (test_adapter.Tests.test_duplicate) ... ok
+test_duplicate_response_id (test_adapter.Tests.test_duplicate_response_id) ... ok
+test_epoch_change (test_adapter.Tests.test_epoch_change) ... ok
+test_id_stable (test_adapter.Tests.test_id_stable) ... ok
+test_invalid_source (test_adapter.Tests.test_invalid_source) ... ok
+test_malformed (test_adapter.Tests.test_malformed) ... ok
+test_oversized (test_adapter.Tests.test_oversized) ... ok
+test_payload_change (test_adapter.Tests.test_payload_change) ... ok
+test_rate_limit (test_adapter.Tests.test_rate_limit) ... ok
+test_real_route_block (test_adapter.Tests.test_real_route_block) ... ok
+test_server_uncertain (test_adapter.Tests.test_server_uncertain) ... ok
+test_shapes (test_adapter.Tests.test_shapes) ... ok
+test_stop (test_adapter.Tests.test_stop) ... ok
+test_timeout_unknown (test_adapter.Tests.test_timeout_unknown) ... ok
+test_wrong_conversation (test_adapter.Tests.test_wrong_conversation) ... ok
+test_wrong_provider (test_adapter.Tests.test_wrong_provider) ... ok
+test_wrong_request (test_adapter.Tests.test_wrong_request) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.004s
+
+OK

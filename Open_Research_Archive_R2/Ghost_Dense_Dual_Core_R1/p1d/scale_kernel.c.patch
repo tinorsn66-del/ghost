@@ -1,0 +1,62 @@
+--- ../p1c/src/scale_kernel.c	2026-12-24 19:53:56.963184545 +0200
++++ src/scale_kernel.c	2026-12-24 20:00:48.511126398 +0200
+@@ -29,7 +29,11 @@
+ #include "bn09.c"
+ #endif
+ /* Identical arithmetic, compile-time layout selection. */
+-#ifdef BN_PACK11
++#if defined(BN_SOA21)||defined(BN_SOAROW)
++#define TARGET(a) route_target((a)->route)
++#define BRANCH(a) route_branch((a)->route)
++#define INHIB(a) route_inhibitory((a)->route)
++#elif defined(BN_PACK11)
+ typedef P11Synapse KernelSynapse;
+ #define ROW(s) ((s)->p11)
+ #define TARGET(a) route_target((a)->route)
+@@ -54,7 +58,9 @@
+ void CAT(PREFIX,scale_step)(SNet *s,const float input[][BN_D]){
+     uint32_t n=s->n,rn=s->r;
+     const uint32_t fanout=s->fanout;
++#if !defined(BN_SOA21)&&!defined(BN_SOAROW)
+     KernelSynapse *const rows=ROW(s);
++#endif
+     if(input)memcpy(s->drive,input,n*sizeof *s->drive);
+     else memset(s->drive,0,n*sizeof *s->drive);
+     #ifdef BN_EN
+@@ -71,7 +77,11 @@
+         for(uint32_t i=0;i<n;i++)if(s->prev[i]){
+             size_t begin=(size_t)i*fanout;
+             for(size_t p=begin;p<begin+fanout;p++){
+-                #ifdef BN_PACK11
++                #if defined(BN_SOA21)
++                const PSynapse local=soa_read21(s,p);const PSynapse*a=&local;
++#elif defined(BN_SOAROW)
++                const PSynapse local=soa_readrow(s,p,i);const PSynapse*a=&local;
++#elif defined(BN_PACK11)
+                 const PSynapse local=p11_read(&rows[p]);const PSynapse*a=&local;
+ #else
+                 const KernelSynapse *a=&rows[p];
+@@ -135,7 +145,11 @@
+             const int pre=s->prev[source];const float trace=s->pretrace[source];
+             size_t begin=(size_t)source*fanout;
+             for(size_t p=begin;p<begin+fanout;p++){
+-                #ifdef BN_PACK11
++                #if defined(BN_SOA21)
++                PSynapse local=soa_read21(s,p);PSynapse*a=&local;
++#elif defined(BN_SOAROW)
++                PSynapse local=soa_readrow(s,p,source);PSynapse*a=&local;
++#elif defined(BN_PACK11)
+                 PSynapse local=p11_read(&rows[p]);PSynapse*a=&local;
+ #else
+                 KernelSynapse *a=&rows[p];
+@@ -158,7 +172,9 @@
+                 a->eligibility=e;
+                 a->weight=clip(a->weight+.012f*s->plastic[target]*e,INHIB(a)?-3:0,INHIB(a)?0:3);
+ #endif
+-#ifdef BN_PACK11
++#if defined(BN_SOA21)||defined(BN_SOAROW)
++                s->sw[p]=a->weight;s->se[p]=a->eligibility;
++#elif defined(BN_PACK11)
+                 p11_write_lanes(&rows[p],a);
+ #endif
+             }

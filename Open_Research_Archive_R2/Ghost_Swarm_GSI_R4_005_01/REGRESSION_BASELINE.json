@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "baseline_zip_sha256": "2168ce829539fa9c8f3a01c3b74482f0e6fff999f0506df4473243fe4f413cf4",
+  "trusted_baseline_source_sha256": "3db83216ca3348d25ac6be00495b911c6783d7c12c2b6ed114b4337a95d7ecf5",
+  "contract_sha256": "024df0183ca07cdf4a40f3fa6434a4ce583a13d263396de917e1cb6cb79731db",
+  "original_plan_sha256": "0900ca1fe13b558c904b042abce05bb5c93839eca5ac22f893080df6f61a2fcc",
+  "original_canonical_rounds_sha256": "6eee33d0805f813b9308da8e6f739da846712f90900d9dfc89b52dff325b1354",
+  "original_case_count": 162,
+  "original_round_count": 558,
+  "fixture_rules": {
+    "support_independent_roots_and_families": 2,
+    "refutation_independent_roots_and_families": 2,
+    "stall_rounds": 2,
+    "max_rounds": 8,
+    "STOP": 1
+  },
+  "note": "Frozen before mutation trials. Do not edit to accept changed outcomes; create separate version with explicitly reviewed contract."
+}

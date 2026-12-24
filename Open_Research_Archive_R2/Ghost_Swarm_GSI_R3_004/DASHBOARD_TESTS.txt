@@ -1,0 +1,16 @@
+test_archive_unchanged (test_dashboard.TestDashboard.test_archive_unchanged) ... ok
+test_filter_script (test_dashboard.TestDashboard.test_filter_script) ... ok
+test_gather_no_message_bodies_default (test_dashboard.TestDashboard.test_gather_no_message_bodies_default) ... ok
+test_injection_escaped (test_dashboard.TestDashboard.test_injection_escaped) ... ok
+test_layout (test_dashboard.TestDashboard.test_layout) ... ok
+test_live_vs_sim (test_dashboard.TestDashboard.test_live_vs_sim) ... ok
+test_local_full_materializes (test_dashboard.TestDashboard.test_local_full_materializes) ... ok
+test_no_remote_or_form (test_dashboard.TestDashboard.test_no_remote_or_form) ... ok
+test_readonly (test_dashboard.TestDashboard.test_readonly) ... ok
+test_sources_count (test_dashboard.TestDashboard.test_sources_count) ... ok
+test_stop (test_dashboard.TestDashboard.test_stop) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.367s
+
+OK

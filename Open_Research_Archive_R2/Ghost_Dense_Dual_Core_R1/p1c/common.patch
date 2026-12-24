@@ -1,0 +1,69 @@
+--- ../p1/src/scale_common.c	2026-12-24 19:44:58.941573572 +0200
++++ src/scale_common.c	2026-12-24 19:53:56.962929698 +0200
+@@ -5,18 +5,18 @@
+ 
+ int scale_alloc(SNet *s,uint32_t n,uint32_t fanout,int packed){
+     memset(s,0,sizeof *s);
+-    if(n<10||n>SCALE_MAX||n%10!=0||(n!=10&&n<100)||fanout<9||fanout>SCALE_MAX_FANOUT||fanout>=n)return 0;
+-    s->n=n;s->r=n*3u/10u;s->fanout=fanout;s->packed=(uint8_t)(packed!=0);
++    if(packed<0||packed>2||n<10||n>SCALE_MAX||n%10!=0||(n!=10&&n<100)||fanout<9||fanout>SCALE_MAX_FANOUT||fanout>=n)return 0;
++    s->n=n;s->r=n*3u/10u;s->fanout=fanout;s->packed=(uint8_t)packed;
+ #define ALLOC(member,count) do { s->member=calloc((count),sizeof *s->member);if(!s->member){scale_free(s);return 0;} } while(0)
+     ALLOC(cell,n); ALLOC(facil_ca,n); facil_config_default(s,FACIL_OFF);
+-    if(s->packed){ALLOC(psyn,(size_t)n*fanout);}else{ALLOC(syn,(size_t)n*fanout);}
++    if(s->packed==2){ALLOC(p11,(size_t)n*fanout);}else if(s->packed){ALLOC(psyn,(size_t)n*fanout);}else{ALLOC(syn,(size_t)n*fanout);}
+     ALLOC(field,s->r);ALLOC(pretrace,n);ALLOC(drive,n);ALLOC(input,n);
+     ALLOC(plastic,n);ALLOC(prev,n);ALLOC(delta,s->r);ALLOC(base,s->r);ALLOC(release,s->r);ALLOC(mask,s->r);
+ #undef ALLOC
+     return 1;
+ }
+ void scale_free(SNet *s){
+-    free(s->facil_ca);free(s->cell);free(s->syn);free(s->psyn);free(s->field);free(s->pretrace);
++    free(s->facil_ca);free(s->cell);free(s->syn);free(s->psyn);free(s->p11);free(s->field);free(s->pretrace);
+     free(s->drive);free(s->input);free(s->plastic);free(s->prev);
+     free(s->delta);free(s->base);free(s->release);free(s->mask);
+     memset(s,0,sizeof *s);
+@@ -24,13 +24,14 @@
+ SSynapse scale_synapse(const SNet*s,size_t p){
+     SSynapse a;memset(&a,0,sizeof a);
+     if(!s->packed)return s->syn[p];
+-    const PSynapse *b=&s->psyn[p];
++    PSynapse local;const PSynapse *b; if(s->packed==2){local=p11_read(&s->p11[p]);b=&local;}else b=&s->psyn[p];
+     a.weight=b->weight;a.eligibility=b->eligibility;
+     a.target=route_target(b->route);a.branch=route_branch(b->route);a.inhibitory=route_inhibitory(b->route);
+     return a;
+ }
+ static void set_synapse(SNet*s,size_t p,const SSynapse*a){
+-    if(s->packed){PSynapse *b=&s->psyn[p];b->weight=a->weight;b->eligibility=a->eligibility;
++    if(s->packed==2){PSynapse b={a->weight,a->eligibility,route_make(a->target,a->branch,a->inhibitory)};if(!p11_write(&s->p11[p],&b))abort();}
++    else if(s->packed){PSynapse *b=&s->psyn[p];b->weight=a->weight;b->eligibility=a->eligibility;
+         b->route=route_make(a->target,a->branch,a->inhibitory);}
+     else{s->syn[p].weight=a->weight;s->syn[p].eligibility=a->eligibility;
+         s->syn[p].target=a->target;s->syn[p].branch=a->branch;s->syn[p].inhibitory=a->inhibitory;}
+@@ -43,7 +44,8 @@
+ void scale_reset(SNet *s,int dense){
+     static const unsigned types[10]={GLU,GLU,GABA,GLU,DA,GLU,GABA,ACH,NE,GLU};
+     s->tick=0;s->learning=1; memset(s->facil_ca,0,s->n*sizeof(float));
+-    if(s->packed)memset(s->psyn,0,(size_t)s->n*s->fanout*sizeof *s->psyn);
++    if(s->packed==2)memset(s->p11,0,(size_t)s->n*s->fanout*sizeof *s->p11);
++    else if(s->packed)memset(s->psyn,0,(size_t)s->n*s->fanout*sizeof *s->psyn);
+     else memset(s->syn,0,(size_t)s->n*s->fanout*sizeof *s->syn);
+     memset(s->pretrace,0,s->n*sizeof *s->pretrace);
+     for(uint32_t r=0;r<s->r;r++){
+@@ -96,6 +98,7 @@
+         if(!ref_bn_cell_valid(&s->cell[i])||!bounded_f(s->pretrace[i],0,1.000001f))return 0;
+         uint32_t last=0;
+         for(unsigned q=0;q<s->fanout;q++){
++            if(s->packed==2&&!p11_valid_route(&s->p11[(size_t)i*s->fanout+q]))return 0;
+             const SSynapse a=scale_synapse(s,(size_t)i*s->fanout+q);
+             if(a.target>=s->n||a.target==i||(q&&a.target<=last)||a.branch>=BN_D||a.inhibitory>1||
+                 !bounded_f(a.weight,a.inhibitory?-3:0,a.inhibitory?0:3)||!bounded_f(a.eligibility,-1,1))return 0;
+@@ -146,7 +149,7 @@
+     h=hash_bytes(h,&s->facil_increment,4);h=hash_bytes(h,&s->facil_tonic,4);
+     return hash_bytes(h,s->facil_ca,s->n*sizeof(float));
+ }
+-size_t scale_synapse_bytes(const SNet*s){return s->packed?sizeof(PSynapse):sizeof(SSynapse);}
++size_t scale_synapse_bytes(const SNet*s){return s->packed==2?sizeof(P11Synapse):s->packed?sizeof(PSynapse):sizeof(SSynapse);}
+ size_t scale_state_bytes(const SNet*s){
+     return (size_t)s->n*(sizeof *s->cell+s->fanout*scale_synapse_bytes(s)+sizeof *s->pretrace)+s->r*sizeof *s->field;
+ }

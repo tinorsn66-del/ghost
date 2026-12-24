@@ -1,0 +1,78 @@
+{
+  "mismatch_by_section": {
+    "vk_native": {
+      "drive": 0,
+      "dendrite": 0,
+      "phi": 479,
+      "weight": 0,
+      "eligibility": 0,
+      "field": 0,
+      "stress": 4286
+    },
+    "cl_native": {
+      "drive": 0,
+      "dendrite": 0,
+      "phi": 479,
+      "weight": 0,
+      "eligibility": 0,
+      "field": 0,
+      "stress": 4286
+    },
+    "vk_integer": {
+      "drive": 0,
+      "dendrite": 0,
+      "phi": 0,
+      "weight": 0,
+      "eligibility": 0,
+      "field": 0,
+      "stress": 0
+    },
+    "cl_integer": {
+      "drive": 0,
+      "dendrite": 0,
+      "phi": 0,
+      "weight": 0,
+      "eligibility": 0,
+      "field": 0,
+      "stress": 0
+    },
+    "preserve_vk": {
+      "drive": 0,
+      "dendrite": 0,
+      "phi": 146,
+      "weight": 0,
+      "eligibility": 0,
+      "field": 0,
+      "stress": 1037
+    },
+    "preserve_cpu_vs_ftz": {
+      "drive": 0,
+      "dendrite": 0,
+      "phi": 0,
+      "weight": 0,
+      "eligibility": 0,
+      "field": 0,
+      "stress": 0
+    }
+  },
+  "bit_distance_counts": {
+    "vk_native": {
+      "1": 4745,
+      "2": 20
+    },
+    "cl_native": {
+      "1": 4745,
+      "2": 20
+    },
+    "vk_integer": {},
+    "cl_integer": {}
+  },
+  "direct_division_pairs": {
+    "total": 32768,
+    "mismatches": 0,
+    "zero_result": 4244,
+    "negative_zero": 2188,
+    "infinity_result": 4015,
+    "subnormal_operand_pairs": 80
+  }
+}

@@ -1,0 +1,30 @@
+test_abrupt_process_exit_recovery (test_transport.Tests.test_abrupt_process_exit_recovery) ... ok
+test_bad_role_all (test_transport.Tests.test_bad_role_all) ... ok
+test_concurrent_receipt (test_transport.Tests.test_concurrent_receipt) ... ok
+test_conflict_after_receipt (test_transport.Tests.test_conflict_after_receipt) ... ok
+test_connection_gate_default (test_transport.Tests.test_connection_gate_default) ... ok
+test_duplicate_json_key (test_transport.Tests.test_duplicate_json_key) ... ok
+test_false_version_boolean (test_transport.Tests.test_false_version_boolean) ... ok
+test_integrity (test_transport.Tests.test_integrity) ... ok
+test_invalid_ref_hash_and_path (test_transport.Tests.test_invalid_ref_hash_and_path) ... ok
+test_no_double_dispatch (test_transport.Tests.test_no_double_dispatch) ... ok
+test_no_unverified_external_transfer (test_transport.Tests.test_no_unverified_external_transfer) ... ok
+test_oversized (test_transport.Tests.test_oversized) ... ok
+test_provider_matrix_schema (test_transport.Tests.test_provider_matrix_schema) ... ok
+test_provider_response_id_collision (test_transport.Tests.test_provider_response_id_collision) ... ok
+test_rate_limit_and_auth_denial (test_transport.Tests.test_rate_limit_and_auth_denial) ... ok
+test_receipt_immutable (test_transport.Tests.test_receipt_immutable) ... ok
+test_request_persistent_dedup (test_transport.Tests.test_request_persistent_dedup) ... ok
+test_restart_duplicate_response (test_transport.Tests.test_restart_duplicate_response) ... ok
+test_result_unregistered (test_transport.Tests.test_result_unregistered) ... ok
+test_scope_isolated (test_transport.Tests.test_scope_isolated) ... ok
+test_stop_per_provider (test_transport.Tests.test_stop_per_provider) ... ok
+test_timeout_unknown_no_retry (test_transport.Tests.test_timeout_unknown_no_retry) ... ok
+test_unknown_late_verified (test_transport.Tests.test_unknown_late_verified) ... ok
+test_untrusted_source (test_transport.Tests.test_untrusted_source) ... ok
+test_wrong_address (test_transport.Tests.test_wrong_address) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.182s
+
+OK

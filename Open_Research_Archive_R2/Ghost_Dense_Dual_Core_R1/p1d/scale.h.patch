@@ -1,0 +1,50 @@
+--- ../p1c/src/scale.h	2026-12-24 19:53:56.962635481 +0200
++++ src/scale.h	2026-12-24 20:00:48.510640372 +0200
+@@ -41,6 +41,8 @@
+ }
+ typedef char wide_is_16[(sizeof(SSynapse)==16)?1:-1];
+ typedef char packed_is_12[(sizeof(PSynapse)==12)?1:-1];
++typedef struct { uint64_t bit_offset;uint32_t base;uint8_t width,flag,reserved[2]; } SoARow;
++typedef char row16[(sizeof(SoARow)==16)?1:-1];
+ typedef struct {
+     uint32_t n,r,fanout;
+     uint8_t packed;
+@@ -54,6 +56,7 @@
+     SSynapse *syn;
+     PSynapse *psyn;
+     P11Synapse *p11;
++    float *sw,*se;uint8_t *sr;SoARow *srow;size_t route_bytes;
+     float (*field)[BN_C];
+     float *pretrace;
+     /* Reusable scratch; not persistent model state. */
+@@ -63,6 +66,30 @@
+     float (*delta)[BN_C],(*base)[BN_C],(*release)[BN_C];
+     uint32_t *mask;
+ } SNet;
++/* 4-byte little-endian bit access, with three explicit zero pad bytes allocated.
++ * Bits are immutable after construction. Range metadata is source-specific.
++ * All FP32 weights and eligibility are separately aligned arrays. */
++static inline uint32_t soa_bits(const uint8_t*r,uint64_t bit,unsigned n){
++ const uint8_t*p=r+(bit>>3);uint32_t q=(uint32_t)p[0]|((uint32_t)p[1]<<8)|((uint32_t)p[2]<<16)|((uint32_t)p[3]<<24);
++ return (q>>(bit&7))&((1u<<n)-1u);
++}
++static inline PSynapse soa_read21(const SNet*s,size_t p){
++ uint32_t q=soa_bits(s->sr,(uint64_t)p*21u,21);
++ PSynapse a={s->sw[p],s->se[p],route_make(q&131071u,(q>>17)&7u,(q>>20)&1u)};
++ return a;
++}
++static inline PSynapse soa_readrow(const SNet*s,size_t p,uint32_t source){
++ const SoARow*r=&s->srow[source];unsigned w=r->width, mixed=r->flag==2,bits=w+3+mixed;
++ uint64_t pos=r->bit_offset+(uint64_t)(p-(size_t)source*s->fanout)*bits;
++ uint32_t q=soa_bits(s->sr,pos,bits);
++ uint32_t t=r->base+(q&((1u<<w)-1u));unsigned d=(q>>w)&7u,inh=mixed?((q>>(w+3))&1u):r->flag;
++ PSynapse a={s->sw[p],s->se[p],route_make(t,d,inh)};return a;
++}
++static inline size_t soa_payload(const SNet*s){
++ return (size_t)s->n*s->fanout*8+s->route_bytes+(s->packed==4?(size_t)s->n*sizeof(SoARow):0);
++}
++int soa_convert(SNet*s,unsigned layout);
++int soa_metadata_valid(const SNet*s);
+ enum { FACIL_OFF=0,FACIL_DYNAMIC=1,FACIL_TONIC=2,FACIL_SHAM=3 };
+ int facil_config(SNet*,unsigned,float,float,float,float);
+ int facil_config_default(SNet*,unsigned);

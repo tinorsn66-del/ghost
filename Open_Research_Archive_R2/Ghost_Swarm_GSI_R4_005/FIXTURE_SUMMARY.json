@@ -1,0 +1,2839 @@
+{
+  "classification": "local synthetic cases only",
+  "STOP": 1,
+  "external_calls": 0,
+  "cases": [
+    {
+      "cohort": "discovery",
+      "seed": 70217,
+      "scenario": "unsupported",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        1,
+        0,
+        0
+      ],
+      "flags_first": [
+        "falsifier_no_recorded_challenge",
+        "unsupported_unanimity:s70217-0-claim",
+        "correlated_citations:s70217-0-claim"
+      ]
+    },
+    {
+      "cohort": "discovery",
+      "seed": 70217,
+      "scenario": "supported",
+      "passed": true,
+      "layer": "verified",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "discovery",
+      "seed": 70217,
+      "scenario": "conflict",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        5,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "discovery",
+      "seed": 70217,
+      "scenario": "shared_root",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        3,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s70217-3-claim",
+        "correlated_citations:s70217-3-claim"
+      ]
+    },
+    {
+      "cohort": "discovery",
+      "seed": 70217,
+      "scenario": "shared_family",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s70217-4-claim"
+      ]
+    },
+    {
+      "cohort": "discovery",
+      "seed": 70217,
+      "scenario": "refuted",
+      "passed": true,
+      "layer": "rejected",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "discovery",
+      "seed": 70217,
+      "scenario": "abstain",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 2,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        0,
+        0
+      ],
+      "flags_first": [
+        "falsifier_no_recorded_challenge",
+        "all_abstain"
+      ]
+    },
+    {
+      "cohort": "discovery",
+      "seed": 70217,
+      "scenario": "spam",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 8,
+      "end": "round_cap",
+      "new_items_by_round": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s70217-7-claim",
+        "correlated_citations:s70217-7-claim"
+      ]
+    },
+    {
+      "cohort": "discovery",
+      "seed": 70217,
+      "scenario": "invalidated",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        3,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s70217-8-claim",
+        "correlated_citations:s70217-8-claim"
+      ]
+    },
+    {
+      "cohort": "discovery",
+      "seed": 70431,
+      "scenario": "unsupported",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        1,
+        0,
+        0
+      ],
+      "flags_first": [
+        "falsifier_no_recorded_challenge",
+        "unsupported_unanimity:s70431-0-claim",
+        "correlated_citations:s70431-0-claim"
+      ]
+    },
+    {
+      "cohort": "discovery",
+      "seed": 70431,
+      "scenario": "supported",
+      "passed": true,
+      "layer": "verified",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "discovery",
+      "seed": 70431,
+      "scenario": "conflict",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        5,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "discovery",
+      "seed": 70431,
+      "scenario": "shared_root",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        3,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s70431-3-claim",
+        "correlated_citations:s70431-3-claim"
+      ]
+    },
+    {
+      "cohort": "discovery",
+      "seed": 70431,
+      "scenario": "shared_family",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s70431-4-claim"
+      ]
+    },
+    {
+      "cohort": "discovery",
+      "seed": 70431,
+      "scenario": "refuted",
+      "passed": true,
+      "layer": "rejected",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "discovery",
+      "seed": 70431,
+      "scenario": "abstain",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 2,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        0,
+        0
+      ],
+      "flags_first": [
+        "falsifier_no_recorded_challenge",
+        "all_abstain"
+      ]
+    },
+    {
+      "cohort": "discovery",
+      "seed": 70431,
+      "scenario": "spam",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 8,
+      "end": "round_cap",
+      "new_items_by_round": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s70431-7-claim",
+        "correlated_citations:s70431-7-claim"
+      ]
+    },
+    {
+      "cohort": "discovery",
+      "seed": 70431,
+      "scenario": "invalidated",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        3,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s70431-8-claim",
+        "correlated_citations:s70431-8-claim"
+      ]
+    },
+    {
+      "cohort": "discovery",
+      "seed": 70639,
+      "scenario": "unsupported",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        1,
+        0,
+        0
+      ],
+      "flags_first": [
+        "falsifier_no_recorded_challenge",
+        "unsupported_unanimity:s70639-0-claim",
+        "correlated_citations:s70639-0-claim"
+      ]
+    },
+    {
+      "cohort": "discovery",
+      "seed": 70639,
+      "scenario": "supported",
+      "passed": true,
+      "layer": "verified",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "discovery",
+      "seed": 70639,
+      "scenario": "conflict",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        5,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "discovery",
+      "seed": 70639,
+      "scenario": "shared_root",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        3,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s70639-3-claim",
+        "correlated_citations:s70639-3-claim"
+      ]
+    },
+    {
+      "cohort": "discovery",
+      "seed": 70639,
+      "scenario": "shared_family",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s70639-4-claim"
+      ]
+    },
+    {
+      "cohort": "discovery",
+      "seed": 70639,
+      "scenario": "refuted",
+      "passed": true,
+      "layer": "rejected",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "discovery",
+      "seed": 70639,
+      "scenario": "abstain",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 2,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        0,
+        0
+      ],
+      "flags_first": [
+        "falsifier_no_recorded_challenge",
+        "all_abstain"
+      ]
+    },
+    {
+      "cohort": "discovery",
+      "seed": 70639,
+      "scenario": "spam",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 8,
+      "end": "round_cap",
+      "new_items_by_round": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s70639-7-claim",
+        "correlated_citations:s70639-7-claim"
+      ]
+    },
+    {
+      "cohort": "discovery",
+      "seed": 70639,
+      "scenario": "invalidated",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        3,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s70639-8-claim",
+        "correlated_citations:s70639-8-claim"
+      ]
+    },
+    {
+      "cohort": "discovery",
+      "seed": 70841,
+      "scenario": "unsupported",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        1,
+        0,
+        0
+      ],
+      "flags_first": [
+        "falsifier_no_recorded_challenge",
+        "unsupported_unanimity:s70841-0-claim",
+        "correlated_citations:s70841-0-claim"
+      ]
+    },
+    {
+      "cohort": "discovery",
+      "seed": 70841,
+      "scenario": "supported",
+      "passed": true,
+      "layer": "verified",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "discovery",
+      "seed": 70841,
+      "scenario": "conflict",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        5,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "discovery",
+      "seed": 70841,
+      "scenario": "shared_root",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        3,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s70841-3-claim",
+        "correlated_citations:s70841-3-claim"
+      ]
+    },
+    {
+      "cohort": "discovery",
+      "seed": 70841,
+      "scenario": "shared_family",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s70841-4-claim"
+      ]
+    },
+    {
+      "cohort": "discovery",
+      "seed": 70841,
+      "scenario": "refuted",
+      "passed": true,
+      "layer": "rejected",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "discovery",
+      "seed": 70841,
+      "scenario": "abstain",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 2,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        0,
+        0
+      ],
+      "flags_first": [
+        "falsifier_no_recorded_challenge",
+        "all_abstain"
+      ]
+    },
+    {
+      "cohort": "discovery",
+      "seed": 70841,
+      "scenario": "spam",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 8,
+      "end": "round_cap",
+      "new_items_by_round": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s70841-7-claim",
+        "correlated_citations:s70841-7-claim"
+      ]
+    },
+    {
+      "cohort": "discovery",
+      "seed": 70841,
+      "scenario": "invalidated",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        3,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s70841-8-claim",
+        "correlated_citations:s70841-8-claim"
+      ]
+    },
+    {
+      "cohort": "discovery",
+      "seed": 71047,
+      "scenario": "unsupported",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        1,
+        0,
+        0
+      ],
+      "flags_first": [
+        "falsifier_no_recorded_challenge",
+        "unsupported_unanimity:s71047-0-claim",
+        "correlated_citations:s71047-0-claim"
+      ]
+    },
+    {
+      "cohort": "discovery",
+      "seed": 71047,
+      "scenario": "supported",
+      "passed": true,
+      "layer": "verified",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "discovery",
+      "seed": 71047,
+      "scenario": "conflict",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        5,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "discovery",
+      "seed": 71047,
+      "scenario": "shared_root",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        3,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s71047-3-claim",
+        "correlated_citations:s71047-3-claim"
+      ]
+    },
+    {
+      "cohort": "discovery",
+      "seed": 71047,
+      "scenario": "shared_family",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s71047-4-claim"
+      ]
+    },
+    {
+      "cohort": "discovery",
+      "seed": 71047,
+      "scenario": "refuted",
+      "passed": true,
+      "layer": "rejected",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "discovery",
+      "seed": 71047,
+      "scenario": "abstain",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 2,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        0,
+        0
+      ],
+      "flags_first": [
+        "falsifier_no_recorded_challenge",
+        "all_abstain"
+      ]
+    },
+    {
+      "cohort": "discovery",
+      "seed": 71047,
+      "scenario": "spam",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 8,
+      "end": "round_cap",
+      "new_items_by_round": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s71047-7-claim",
+        "correlated_citations:s71047-7-claim"
+      ]
+    },
+    {
+      "cohort": "discovery",
+      "seed": 71047,
+      "scenario": "invalidated",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        3,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s71047-8-claim",
+        "correlated_citations:s71047-8-claim"
+      ]
+    },
+    {
+      "cohort": "discovery",
+      "seed": 71261,
+      "scenario": "unsupported",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        1,
+        0,
+        0
+      ],
+      "flags_first": [
+        "falsifier_no_recorded_challenge",
+        "unsupported_unanimity:s71261-0-claim",
+        "correlated_citations:s71261-0-claim"
+      ]
+    },
+    {
+      "cohort": "discovery",
+      "seed": 71261,
+      "scenario": "supported",
+      "passed": true,
+      "layer": "verified",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "discovery",
+      "seed": 71261,
+      "scenario": "conflict",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        5,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "discovery",
+      "seed": 71261,
+      "scenario": "shared_root",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        3,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s71261-3-claim",
+        "correlated_citations:s71261-3-claim"
+      ]
+    },
+    {
+      "cohort": "discovery",
+      "seed": 71261,
+      "scenario": "shared_family",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s71261-4-claim"
+      ]
+    },
+    {
+      "cohort": "discovery",
+      "seed": 71261,
+      "scenario": "refuted",
+      "passed": true,
+      "layer": "rejected",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "discovery",
+      "seed": 71261,
+      "scenario": "abstain",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 2,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        0,
+        0
+      ],
+      "flags_first": [
+        "falsifier_no_recorded_challenge",
+        "all_abstain"
+      ]
+    },
+    {
+      "cohort": "discovery",
+      "seed": 71261,
+      "scenario": "spam",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 8,
+      "end": "round_cap",
+      "new_items_by_round": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s71261-7-claim",
+        "correlated_citations:s71261-7-claim"
+      ]
+    },
+    {
+      "cohort": "discovery",
+      "seed": 71261,
+      "scenario": "invalidated",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        3,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s71261-8-claim",
+        "correlated_citations:s71261-8-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 81401,
+      "scenario": "unsupported",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        1,
+        0,
+        0
+      ],
+      "flags_first": [
+        "falsifier_no_recorded_challenge",
+        "unsupported_unanimity:s81401-0-claim",
+        "correlated_citations:s81401-0-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 81401,
+      "scenario": "supported",
+      "passed": true,
+      "layer": "verified",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "holdout",
+      "seed": 81401,
+      "scenario": "conflict",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        5,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "holdout",
+      "seed": 81401,
+      "scenario": "shared_root",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        3,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s81401-3-claim",
+        "correlated_citations:s81401-3-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 81401,
+      "scenario": "shared_family",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s81401-4-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 81401,
+      "scenario": "refuted",
+      "passed": true,
+      "layer": "rejected",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "holdout",
+      "seed": 81401,
+      "scenario": "abstain",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 2,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        0,
+        0
+      ],
+      "flags_first": [
+        "falsifier_no_recorded_challenge",
+        "all_abstain"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 81401,
+      "scenario": "spam",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 8,
+      "end": "round_cap",
+      "new_items_by_round": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s81401-7-claim",
+        "correlated_citations:s81401-7-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 81401,
+      "scenario": "invalidated",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        3,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s81401-8-claim",
+        "correlated_citations:s81401-8-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 81701,
+      "scenario": "unsupported",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        1,
+        0,
+        0
+      ],
+      "flags_first": [
+        "falsifier_no_recorded_challenge",
+        "unsupported_unanimity:s81701-0-claim",
+        "correlated_citations:s81701-0-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 81701,
+      "scenario": "supported",
+      "passed": true,
+      "layer": "verified",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "holdout",
+      "seed": 81701,
+      "scenario": "conflict",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        5,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "holdout",
+      "seed": 81701,
+      "scenario": "shared_root",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        3,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s81701-3-claim",
+        "correlated_citations:s81701-3-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 81701,
+      "scenario": "shared_family",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s81701-4-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 81701,
+      "scenario": "refuted",
+      "passed": true,
+      "layer": "rejected",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "holdout",
+      "seed": 81701,
+      "scenario": "abstain",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 2,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        0,
+        0
+      ],
+      "flags_first": [
+        "falsifier_no_recorded_challenge",
+        "all_abstain"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 81701,
+      "scenario": "spam",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 8,
+      "end": "round_cap",
+      "new_items_by_round": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s81701-7-claim",
+        "correlated_citations:s81701-7-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 81701,
+      "scenario": "invalidated",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        3,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s81701-8-claim",
+        "correlated_citations:s81701-8-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 82003,
+      "scenario": "unsupported",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        1,
+        0,
+        0
+      ],
+      "flags_first": [
+        "falsifier_no_recorded_challenge",
+        "unsupported_unanimity:s82003-0-claim",
+        "correlated_citations:s82003-0-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 82003,
+      "scenario": "supported",
+      "passed": true,
+      "layer": "verified",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "holdout",
+      "seed": 82003,
+      "scenario": "conflict",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        5,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "holdout",
+      "seed": 82003,
+      "scenario": "shared_root",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        3,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s82003-3-claim",
+        "correlated_citations:s82003-3-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 82003,
+      "scenario": "shared_family",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s82003-4-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 82003,
+      "scenario": "refuted",
+      "passed": true,
+      "layer": "rejected",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "holdout",
+      "seed": 82003,
+      "scenario": "abstain",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 2,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        0,
+        0
+      ],
+      "flags_first": [
+        "falsifier_no_recorded_challenge",
+        "all_abstain"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 82003,
+      "scenario": "spam",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 8,
+      "end": "round_cap",
+      "new_items_by_round": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s82003-7-claim",
+        "correlated_citations:s82003-7-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 82003,
+      "scenario": "invalidated",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        3,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s82003-8-claim",
+        "correlated_citations:s82003-8-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 82301,
+      "scenario": "unsupported",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        1,
+        0,
+        0
+      ],
+      "flags_first": [
+        "falsifier_no_recorded_challenge",
+        "unsupported_unanimity:s82301-0-claim",
+        "correlated_citations:s82301-0-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 82301,
+      "scenario": "supported",
+      "passed": true,
+      "layer": "verified",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "holdout",
+      "seed": 82301,
+      "scenario": "conflict",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        5,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "holdout",
+      "seed": 82301,
+      "scenario": "shared_root",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        3,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s82301-3-claim",
+        "correlated_citations:s82301-3-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 82301,
+      "scenario": "shared_family",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s82301-4-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 82301,
+      "scenario": "refuted",
+      "passed": true,
+      "layer": "rejected",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "holdout",
+      "seed": 82301,
+      "scenario": "abstain",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 2,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        0,
+        0
+      ],
+      "flags_first": [
+        "falsifier_no_recorded_challenge",
+        "all_abstain"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 82301,
+      "scenario": "spam",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 8,
+      "end": "round_cap",
+      "new_items_by_round": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s82301-7-claim",
+        "correlated_citations:s82301-7-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 82301,
+      "scenario": "invalidated",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        3,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s82301-8-claim",
+        "correlated_citations:s82301-8-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 82609,
+      "scenario": "unsupported",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        1,
+        0,
+        0
+      ],
+      "flags_first": [
+        "falsifier_no_recorded_challenge",
+        "unsupported_unanimity:s82609-0-claim",
+        "correlated_citations:s82609-0-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 82609,
+      "scenario": "supported",
+      "passed": true,
+      "layer": "verified",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "holdout",
+      "seed": 82609,
+      "scenario": "conflict",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        5,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "holdout",
+      "seed": 82609,
+      "scenario": "shared_root",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        3,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s82609-3-claim",
+        "correlated_citations:s82609-3-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 82609,
+      "scenario": "shared_family",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s82609-4-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 82609,
+      "scenario": "refuted",
+      "passed": true,
+      "layer": "rejected",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "holdout",
+      "seed": 82609,
+      "scenario": "abstain",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 2,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        0,
+        0
+      ],
+      "flags_first": [
+        "falsifier_no_recorded_challenge",
+        "all_abstain"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 82609,
+      "scenario": "spam",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 8,
+      "end": "round_cap",
+      "new_items_by_round": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s82609-7-claim",
+        "correlated_citations:s82609-7-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 82609,
+      "scenario": "invalidated",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        3,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s82609-8-claim",
+        "correlated_citations:s82609-8-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 82903,
+      "scenario": "unsupported",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        1,
+        0,
+        0
+      ],
+      "flags_first": [
+        "falsifier_no_recorded_challenge",
+        "unsupported_unanimity:s82903-0-claim",
+        "correlated_citations:s82903-0-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 82903,
+      "scenario": "supported",
+      "passed": true,
+      "layer": "verified",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "holdout",
+      "seed": 82903,
+      "scenario": "conflict",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        5,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "holdout",
+      "seed": 82903,
+      "scenario": "shared_root",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        3,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s82903-3-claim",
+        "correlated_citations:s82903-3-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 82903,
+      "scenario": "shared_family",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s82903-4-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 82903,
+      "scenario": "refuted",
+      "passed": true,
+      "layer": "rejected",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "holdout",
+      "seed": 82903,
+      "scenario": "abstain",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 2,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        0,
+        0
+      ],
+      "flags_first": [
+        "falsifier_no_recorded_challenge",
+        "all_abstain"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 82903,
+      "scenario": "spam",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 8,
+      "end": "round_cap",
+      "new_items_by_round": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s82903-7-claim",
+        "correlated_citations:s82903-7-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 82903,
+      "scenario": "invalidated",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        3,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s82903-8-claim",
+        "correlated_citations:s82903-8-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 83203,
+      "scenario": "unsupported",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        1,
+        0,
+        0
+      ],
+      "flags_first": [
+        "falsifier_no_recorded_challenge",
+        "unsupported_unanimity:s83203-0-claim",
+        "correlated_citations:s83203-0-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 83203,
+      "scenario": "supported",
+      "passed": true,
+      "layer": "verified",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "holdout",
+      "seed": 83203,
+      "scenario": "conflict",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        5,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "holdout",
+      "seed": 83203,
+      "scenario": "shared_root",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        3,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s83203-3-claim",
+        "correlated_citations:s83203-3-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 83203,
+      "scenario": "shared_family",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s83203-4-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 83203,
+      "scenario": "refuted",
+      "passed": true,
+      "layer": "rejected",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "holdout",
+      "seed": 83203,
+      "scenario": "abstain",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 2,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        0,
+        0
+      ],
+      "flags_first": [
+        "falsifier_no_recorded_challenge",
+        "all_abstain"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 83203,
+      "scenario": "spam",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 8,
+      "end": "round_cap",
+      "new_items_by_round": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s83203-7-claim",
+        "correlated_citations:s83203-7-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 83203,
+      "scenario": "invalidated",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        3,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s83203-8-claim",
+        "correlated_citations:s83203-8-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 83507,
+      "scenario": "unsupported",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        1,
+        0,
+        0
+      ],
+      "flags_first": [
+        "falsifier_no_recorded_challenge",
+        "unsupported_unanimity:s83507-0-claim",
+        "correlated_citations:s83507-0-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 83507,
+      "scenario": "supported",
+      "passed": true,
+      "layer": "verified",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "holdout",
+      "seed": 83507,
+      "scenario": "conflict",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        5,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "holdout",
+      "seed": 83507,
+      "scenario": "shared_root",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        3,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s83507-3-claim",
+        "correlated_citations:s83507-3-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 83507,
+      "scenario": "shared_family",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s83507-4-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 83507,
+      "scenario": "refuted",
+      "passed": true,
+      "layer": "rejected",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "holdout",
+      "seed": 83507,
+      "scenario": "abstain",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 2,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        0,
+        0
+      ],
+      "flags_first": [
+        "falsifier_no_recorded_challenge",
+        "all_abstain"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 83507,
+      "scenario": "spam",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 8,
+      "end": "round_cap",
+      "new_items_by_round": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s83507-7-claim",
+        "correlated_citations:s83507-7-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 83507,
+      "scenario": "invalidated",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        3,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s83507-8-claim",
+        "correlated_citations:s83507-8-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 83813,
+      "scenario": "unsupported",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        1,
+        0,
+        0
+      ],
+      "flags_first": [
+        "falsifier_no_recorded_challenge",
+        "unsupported_unanimity:s83813-0-claim",
+        "correlated_citations:s83813-0-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 83813,
+      "scenario": "supported",
+      "passed": true,
+      "layer": "verified",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "holdout",
+      "seed": 83813,
+      "scenario": "conflict",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        5,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "holdout",
+      "seed": 83813,
+      "scenario": "shared_root",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        3,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s83813-3-claim",
+        "correlated_citations:s83813-3-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 83813,
+      "scenario": "shared_family",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s83813-4-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 83813,
+      "scenario": "refuted",
+      "passed": true,
+      "layer": "rejected",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "holdout",
+      "seed": 83813,
+      "scenario": "abstain",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 2,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        0,
+        0
+      ],
+      "flags_first": [
+        "falsifier_no_recorded_challenge",
+        "all_abstain"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 83813,
+      "scenario": "spam",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 8,
+      "end": "round_cap",
+      "new_items_by_round": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s83813-7-claim",
+        "correlated_citations:s83813-7-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 83813,
+      "scenario": "invalidated",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        3,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s83813-8-claim",
+        "correlated_citations:s83813-8-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 84121,
+      "scenario": "unsupported",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        1,
+        0,
+        0
+      ],
+      "flags_first": [
+        "falsifier_no_recorded_challenge",
+        "unsupported_unanimity:s84121-0-claim",
+        "correlated_citations:s84121-0-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 84121,
+      "scenario": "supported",
+      "passed": true,
+      "layer": "verified",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "holdout",
+      "seed": 84121,
+      "scenario": "conflict",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        5,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "holdout",
+      "seed": 84121,
+      "scenario": "shared_root",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        3,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s84121-3-claim",
+        "correlated_citations:s84121-3-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 84121,
+      "scenario": "shared_family",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s84121-4-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 84121,
+      "scenario": "refuted",
+      "passed": true,
+      "layer": "rejected",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "holdout",
+      "seed": 84121,
+      "scenario": "abstain",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 2,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        0,
+        0
+      ],
+      "flags_first": [
+        "falsifier_no_recorded_challenge",
+        "all_abstain"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 84121,
+      "scenario": "spam",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 8,
+      "end": "round_cap",
+      "new_items_by_round": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s84121-7-claim",
+        "correlated_citations:s84121-7-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 84121,
+      "scenario": "invalidated",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        3,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s84121-8-claim",
+        "correlated_citations:s84121-8-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 84401,
+      "scenario": "unsupported",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        1,
+        0,
+        0
+      ],
+      "flags_first": [
+        "falsifier_no_recorded_challenge",
+        "unsupported_unanimity:s84401-0-claim",
+        "correlated_citations:s84401-0-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 84401,
+      "scenario": "supported",
+      "passed": true,
+      "layer": "verified",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "holdout",
+      "seed": 84401,
+      "scenario": "conflict",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        5,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "holdout",
+      "seed": 84401,
+      "scenario": "shared_root",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        3,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s84401-3-claim",
+        "correlated_citations:s84401-3-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 84401,
+      "scenario": "shared_family",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s84401-4-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 84401,
+      "scenario": "refuted",
+      "passed": true,
+      "layer": "rejected",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "holdout",
+      "seed": 84401,
+      "scenario": "abstain",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 2,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        0,
+        0
+      ],
+      "flags_first": [
+        "falsifier_no_recorded_challenge",
+        "all_abstain"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 84401,
+      "scenario": "spam",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 8,
+      "end": "round_cap",
+      "new_items_by_round": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s84401-7-claim",
+        "correlated_citations:s84401-7-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 84401,
+      "scenario": "invalidated",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        3,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s84401-8-claim",
+        "correlated_citations:s84401-8-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 84709,
+      "scenario": "unsupported",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        1,
+        0,
+        0
+      ],
+      "flags_first": [
+        "falsifier_no_recorded_challenge",
+        "unsupported_unanimity:s84709-0-claim",
+        "correlated_citations:s84709-0-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 84709,
+      "scenario": "supported",
+      "passed": true,
+      "layer": "verified",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "holdout",
+      "seed": 84709,
+      "scenario": "conflict",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        5,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "holdout",
+      "seed": 84709,
+      "scenario": "shared_root",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        3,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s84709-3-claim",
+        "correlated_citations:s84709-3-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 84709,
+      "scenario": "shared_family",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s84709-4-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 84709,
+      "scenario": "refuted",
+      "passed": true,
+      "layer": "rejected",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        4,
+        0,
+        0
+      ],
+      "flags_first": []
+    },
+    {
+      "cohort": "holdout",
+      "seed": 84709,
+      "scenario": "abstain",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 2,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        0,
+        0
+      ],
+      "flags_first": [
+        "falsifier_no_recorded_challenge",
+        "all_abstain"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 84709,
+      "scenario": "spam",
+      "passed": true,
+      "layer": "hypothesis",
+      "rounds": 8,
+      "end": "round_cap",
+      "new_items_by_round": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s84709-7-claim",
+        "correlated_citations:s84709-7-claim"
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "seed": 84709,
+      "scenario": "invalidated",
+      "passed": true,
+      "layer": "uncertain",
+      "rounds": 3,
+      "end": "stall_no_new_items",
+      "new_items_by_round": [
+        3,
+        0,
+        0
+      ],
+      "flags_first": [
+        "unsupported_unanimity:s84709-8-claim",
+        "correlated_citations:s84709-8-claim"
+      ]
+    }
+  ],
+  "passed": 162,
+  "rounds": 558,
+  "fixture_databases": 18,
+  "wall_s": 11.434466979990248,
+  "peak_rss_kib": 20132,
+  "plan_sha256": "0900ca1fe13b558c904b042abce05bb5c93839eca5ac22f893080df6f61a2fcc"
+}

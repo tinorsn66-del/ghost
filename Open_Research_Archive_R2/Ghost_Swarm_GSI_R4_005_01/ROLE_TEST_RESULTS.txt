@@ -1,0 +1,17 @@
+test_abstain_and_cap (__main__.TestRoles.test_abstain_and_cap) ... ok
+test_borrowed_evidence (__main__.TestRoles.test_borrowed_evidence) ... ok
+test_graph (__main__.TestRoles.test_graph) ... ok
+test_immutable_role_history (__main__.TestRoles.test_immutable_role_history) ... ok
+test_invalid_claim_author (__main__.TestRoles.test_invalid_claim_author) ... ok
+test_missing_role (__main__.TestRoles.test_missing_role) ... ok
+test_no_external_role (__main__.TestRoles.test_no_external_role) ... ok
+test_record (__main__.TestRoles.test_record) ... ok
+test_replay (__main__.TestRoles.test_replay) ... ok
+test_rotation (__main__.TestRoles.test_rotation) ... ok
+test_same_family (__main__.TestRoles.test_same_family) ... ok
+test_wrong_actor (__main__.TestRoles.test_wrong_actor) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 2.302s
+
+OK

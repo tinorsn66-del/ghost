@@ -1,0 +1,32 @@
+{
+  "status": "verified raw R15 factorial comparison",
+  "success": 50,
+  "solvable": 132,
+  "nontrivial": 7,
+  "files": [
+    {
+      "path": "BioNeuron/BN09_R15_Adaptive_Cell/logs/factorial-20261222-210912-853906/seed-0/tasks.csv",
+      "sha256": "26eab47f23bc90aa960e5419e103422dcdf9ac27cecb08e149c3f6edaaf9ef4b"
+    },
+    {
+      "path": "BioNeuron/BN09_R15_Adaptive_Cell/logs/factorial-20261222-210912-853906/seed-1/tasks.csv",
+      "sha256": "9e0c497e69804ffa1ebbfebbf115a92a4bcbe4eaf0f15e3efd283e5e10fdc876"
+    },
+    {
+      "path": "BioNeuron/BN09_R15_Adaptive_Cell/logs/factorial-20261222-210912-853906/seed-2/tasks.csv",
+      "sha256": "e5acd5142b114edd53d2cba4ab1db1a9da55e65bb9a31c3b0976a361d51522a4"
+    },
+    {
+      "path": "BioNeuron/BN09_R15_Adaptive_Cell/logs/factorial-20261222-210912-853906/seed-3/tasks.csv",
+      "sha256": "059faa6460c52e84c300a16332cce33016839bbc27c062a781266ad80d4d92d1"
+    },
+    {
+      "path": "BioNeuron/BN09_R15_Adaptive_Cell/logs/factorial-20261222-210912-853906/seed-4/tasks.csv",
+      "sha256": "4583f574f800581a6c689ed8541cd021f3ef750a8cf559db57059700dc01e02b"
+    },
+    {
+      "path": "BioNeuron/BN09_R15_Adaptive_Cell/logs/factorial-20261222-210912-853906/seed-5/tasks.csv",
+      "sha256": "7067066b6434c9f583f8374158e35a74cf2f5eb14e83d80afba371fe5ed83aa0"
+    }
+  ]
+}

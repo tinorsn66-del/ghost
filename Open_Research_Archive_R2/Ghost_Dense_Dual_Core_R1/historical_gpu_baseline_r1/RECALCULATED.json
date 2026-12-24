@@ -1,0 +1,148 @@
+{
+  "tests": [
+    {
+      "test": 1,
+      "neurons": 10000,
+      "synapses": 2000000,
+      "phase_seconds": [
+        0.0352676,
+        0.035183,
+        0.0352599
+      ],
+      "tick_s": 2837.939466751174,
+      "ms_tick": 0.35236833333333334,
+      "synapse_slots_per_s": 5675878933.502349,
+      "reported_Gsyn_s": 5.67588,
+      "reported_named_buffers_MiB": 15.3351
+    },
+    {
+      "test": 2,
+      "neurons": 100000,
+      "synapses": 20000000,
+      "phase_seconds": [
+        0.396861,
+        0.397366,
+        0.397629
+      ],
+      "tick_s": 251.70826005826206,
+      "ms_tick": 3.9728533333333336,
+      "synapse_slots_per_s": 5034165201.165241,
+      "reported_Gsyn_s": 5.03417,
+      "reported_named_buffers_MiB": 153.351
+    },
+    {
+      "test": 3,
+      "neurons": 500000,
+      "synapses": 100000000,
+      "phase_seconds": [
+        1.97026,
+        1.9693,
+        1.97003
+      ],
+      "tick_s": 50.76494308403798,
+      "ms_tick": 19.698633333333333,
+      "synapse_slots_per_s": 5076494308.403798,
+      "reported_Gsyn_s": 5.0765,
+      "reported_named_buffers_MiB": 766.754
+    },
+    {
+      "test": 4,
+      "neurons": 1000000,
+      "synapses": 200000000,
+      "phase_seconds": [
+        4.92582,
+        4.92657,
+        4.92272
+      ],
+      "tick_s": 20.304417361359747,
+      "ms_tick": 49.250366666666665,
+      "synapse_slots_per_s": 4060883472.2719493,
+      "reported_Gsyn_s": 4.06088,
+      "reported_named_buffers_MiB": 1533.51
+    },
+    {
+      "test": 5,
+      "neurons": 2000000,
+      "synapses": 400000000,
+      "phase_seconds": [
+        18.5674,
+        18.5461,
+        18.5008
+      ],
+      "tick_s": 5.394296071334171,
+      "ms_tick": 185.381,
+      "synapse_slots_per_s": 2157718428.5336685,
+      "reported_Gsyn_s": 2.15772,
+      "reported_named_buffers_MiB": 3067.02
+    },
+    {
+      "test": 6,
+      "neurons": 2000000,
+      "synapses": 400000000,
+      "phase_seconds": [
+        17.3967,
+        17.4278,
+        17.4357
+      ],
+      "tick_s": 5.740506159563109,
+      "ms_tick": 174.20066666666668,
+      "synapse_slots_per_s": 2296202463.8252435,
+      "reported_Gsyn_s": 2.2962,
+      "reported_named_buffers_MiB": 2304.08
+    },
+    {
+      "test": 7,
+      "neurons": 2000000,
+      "synapses": 400000000,
+      "phase_seconds": [
+        17.3964,
+        17.4395,
+        17.3903
+      ],
+      "tick_s": 5.744243310828665,
+      "ms_tick": 174.0873333333333,
+      "synapse_slots_per_s": 2297697324.331466,
+      "reported_Gsyn_s": 2.2977,
+      "reported_named_buffers_MiB": 2304.08
+    },
+    {
+      "test": 8,
+      "neurons": 2000000,
+      "synapses": 400000000,
+      "phase_seconds": [
+        17.9841,
+        17.9917,
+        18.0094
+      ],
+      "tick_s": 5.5570786067292515,
+      "ms_tick": 179.95066666666668,
+      "synapse_slots_per_s": 2222831442.6917005,
+      "reported_Gsyn_s": 2.22283,
+      "reported_named_buffers_MiB": 2304.08
+    }
+  ],
+  "FP16_vs_FP32_speed_percent": 6.418077236596886,
+  "FP16_buffer_reduction_percent": 24.875612157729655,
+  "Mega_3M": {
+    "global_memory_reported_MiB": 10968.1,
+    "global_memory_GiB": 10.71103515625,
+    "named_buffers_soft_mode_bytes": 3780252000,
+    "graph_sum": 600000000,
+    "left_to_right_reported": 150026794,
+    "right_to_left_reported": 149964437
+  },
+  "cpu_12thread_GFLOPS": [
+    153.84,
+    142.97,
+    139.47,
+    143.46,
+    144.69
+  ],
+  "cpu_16thread_GFLOPS": [
+    178.23,
+    171.05,
+    200.7,
+    204.93,
+    189.65
+  ]
+}

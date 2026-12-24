@@ -1,0 +1,15 @@
+#define CELL 0
+#define DRIVE 6300
+#define FIELD 7100
+#define OUT_CELL 7700
+#define OUT_DELTA 14000
+#define OUT_BASE 14600
+#define OUT_MASK 15200
+#define OUT_PLASTIC 15230
+#define OUT_INVALID 15330
+#define WORDS 15430
+#define N 100
+#define L 63
+#define D 800
+#define C 600
+#define ITEMS 100

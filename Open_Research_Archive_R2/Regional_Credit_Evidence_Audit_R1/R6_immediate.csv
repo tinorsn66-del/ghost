@@ -1,0 +1,4 @@
+mechanism,firing_changed,mask_changed,nonzero_phi,nonzero_voltage,rows
+native,0.0,0.0,56.0,0.0,56.0
+shuffle,0.0,0.0,56.0,45.0,56.0
+tc,0.0,0.0,88.0,67.0,88.0

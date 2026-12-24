@@ -1,0 +1,21 @@
+test_conflict_retention (test_swarm_r3.TestR3.test_conflict_retention) ... ok
+test_immutable_proofs (test_swarm_r3.TestR3.test_immutable_proofs) ... ok
+test_initial_wrong_result (test_swarm_r3.TestR3.test_initial_wrong_result) ... ok
+test_join_leave_fence (test_swarm_r3.TestR3.test_join_leave_fence) ... ok
+test_new_dependency_after_quarantine (test_swarm_r3.TestR3.test_new_dependency_after_quarantine) ... ok
+test_no_plain_vote (test_swarm_r3.TestR3.test_no_plain_vote) ... ok
+test_prioritize_independent (test_swarm_r3.TestR3.test_prioritize_independent) ... ok
+test_quarantine_open_and_claimed (test_swarm_r3.TestR3.test_quarantine_open_and_claimed) ... ok
+test_revision_pending_blocks_indirect_claim (test_swarm_r3.TestR3.test_revision_pending_blocks_indirect_claim) ... ok
+test_same_task_parallel (test_swarm_r3.TestR3.test_same_task_parallel) ... ok
+test_self_reviewer (test_swarm_r3.TestR3.test_self_reviewer) ... ok
+test_stale_fixture_and_revision_conflict (test_swarm_r3.TestR3.test_stale_fixture_and_revision_conflict) ... ok
+test_stop_integrity (test_swarm_r3.TestR3.test_stop_integrity) ... ok
+test_transitive_quarantine (test_swarm_r3.TestR3.test_transitive_quarantine) ... ok
+test_two_independent_proofs (test_swarm_r3.TestR3.test_two_independent_proofs) ... ok
+test_wrong_observation_or_hash (test_swarm_r3.TestR3.test_wrong_observation_or_hash) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.089s
+
+OK

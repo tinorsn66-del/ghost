@@ -1,0 +1,17 @@
+test_approval (test_swarm.Test.test_approval) ... ok
+test_content_dedup (test_swarm.Test.test_content_dedup) ... ok
+test_failure_retention (test_swarm.Test.test_failure_retention) ... ok
+test_finish_owner (test_swarm.Test.test_finish_owner) ... ok
+test_invalid_source (test_swarm.Test.test_invalid_source) ... ok
+test_memory_hash_fts (test_swarm.Test.test_memory_hash_fts) ... ok
+test_no_retry_after_restart (test_swarm.Test.test_no_retry_after_restart) ... ok
+test_parallel_claim (test_swarm.Test.test_parallel_claim) ... ok
+test_restart_memory_and_stop (test_swarm.Test.test_restart_memory_and_stop) ... ok
+test_source_binding (test_swarm.Test.test_source_binding) ... ok
+test_source_conflict (test_swarm.Test.test_source_conflict) ... ok
+test_source_dedup (test_swarm.Test.test_source_dedup) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.037s
+
+OK

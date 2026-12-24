@@ -1,0 +1,3 @@
+exposure,arms,first_action_diff,next_stop_diff,next_success_diff,outcome_diff,stop_diff,success_diff
+exposed,27.0,0.0,0.0,0.0,0.0,0.0,0.0
+no_exposure,42.0,0.0,0.0,0.0,0.0,0.0,0.0

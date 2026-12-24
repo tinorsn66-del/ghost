@@ -1,0 +1,86 @@
+{
+  "0": {
+    "tasks": 16,
+    "wide_ticks": 1612,
+    "half_ticks": 1612,
+    "neutral_ticks": 512,
+    "success_diff": 0,
+    "stop_diff": 0,
+    "outcome_diff": 0,
+    "ticks_diff": 0,
+    "spikes_diff": 0,
+    "last_action_diff": 0,
+    "action_sequence_diff": 0,
+    "packed_action_sequence_diff": 0,
+    "max_abs_w": 0.0001220703125,
+    "max_abs_e": 0.0,
+    "max_rel_w": 0.0004803895878295023,
+    "max_rel_e": 0.0,
+    "max_chem": 4.351139068603516e-06,
+    "underflow_w": 0,
+    "underflow_e": 0,
+    "stagnation_w": 0,
+    "stagnation_e": 0,
+    "ref_nonzero_half_zero_w": 0,
+    "ref_nonzero_half_zero_e": 0,
+    "sign_diff_w": 0,
+    "sign_diff_e": 0,
+    "sat_diff": 0,
+    "roundsign_w": 0,
+    "roundsign_e": 0,
+    "sat_round": 0,
+    "neutral_spikes": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  "1": {
+    "tasks": 16,
+    "wide_ticks": 1984,
+    "half_ticks": 1764,
+    "neutral_ticks": 512,
+    "success_diff": 1,
+    "stop_diff": 3,
+    "outcome_diff": 4,
+    "ticks_diff": 5,
+    "spikes_diff": 12,
+    "last_action_diff": 3,
+    "action_sequence_diff": 7,
+    "packed_action_sequence_diff": 0,
+    "max_abs_w": 0.5708080530166626,
+    "max_abs_e": 0.23724421858787537,
+    "max_rel_w": 12.797435305106884,
+    "max_rel_e": 14.61438070136498,
+    "max_chem": 0.40208597481250763,
+    "underflow_w": 66773,
+    "underflow_e": 0,
+    "stagnation_w": 3282564,
+    "stagnation_e": 809364,
+    "ref_nonzero_half_zero_w": 217074,
+    "ref_nonzero_half_zero_e": 0,
+    "sign_diff_w": 0,
+    "sign_diff_e": 648066,
+    "sat_diff": 0,
+    "roundsign_w": 0,
+    "roundsign_e": 0,
+    "sat_round": 0,
+    "neutral_spikes": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  "FP16_gate": "FAIL",
+  "FP32_packed12_small_comparator": "exact in recorded complete test lanes; no full-scale acceptance"
+}

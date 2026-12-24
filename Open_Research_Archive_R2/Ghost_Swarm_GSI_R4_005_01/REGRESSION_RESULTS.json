@@ -1,0 +1,116 @@
+[
+  {
+    "name": "baseline",
+    "mutation": null,
+    "returncode": 0,
+    "detected": true,
+    "assertion_failures": 0,
+    "errors": 0,
+    "wall_s": 2.1626472269999795,
+    "source_sha256": "3db83216ca3348d25ac6be00495b911c6783d7c12c2b6ed114b4337a95d7ecf5"
+  },
+  {
+    "name": "one_support_enough",
+    "mutation": [
+      "elif ps>=2:",
+      "elif ps>=1:"
+    ],
+    "returncode": 1,
+    "detected": true,
+    "assertion_failures": 4,
+    "errors": 0,
+    "wall_s": 2.202035926980898,
+    "source_sha256": "eb0d9d05641d5c7859461dc4f920f5631f0f3a782c482d59aa4cf9effdc6ab03"
+  },
+  {
+    "name": "one_refutation_enough",
+    "mutation": [
+      "elif ns>=2:",
+      "elif ns>=1:"
+    ],
+    "returncode": 1,
+    "detected": true,
+    "assertion_failures": 1,
+    "errors": 0,
+    "wall_s": 2.33915799803799,
+    "source_sha256": "9bc967bfe23025e0e9f5051a6d36750e81e51c0824f9fb7cb2821b6a5202fb4b"
+  },
+  {
+    "name": "count_reviews_ignore_lineage",
+    "mutation": [
+      "return sum(add(f,set()) for f in sorted(edges))",
+      "return len(reviews)"
+    ],
+    "returncode": 1,
+    "detected": true,
+    "assertion_failures": 2,
+    "errors": 0,
+    "wall_s": 2.1405636629788205,
+    "source_sha256": "9b8aa4ba56b91b815b813147675be32775f91aa4aba25c497c7fc5a92e7947a4"
+  },
+  {
+    "name": "ignore_contrary_evidence",
+    "mutation": [
+      "if ps and ns:",
+      "if False:"
+    ],
+    "returncode": 1,
+    "detected": true,
+    "assertion_failures": 1,
+    "errors": 0,
+    "wall_s": 2.358959260978736,
+    "source_sha256": "69ddcce911e2fce4c027080db52becac9b78508cf297811f64149a070366a539"
+  },
+  {
+    "name": "ignore_invalidations",
+    "mutation": [
+      "return not rows",
+      "return True"
+    ],
+    "returncode": 1,
+    "detected": true,
+    "assertion_failures": 1,
+    "errors": 0,
+    "wall_s": 2.1336967569659464,
+    "source_sha256": "9cae3fe1c2cda7d43edf4a97e33c401669f098b1b83ad45cb4bb32b46b0e3be5"
+  },
+  {
+    "name": "stop_unlocked",
+    "mutation": [
+      "STOP = 1",
+      "STOP = 0"
+    ],
+    "returncode": 1,
+    "detected": true,
+    "assertion_failures": 1,
+    "errors": 0,
+    "wall_s": 2.0872148780035786,
+    "source_sha256": "952ff3982eba6eccb874821d5bb6386ccc9d7203c2363b2d73e1a99fc09fc735"
+  },
+  {
+    "name": "stall_threshold_changed",
+    "mutation": [
+      "STALL_ROUNDS = 2",
+      "STALL_ROUNDS = 1"
+    ],
+    "returncode": 1,
+    "detected": true,
+    "assertion_failures": 1,
+    "errors": 0,
+    "wall_s": 2.225269031012431,
+    "source_sha256": "cefd1befdac5af1a6e814565693162567d1fbc9873cd5aec7f92d7dcada34fd4"
+  },
+  {
+    "name": "round_limit_changed",
+    "mutation": [
+      "MAX_ROUNDS = 8",
+      "MAX_ROUNDS = 9"
+    ],
+    "returncode": 1,
+    "detected": true,
+    "assertion_failures": 1,
+    "errors": 0,
+    "wall_s": 2.293886644009035,
+    "source_sha256": "6d9757c0a5e055a71747aaea855447b4ab67a719ef2b68d9417afe3320247ca6"
+  }
+]

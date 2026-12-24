@@ -1,0 +1,329 @@
+#version 450
+#extension GL_GOOGLE_include_directive : require
+#include "cell_layout.h"
+layout(local_size_x=64) in;
+layout(set=0,binding=0,std430) buffer Data {uint b[];} data;
+#define B(i) data.b[i]
+#define F(i) uintBitsToFloat(B(i))
+#define U(f) floatBitsToUint(f)
+#define FROM(u) uintBitsToFloat(u)
+#define BN_D 8
+#define BN_C 20
+#define BN_EFFECTS 6
+#define EXC 0
+#define INH 1
+#define PLASTIC 2
+#define THRESH 3
+#define RECOVERY 4
+#define RELEASE 5
+struct BNCell{float v;float threshold;float recovery;float rate;float adaptation;float last_current;float dendrite[8];float gate[6];float receptor[20];float reserve[20];uint transmitters;uint refractory;uint fired;};
+struct BNMod {float effect[6];};
+float clip(float x,float lo,float hi){return x<lo?lo:x>hi?hi:x;}
+float relax(float x,float target,float alpha){return x+alpha*(target-x);}
+#define bn_read_receptor(c,k) c.receptor[k]
+#define bn_read_reserve(c,k) c.reserve[k]
+#define bn_write_receptor(c,k,v) c.receptor[k]=(v)
+#define bn_write_reserve(c,k,v) c.reserve[k]=(v)
+bool invalid_div=false;
+const float baseline[20]=float[20](.35,.40,.20,.30,.15,.25,.50,.15,.15,.15,.20,.15,.10,.10,.10,.25,.10,.10,.20,.10);
+/* Integer restoring division for finite binary32 operands under CPU FTZ/DAZ.
+   mantissa normalized A/B in [1,2), remainder <B, 2*remainder <2^25,
+   hence 32-bit exact; 23 quotient fraction digits plus remainder for RNE.
+   e=-127 requires rounding on the subnormal grid then FTZ unless reaches min normal.
+   NaN/Inf input fallback unverified; no such operands in finite diagnostic. */
+uint softdivbits(uint ua,uint ub){
+ uint sa=(ua^ub)&0x80000000u;
+ uint ea=(ua>>23)&255u,eb=(ub>>23)&255u;
+ if(ea==255u||eb==255u){invalid_div=true;return 0u;}
+ if(eb==0u){invalid_div=true;return 0u;}
+ if(ea==0u)return sa;
+ uint a=(ua&0x7fffffu)|0x800000u,b=(ub&0x7fffffu)|0x800000u;
+ int ex=int(ea)-int(eb);
+ if(a<b){a<<=1;ex--;}
+ if(ex>127)return sa|0x7f800000u;
+ if(ex<-127)return sa;
+ int n=ex==-127?22:23;
+ uint q=1u,rem=a-b;
+ for(int k=0;k<n;k++){rem<<=1;q<<=1;if(rem>=b){rem-=b;q|=1u;}}
+ uint twice=rem<<1;
+ if(twice>b||(twice==b&&(q&1u)!=0u))q++;
+ if(ex==-127)return sa|(q==0x800000u?0x00800000u:0u);
+ if(q==0x1000000u){q>>=1;ex++;if(ex>127)return sa|0x7f800000u;}
+ return sa|(uint(ex+127)<<23)|(q&0x7fffffu);
+}
+float softdivide(float a,float b){return FROM(softdivbits(U(a),U(b)));}
+
+BNMod mod_cell(BNCell c,float delta[BN_C],uint mask){
+    BNMod m;for(uint j=0u;j<6u;j++)m.effect[j]=0.f;
+    if((mask&(1u<<0))!=0u){
+        float x=delta[0]*bn_read_receptor(c,0);
+        m.effect[EXC]+=x*(.8f);
+    }
+    if((mask&(1u<<1))!=0u){
+        float x=delta[1]*bn_read_receptor(c,1);
+        m.effect[INH]+=x*(.9f);
+        m.effect[RECOVERY]+=x*(.2f);
+    }
+    if((mask&(1u<<2))!=0u){
+        float x=delta[2]*bn_read_receptor(c,2);
+        m.effect[EXC]+=x*(.3f);
+        m.effect[THRESH]+=x*(-.35f);
+    }
+    if((mask&(1u<<3))!=0u){
+        float x=delta[3]*bn_read_receptor(c,3);
+        m.effect[INH]+=x*(.65f);
+        m.effect[RECOVERY]+=x*(.15f);
+    }
+    if((mask&(1u<<4))!=0u){
+        float x=delta[4]*bn_read_receptor(c,4);
+        m.effect[INH]+=x*(.25f);
+        m.effect[THRESH]+=x*(.25f);
+        m.effect[RECOVERY]+=x*(.5f);
+    }
+    if((mask&(1u<<5))!=0u){
+        float x=delta[5]*bn_read_receptor(c,5);
+        m.effect[EXC]+=x*(.1f);
+        m.effect[THRESH]+=x*(-.12f);
+    }
+    if((mask&(1u<<6))!=0u){
+        float x=delta[6]*bn_read_receptor(c,6);
+        m.effect[EXC]+=x*(.05f);
+        m.effect[INH]+=x*(.15f);
+        m.effect[THRESH]+=x*(.1f);
+        m.effect[RECOVERY]+=x*(.2f);
+    }
+    if((mask&(1u<<7))!=0u){
+        float x=delta[7]*bn_read_receptor(c,7);
+        m.effect[INH]+=x*(.12f);
+        m.effect[THRESH]+=x*(.15f);
+        m.effect[RECOVERY]+=x*(-.25f);
+    }
+    if((mask&(1u<<8))!=0u){
+        float x=delta[8]*bn_read_receptor(c,8);
+        m.effect[INH]+=x*(.10f);
+    }
+    if((mask&(1u<<9))!=0u){
+        float x=delta[9]*bn_read_receptor(c,9);
+        m.effect[INH]+=x*(.15f);
+        m.effect[RECOVERY]+=x*(-.15f);
+    }
+    if((mask&(1u<<10))!=0u){
+        float x=delta[10]*bn_read_receptor(c,10);
+        m.effect[EXC]+=x*(.05f);
+        m.effect[THRESH]+=x*(-.1f);
+    }
+    if((mask&(1u<<11))!=0u){
+        float x=delta[11]*bn_read_receptor(c,11);
+        m.effect[EXC]+=x*(.08f);
+        m.effect[THRESH]+=x*(.15f);
+    }
+    if((mask&(1u<<12))!=0u){
+        float x=delta[12]*bn_read_receptor(c,12);
+        m.effect[THRESH]+=x*(.1f);
+        m.effect[RECOVERY]+=x*(.2f);
+    }
+    if((mask&(1u<<13))!=0u){
+        float x=delta[13]*bn_read_receptor(c,13);
+        m.effect[EXC]+=x*(.2f);
+        m.effect[THRESH]+=x*(-.2f);
+    }
+    if((mask&(1u<<14))!=0u){
+        float x=delta[14]*bn_read_receptor(c,14);
+        m.effect[INH]+=x*(.15f);
+        m.effect[THRESH]+=x*(.15f);
+    }
+    if((mask&(1u<<15))!=0u){
+        float x=delta[15]*bn_read_receptor(c,15);
+        m.effect[EXC]+=x*(.3f);
+        m.effect[THRESH]+=x*(-.6f);
+    }
+    if((mask&(1u<<16))!=0u){
+        float x=delta[16]*bn_read_receptor(c,16);
+        m.effect[EXC]+=x*(.15f);
+        m.effect[THRESH]+=x*(-.2f);
+    }
+    if((mask&(1u<<17))!=0u){
+        float x=delta[17]*bn_read_receptor(c,17);
+        m.effect[INH]+=x*(.1f);
+        m.effect[THRESH]+=x*(.15f);
+        m.effect[RECOVERY]+=x*(.45f);
+    }
+    if((mask&(1u<<18))!=0u){
+        float x=delta[18]*bn_read_receptor(c,18);
+        m.effect[EXC]+=x*(.3f);
+        m.effect[THRESH]+=x*(-.4f);
+        m.effect[RECOVERY]+=x*(-.15f);
+    }
+    if((mask&(1u<<19))!=0u){
+        float x=delta[19]*bn_read_receptor(c,19);
+        m.effect[INH]+=x*(.2f);
+        m.effect[THRESH]+=x*(.25f);
+        m.effect[RECOVERY]+=x*(.4f);
+    }
+
+    m.effect[EXC]=clip(m.effect[EXC],-1,1);
+    m.effect[INH]=clip(m.effect[INH],-1,1);
+    m.effect[THRESH]=clip(m.effect[THRESH],-1,1);
+    m.effect[RECOVERY]=clip(m.effect[RECOVERY],-1,1);
+    return m;
+}
+float mod_plastic(BNCell c,float delta[BN_C],uint mask){
+    float m=0;
+    if((mask&(1u<<0))!=0u){
+        float x=delta[0]*bn_read_receptor(c,0);
+        m+=x*(.1f);
+    }
+    if((mask&(1u<<2))!=0u){
+        float x=delta[2]*bn_read_receptor(c,2);
+        m+=x*(.6f);
+    }
+    if((mask&(1u<<4))!=0u){
+        float x=delta[4]*bn_read_receptor(c,4);
+        m+=x*(-.2f);
+    }
+    if((mask&(1u<<5))!=0u){
+        float x=delta[5]*bn_read_receptor(c,5);
+        m+=x*(1);
+    }
+    if((mask&(1u<<6))!=0u){
+        float x=delta[6]*bn_read_receptor(c,6);
+        m+=x*(.15f);
+    }
+    if((mask&(1u<<7))!=0u){
+        float x=delta[7]*bn_read_receptor(c,7);
+        m+=x*(.1f);
+    }
+    if((mask&(1u<<8))!=0u){
+        float x=delta[8]*bn_read_receptor(c,8);
+        m+=x*(.3f);
+    }
+    if((mask&(1u<<9))!=0u){
+        float x=delta[9]*bn_read_receptor(c,9);
+        m+=x*(.12f);
+    }
+    if((mask&(1u<<10))!=0u){
+        float x=delta[10]*bn_read_receptor(c,10);
+        m+=x*(.35f);
+    }
+    if((mask&(1u<<11))!=0u){
+        float x=delta[11]*bn_read_receptor(c,11);
+        m+=x*(.1f);
+    }
+    if((mask&(1u<<12))!=0u){
+        float x=delta[12]*bn_read_receptor(c,12);
+        m+=x*(-.2f);
+    }
+    if((mask&(1u<<13))!=0u){
+        float x=delta[13]*bn_read_receptor(c,13);
+        m+=x*(.15f);
+    }
+    if((mask&(1u<<14))!=0u){
+        float x=delta[14]*bn_read_receptor(c,14);
+        m+=x*(-.3f);
+    }
+    if((mask&(1u<<15))!=0u){
+        float x=delta[15]*bn_read_receptor(c,15);
+        m+=x*(.4f);
+    }
+    if((mask&(1u<<16))!=0u){
+        float x=delta[16]*bn_read_receptor(c,16);
+        m+=x*(.15f);
+    }
+    if((mask&(1u<<17))!=0u){
+        float x=delta[17]*bn_read_receptor(c,17);
+        m+=x*(-.45f);
+    }
+    if((mask&(1u<<18))!=0u){
+        float x=delta[18]*bn_read_receptor(c,18);
+        m+=x*(.1f);
+    }
+    if((mask&(1u<<19))!=0u){
+        float x=delta[19]*bn_read_receptor(c,19);
+        m+=x*(-.25f);
+    }
+
+    return clip(m,-1,1);
+}
+void cell_step_delta(inout BNCell c,float drive[BN_D],float delta[BN_C],float receptor_base[BN_C],uint mask){
+    uint k;
+    BNMod m=mod_cell(c,delta,mask);
+    float v=c.v, dend=0, gna,gk,gca,gslow,gh,intrinsic, threshold;
+    c.fired=0;
+    for(k=0;k<BN_D;k++){
+        /* Branch-local leak and saturation, before somatic integration. */
+        c.dendrite[k]=clip(.70f*c.dendrite[k]+drive[k],-12,12);
+        dend+=c.dendrite[k]==0?c.dendrite[k]:softdivide(c.dendrite[k],1+.12f*abs(c.dendrite[k]));
+    }
+    /* Six distinct bounded gate states with different kinetics. */
+    c.gate[0]=relax(c.gate[0],clip(softdivide(v+65,30.f),0,1),.45f); /* Na activation */
+    c.gate[1]=relax(c.gate[1],clip(softdivide(-v-38,35.f),0,1),.12f); /* Na inactivation */
+    c.gate[2]=relax(c.gate[2],clip(softdivide(v+70,45.f),0,1),.10f); /* K activation */
+    c.gate[3]=relax(c.gate[3],clip(softdivide(v+55,40.f),0,1),.07f); /* Ca activation */
+    c.gate[4]=relax(c.gate[4],clip(c.gate[3]*.85f+c.rate*2,0,1),.025f); /* slow K */
+    c.gate[5]=relax(c.gate[5],clip(softdivide(-v-55,35.f),0,1),.045f); /* HCN-like */
+    gna=.11f*c.gate[0]*c.gate[0]*c.gate[0]*c.gate[1];
+    gk=.22f*c.gate[2]*c.gate[2]*c.gate[2]*c.gate[2];
+    gca=.025f*c.gate[3]*c.gate[3];
+    gslow=.07f*c.gate[4];
+    gh=.018f*c.gate[5];
+    intrinsic=.09f*(-66-v)+gna*(50-v)+gk*(-90-v)+gca*(120-v)+gslow*(-90-v)+gh*(-30-v);
+    c.last_current=dend+intrinsic+3*m.effect[EXC]-3*m.effect[INH]-c.adaptation;
+    c.adaptation=clip(c.adaptation*(.975f-.01f*m.effect[RECOVERY]),0,8);
+    c.recovery=clip(c.recovery*.91f,0,1);
+    threshold=c.threshold+6*m.effect[THRESH]+4*c.recovery;
+    if(c.refractory!=0u){--c.refractory;c.v=-67;}
+    else{
+        c.v=clip(v+c.last_current,-90,40);
+        if(c.v>=threshold){
+            c.fired=1;c.v=-67;
+            c.refractory=uint(clip(3+2*m.effect[RECOVERY],1,5));
+            c.adaptation=clip(c.adaptation+.7f,0,8);
+            c.recovery=1;
+        }
+    }
+    /* Homeostasis adapts slowly toward a 2.5f% model firing rate. */
+    c.rate=relax(c.rate,float(c.fired),.005f);
+    c.threshold=clip(c.threshold+.025f*(c.rate-.025f),-55,-44);
+    /* Local concentration / activity dependent receptor adaptation.
+       No external mood targets. Receptors are not tied to one shared profile. */
+    float activity_term=.15f*(.025f-c.rate);
+    for(k=0;k<BN_C;k++){
+        float target=clip(receptor_base[k]+activity_term,.5f,1.5f);
+        bn_write_receptor(c,k,clip(relax(bn_read_receptor(c,k),target,.0004f),.5f,1.5f));
+    }
+    /* The reference scans all channels. Reserve updates are independent;
+       iterate just the expressed transmitter bits from low to high. */
+    uint expressed=c.transmitters & ((1u<<BN_C)-1u);
+    while(expressed!=0u){
+        k=uint(findLSB(expressed));
+        expressed&=expressed-1;
+        bn_write_reserve(c,k,relax(bn_read_reserve(c,k),1,.003f));
+    }
+}
+
+bool finiteword(uint x){return ((x>>23)&255u)!=255u;}
+void main(){
+ uint i=gl_GlobalInvocationID.x;if(i>=100u)return;uint a=CELL+i*L,r=i*3u/10u;
+ BNCell c;c.v=F(a);c.threshold=F(a+1);c.recovery=F(a+2);c.rate=F(a+3);c.adaptation=F(a+4);c.last_current=F(a+5);
+ for(uint k=0;k<8u;k++)c.dendrite[k]=F(a+6u+k);
+ for(uint k=0;k<6u;k++)c.gate[k]=F(a+14u+k);
+ for(uint k=0;k<20u;k++){c.receptor[k]=F(a+20u+2u*k);c.reserve[k]=F(a+21u+2u*k);}
+ c.transmitters=B(a+60);c.refractory=B(a+61);c.fired=B(a+62);
+ for(uint k=0;k<60u;k++)if(!finiteword(B(a+k)))invalid_div=true;
+ float drive[8],delta[20],base[20];uint mask=0u;
+ for(uint k=0;k<8u;k++){drive[k]=F(DRIVE+i*8u+k);if(!finiteword(U(drive[k])))invalid_div=true;}
+ for(uint k=0;k<20u;k++){float field=F(FIELD+r*20u+k);if(!finiteword(U(field)))invalid_div=true;delta[k]=field-baseline[k];if(delta[k]!=0.f)mask|=1u<<k;base[k]=1.f-.6f*delta[k];}
+ if(i==0u||((i-1u)*3u/10u)!=r){for(uint k=0;k<20u;k++){B(OUT_DELTA+r*20u+k)=U(delta[k]);B(OUT_BASE+r*20u+k)=U(base[k]);}B(OUT_MASK+r)=mask;}
+ if(!invalid_div)cell_step_delta(c,drive,delta,base,mask);
+ if(invalid_div){B(OUT_INVALID+i)=1u;return;}
+ a=OUT_CELL+i*L;
+ B(a)=U(c.v);B(a+1)=U(c.threshold);B(a+2)=U(c.recovery);B(a+3)=U(c.rate);B(a+4)=U(c.adaptation);B(a+5)=U(c.last_current);
+ for(uint k=0;k<8u;k++)B(a+6u+k)=U(c.dendrite[k]);
+ for(uint k=0;k<6u;k++)B(a+14u+k)=U(c.gate[k]);
+ for(uint k=0;k<20u;k++){B(a+20u+2u*k)=U(c.receptor[k]);B(a+21u+2u*k)=U(c.reserve[k]);}
+ B(a+60)=c.transmitters;B(a+61)=c.refractory;B(a+62)=c.fired;
+ float pl=mod_plastic(c,delta,mask);B(OUT_PLASTIC+i)=U(pl);
+ for(uint k=0;k<60u;k++)if(!finiteword(B(a+k)))invalid_div=true;
+ if(!finiteword(U(pl)))invalid_div=true;
+ B(OUT_INVALID+i)=invalid_div?1u:0u;
+}

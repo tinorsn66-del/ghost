@@ -1,0 +1,9 @@
+{
+  "shared_error_sqlite": 12,
+  "shared_error_turns": 48,
+  "rotation_sqlite": 5,
+  "rotation_turns": 120,
+  "intentional_rule_mutations_detected": 8,
+  "historical_graph_nodes": 24,
+  "historical_graph_edges": 32
+}

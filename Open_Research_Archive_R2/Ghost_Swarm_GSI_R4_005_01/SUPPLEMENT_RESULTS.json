@@ -1,0 +1,1251 @@
+{
+  "classification": "only local synthetic reproduction and historical provider-recorded opinions; no new model calls",
+  "STOP": 1,
+  "external_calls": 0,
+  "shared_error_cases": [
+    {
+      "seed": 91103,
+      "operands": [
+        5,
+        7
+      ],
+      "flawed_value": 2,
+      "direct_value": 12,
+      "counting_value": 12,
+      "before": "uncertain",
+      "unanimity_flags": [
+        "falsifier_no_recorded_challenge",
+        "unsupported_unanimity:h",
+        "correlated_citations:h"
+      ],
+      "contradiction": "uncertain",
+      "after_invalidation": "rejected",
+      "archived": {
+        "number": 1,
+        "assignment": {
+          "falsifier": "a",
+          "proposer": "b",
+          "reproducer": "c",
+          "archiver": "d"
+        },
+        "archive": {
+          "claims": {
+            "h": {
+              "layer": "rejected",
+              "reason": "fixture criterion: two independent refuting roots/families"
+            }
+          },
+          "graph_digest": "be21299ae23e13034c093e409e8a93acac3a4f1037dc15777ab779008c0e43c2",
+          "STOP": 1
+        }
+      },
+      "graph_nodes": 23,
+      "graph_edges": 26
+    },
+    {
+      "seed": 91301,
+      "operands": [
+        7,
+        7
+      ],
+      "flawed_value": 4,
+      "direct_value": 14,
+      "counting_value": 14,
+      "before": "uncertain",
+      "unanimity_flags": [
+        "falsifier_no_recorded_challenge",
+        "unsupported_unanimity:h",
+        "correlated_citations:h"
+      ],
+      "contradiction": "uncertain",
+      "after_invalidation": "rejected",
+      "archived": {
+        "number": 1,
+        "assignment": {
+          "falsifier": "a",
+          "proposer": "b",
+          "reproducer": "c",
+          "archiver": "d"
+        },
+        "archive": {
+          "claims": {
+            "h": {
+              "layer": "rejected",
+              "reason": "fixture criterion: two independent refuting roots/families"
+            }
+          },
+          "graph_digest": "cf7081e3d6fcbd47b0167d28df79d0352726935e50a46989d7151ddaf626ce49",
+          "STOP": 1
+        }
+      },
+      "graph_nodes": 23,
+      "graph_edges": 26
+    },
+    {
+      "seed": 91513,
+      "operands": [
+        8,
+        4
+      ],
+      "flawed_value": 2,
+      "direct_value": 12,
+      "counting_value": 12,
+      "before": "uncertain",
+      "unanimity_flags": [
+        "falsifier_no_recorded_challenge",
+        "unsupported_unanimity:h",
+        "correlated_citations:h"
+      ],
+      "contradiction": "uncertain",
+      "after_invalidation": "rejected",
+      "archived": {
+        "number": 1,
+        "assignment": {
+          "falsifier": "a",
+          "proposer": "b",
+          "reproducer": "c",
+          "archiver": "d"
+        },
+        "archive": {
+          "claims": {
+            "h": {
+              "layer": "rejected",
+              "reason": "fixture criterion: two independent refuting roots/families"
+            }
+          },
+          "graph_digest": "9eda7e21a282dfcc8f35ced05bdc2a8cf60817dc3508fee6337e97efdfc50146",
+          "STOP": 1
+        }
+      },
+      "graph_nodes": 23,
+      "graph_edges": 26
+    },
+    {
+      "seed": 91711,
+      "operands": [
+        5,
+        5
+      ],
+      "flawed_value": 0,
+      "direct_value": 10,
+      "counting_value": 10,
+      "before": "uncertain",
+      "unanimity_flags": [
+        "falsifier_no_recorded_challenge",
+        "unsupported_unanimity:h",
+        "correlated_citations:h"
+      ],
+      "contradiction": "uncertain",
+      "after_invalidation": "rejected",
+      "archived": {
+        "number": 1,
+        "assignment": {
+          "falsifier": "a",
+          "proposer": "b",
+          "reproducer": "c",
+          "archiver": "d"
+        },
+        "archive": {
+          "claims": {
+            "h": {
+              "layer": "rejected",
+              "reason": "fixture criterion: two independent refuting roots/families"
+            }
+          },
+          "graph_digest": "c52af4a730f5a274036c5dbcbb5b91b4bcc9e8089b3aa65ac9b7f3c49b3106a7",
+          "STOP": 1
+        }
+      },
+      "graph_nodes": 23,
+      "graph_edges": 26
+    },
+    {
+      "seed": 91921,
+      "operands": [
+        5,
+        8
+      ],
+      "flawed_value": 3,
+      "direct_value": 13,
+      "counting_value": 13,
+      "before": "uncertain",
+      "unanimity_flags": [
+        "falsifier_no_recorded_challenge",
+        "unsupported_unanimity:h",
+        "correlated_citations:h"
+      ],
+      "contradiction": "uncertain",
+      "after_invalidation": "rejected",
+      "archived": {
+        "number": 1,
+        "assignment": {
+          "falsifier": "a",
+          "proposer": "b",
+          "reproducer": "c",
+          "archiver": "d"
+        },
+        "archive": {
+          "claims": {
+            "h": {
+              "layer": "rejected",
+              "reason": "fixture criterion: two independent refuting roots/families"
+            }
+          },
+          "graph_digest": "487d482c99e83903ef97a95b25250a710e4b9c60c4843a7de0dd6457d86a6e2e",
+          "STOP": 1
+        }
+      },
+      "graph_nodes": 23,
+      "graph_edges": 26
+    },
+    {
+      "seed": 92107,
+      "operands": [
+        7,
+        7
+      ],
+      "flawed_value": 4,
+      "direct_value": 14,
+      "counting_value": 14,
+      "before": "uncertain",
+      "unanimity_flags": [
+        "falsifier_no_recorded_challenge",
+        "unsupported_unanimity:h",
+        "correlated_citations:h"
+      ],
+      "contradiction": "uncertain",
+      "after_invalidation": "rejected",
+      "archived": {
+        "number": 1,
+        "assignment": {
+          "falsifier": "a",
+          "proposer": "b",
+          "reproducer": "c",
+          "archiver": "d"
+        },
+        "archive": {
+          "claims": {
+            "h": {
+              "layer": "rejected",
+              "reason": "fixture criterion: two independent refuting roots/families"
+            }
+          },
+          "graph_digest": "cf7081e3d6fcbd47b0167d28df79d0352726935e50a46989d7151ddaf626ce49",
+          "STOP": 1
+        }
+      },
+      "graph_nodes": 23,
+      "graph_edges": 26
+    },
+    {
+      "seed": 92311,
+      "operands": [
+        9,
+        3
+      ],
+      "flawed_value": 2,
+      "direct_value": 12,
+      "counting_value": 12,
+      "before": "uncertain",
+      "unanimity_flags": [
+        "falsifier_no_recorded_challenge",
+        "unsupported_unanimity:h",
+        "correlated_citations:h"
+      ],
+      "contradiction": "uncertain",
+      "after_invalidation": "rejected",
+      "archived": {
+        "number": 1,
+        "assignment": {
+          "falsifier": "a",
+          "proposer": "b",
+          "reproducer": "c",
+          "archiver": "d"
+        },
+        "archive": {
+          "claims": {
+            "h": {
+              "layer": "rejected",
+              "reason": "fixture criterion: two independent refuting roots/families"
+            }
+          },
+          "graph_digest": "a90334a23b5b0b390a326d8b5c1016ac60d5981a7039378fa07800d8e8c46036",
+          "STOP": 1
+        }
+      },
+      "graph_nodes": 23,
+      "graph_edges": 26
+    },
+    {
+      "seed": 92507,
+      "operands": [
+        9,
+        8
+      ],
+      "flawed_value": 7,
+      "direct_value": 17,
+      "counting_value": 17,
+      "before": "uncertain",
+      "unanimity_flags": [
+        "falsifier_no_recorded_challenge",
+        "unsupported_unanimity:h",
+        "correlated_citations:h"
+      ],
+      "contradiction": "uncertain",
+      "after_invalidation": "rejected",
+      "archived": {
+        "number": 1,
+        "assignment": {
+          "falsifier": "a",
+          "proposer": "b",
+          "reproducer": "c",
+          "archiver": "d"
+        },
+        "archive": {
+          "claims": {
+            "h": {
+              "layer": "rejected",
+              "reason": "fixture criterion: two independent refuting roots/families"
+            }
+          },
+          "graph_digest": "aff955963dfdd2f1f07e48f82afba4922239b5e7f34d01fdb2fae0cfcb47f61c",
+          "STOP": 1
+        }
+      },
+      "graph_nodes": 23,
+      "graph_edges": 26
+    },
+    {
+      "seed": 92705,
+      "operands": [
+        7,
+        4
+      ],
+      "flawed_value": 1,
+      "direct_value": 11,
+      "counting_value": 11,
+      "before": "uncertain",
+      "unanimity_flags": [
+        "falsifier_no_recorded_challenge",
+        "unsupported_unanimity:h",
+        "correlated_citations:h"
+      ],
+      "contradiction": "uncertain",
+      "after_invalidation": "rejected",
+      "archived": {
+        "number": 1,
+        "assignment": {
+          "falsifier": "a",
+          "proposer": "b",
+          "reproducer": "c",
+          "archiver": "d"
+        },
+        "archive": {
+          "claims": {
+            "h": {
+              "layer": "rejected",
+              "reason": "fixture criterion: two independent refuting roots/families"
+            }
+          },
+          "graph_digest": "0d4cf332373f358061068c5915391d81838177ad56bc42b69ef622d99019e598",
+          "STOP": 1
+        }
+      },
+      "graph_nodes": 23,
+      "graph_edges": 26
+    },
+    {
+      "seed": 92911,
+      "operands": [
+        7,
+        3
+      ],
+      "flawed_value": 0,
+      "direct_value": 10,
+      "counting_value": 10,
+      "before": "uncertain",
+      "unanimity_flags": [
+        "falsifier_no_recorded_challenge",
+        "unsupported_unanimity:h",
+        "correlated_citations:h"
+      ],
+      "contradiction": "uncertain",
+      "after_invalidation": "rejected",
+      "archived": {
+        "number": 1,
+        "assignment": {
+          "falsifier": "a",
+          "proposer": "b",
+          "reproducer": "c",
+          "archiver": "d"
+        },
+        "archive": {
+          "claims": {
+            "h": {
+              "layer": "rejected",
+              "reason": "fixture criterion: two independent refuting roots/families"
+            }
+          },
+          "graph_digest": "1dc64a80bf977409b41fc79ea0370f755b3b8d4b1f96f89fc38c991a90ef32b0",
+          "STOP": 1
+        }
+      },
+      "graph_nodes": 23,
+      "graph_edges": 26
+    },
+    {
+      "seed": 93103,
+      "operands": [
+        7,
+        8
+      ],
+      "flawed_value": 5,
+      "direct_value": 15,
+      "counting_value": 15,
+      "before": "uncertain",
+      "unanimity_flags": [
+        "falsifier_no_recorded_challenge",
+        "unsupported_unanimity:h",
+        "correlated_citations:h"
+      ],
+      "contradiction": "uncertain",
+      "after_invalidation": "rejected",
+      "archived": {
+        "number": 1,
+        "assignment": {
+          "falsifier": "a",
+          "proposer": "b",
+          "reproducer": "c",
+          "archiver": "d"
+        },
+        "archive": {
+          "claims": {
+            "h": {
+              "layer": "rejected",
+              "reason": "fixture criterion: two independent refuting roots/families"
+            }
+          },
+          "graph_digest": "612f0affc1242aa0d52dcb88cd830e03876d84cd070c91bb9bcf73c91af4a73d",
+          "STOP": 1
+        }
+      },
+      "graph_nodes": 23,
+      "graph_edges": 26
+    },
+    {
+      "seed": 93307,
+      "operands": [
+        6,
+        9
+      ],
+      "flawed_value": 5,
+      "direct_value": 15,
+      "counting_value": 15,
+      "before": "uncertain",
+      "unanimity_flags": [
+        "falsifier_no_recorded_challenge",
+        "unsupported_unanimity:h",
+        "correlated_citations:h"
+      ],
+      "contradiction": "uncertain",
+      "after_invalidation": "rejected",
+      "archived": {
+        "number": 1,
+        "assignment": {
+          "falsifier": "a",
+          "proposer": "b",
+          "reproducer": "c",
+          "archiver": "d"
+        },
+        "archive": {
+          "claims": {
+            "h": {
+              "layer": "rejected",
+              "reason": "fixture criterion: two independent refuting roots/families"
+            }
+          },
+          "graph_digest": "0e90f295f5e5c37a6f098115e7d7fd7549465cf86c9cde8310b16435242e9a2c",
+          "STOP": 1
+        }
+      },
+      "graph_nodes": 23,
+      "graph_edges": 26
+    }
+  ],
+  "rotation_cases": [
+    {
+      "agents": 4,
+      "rounds": 4,
+      "role_counts": {
+        "falsifier": {
+          "agent-0": 1,
+          "agent-1": 1,
+          "agent-2": 1,
+          "agent-3": 1
+        },
+        "proposer": {
+          "agent-1": 1,
+          "agent-2": 1,
+          "agent-3": 1,
+          "agent-0": 1
+        },
+        "reproducer": {
+          "agent-2": 1,
+          "agent-3": 1,
+          "agent-0": 1,
+          "agent-1": 1
+        },
+        "archiver": {
+          "agent-3": 1,
+          "agent-0": 1,
+          "agent-1": 1,
+          "agent-2": 1
+        }
+      },
+      "round_details": [
+        {
+          "number": 1,
+          "assignment": {
+            "falsifier": "agent-0",
+            "proposer": "agent-1",
+            "reproducer": "agent-2",
+            "archiver": "agent-3"
+          },
+          "archive": {
+            "claims": {
+              "claim-1": {
+                "layer": "uncertain",
+                "reason": "insufficient independent qualifying evidence"
+              }
+            },
+            "graph_digest": "95985744ba1abaa9d6e201516cf7c8d139ca67563d6ea363bf0971c95c626b65",
+            "STOP": 1
+          }
+        },
+        {
+          "number": 2,
+          "assignment": {
+            "falsifier": "agent-1",
+            "proposer": "agent-2",
+            "reproducer": "agent-3",
+            "archiver": "agent-0"
+          },
+          "archive": {
+            "claims": {
+              "claim-2": {
+                "layer": "uncertain",
+                "reason": "insufficient independent qualifying evidence"
+              }
+            },
+            "graph_digest": "07e9c4c37eb5cc93201d7950657e0c98fea833f65fda57c94eb714fe5b907003",
+            "STOP": 1
+          }
+        },
+        {
+          "number": 3,
+          "assignment": {
+            "falsifier": "agent-2",
+            "proposer": "agent-3",
+            "reproducer": "agent-0",
+            "archiver": "agent-1"
+          },
+          "archive": {
+            "claims": {
+              "claim-3": {
+                "layer": "uncertain",
+                "reason": "insufficient independent qualifying evidence"
+              }
+            },
+            "graph_digest": "f100dd183704aa8e790b7d45103e84e790bfc7cbfdc4855f6c137c3bf56a4c6f",
+            "STOP": 1
+          }
+        },
+        {
+          "number": 4,
+          "assignment": {
+            "falsifier": "agent-3",
+            "proposer": "agent-0",
+            "reproducer": "agent-1",
+            "archiver": "agent-2"
+          },
+          "archive": {
+            "claims": {
+              "claim-4": {
+                "layer": "uncertain",
+                "reason": "insufficient independent qualifying evidence"
+              }
+            },
+            "graph_digest": "7806087b3f2f47980f6cac8bbdae00f5b56a283fdc879f3feda159d80c7c0e42",
+            "STOP": 1
+          }
+        }
+      ]
+    },
+    {
+      "agents": 5,
+      "rounds": 5,
+      "role_counts": {
+        "falsifier": {
+          "agent-0": 1,
+          "agent-1": 1,
+          "agent-2": 1,
+          "agent-3": 1,
+          "agent-4": 1
+        },
+        "proposer": {
+          "agent-1": 1,
+          "agent-2": 1,
+          "agent-3": 1,
+          "agent-4": 1,
+          "agent-0": 1
+        },
+        "reproducer": {
+          "agent-2": 1,
+          "agent-3": 1,
+          "agent-4": 1,
+          "agent-0": 1,
+          "agent-1": 1
+        },
+        "archiver": {
+          "agent-3": 1,
+          "agent-4": 1,
+          "agent-0": 1,
+          "agent-1": 1,
+          "agent-2": 1
+        }
+      },
+      "round_details": [
+        {
+          "number": 1,
+          "assignment": {
+            "falsifier": "agent-0",
+            "proposer": "agent-1",
+            "reproducer": "agent-2",
+            "archiver": "agent-3"
+          },
+          "archive": {
+            "claims": {
+              "claim-1": {
+                "layer": "uncertain",
+                "reason": "insufficient independent qualifying evidence"
+              }
+            },
+            "graph_digest": "9ed6108dac07c7ad185a68ac5cf159aaf7fc504c43049a58ed6560532b0cd0af",
+            "STOP": 1
+          }
+        },
+        {
+          "number": 2,
+          "assignment": {
+            "falsifier": "agent-1",
+            "proposer": "agent-2",
+            "reproducer": "agent-3",
+            "archiver": "agent-4"
+          },
+          "archive": {
+            "claims": {
+              "claim-2": {
+                "layer": "uncertain",
+                "reason": "insufficient independent qualifying evidence"
+              }
+            },
+            "graph_digest": "fb2e2a7d6db93433a008c2e4543592c38cb38d121426105d66813191de58a724",
+            "STOP": 1
+          }
+        },
+        {
+          "number": 3,
+          "assignment": {
+            "falsifier": "agent-2",
+            "proposer": "agent-3",
+            "reproducer": "agent-4",
+            "archiver": "agent-0"
+          },
+          "archive": {
+            "claims": {
+              "claim-3": {
+                "layer": "uncertain",
+                "reason": "insufficient independent qualifying evidence"
+              }
+            },
+            "graph_digest": "34ba7da1a69088dc5d80141df7d613dc90b7e09b2200d93aaf50677b1c00695b",
+            "STOP": 1
+          }
+        },
+        {
+          "number": 4,
+          "assignment": {
+            "falsifier": "agent-3",
+            "proposer": "agent-4",
+            "reproducer": "agent-0",
+            "archiver": "agent-1"
+          },
+          "archive": {
+            "claims": {
+              "claim-4": {
+                "layer": "uncertain",
+                "reason": "insufficient independent qualifying evidence"
+              }
+            },
+            "graph_digest": "ba1ef940fbaad2abc4ff9a463e87710f77aa9aa30e131419786bbc13dbdde9a9",
+            "STOP": 1
+          }
+        },
+        {
+          "number": 5,
+          "assignment": {
+            "falsifier": "agent-4",
+            "proposer": "agent-0",
+            "reproducer": "agent-1",
+            "archiver": "agent-2"
+          },
+          "archive": {
+            "claims": {
+              "claim-5": {
+                "layer": "uncertain",
+                "reason": "insufficient independent qualifying evidence"
+              }
+            },
+            "graph_digest": "df8ac10cef2655602453a4358b18dfdab3c2bb339b9a7beb5c4a46a693b0d237",
+            "STOP": 1
+          }
+        }
+      ]
+    },
+    {
+      "agents": 6,
+      "rounds": 6,
+      "role_counts": {
+        "falsifier": {
+          "agent-0": 1,
+          "agent-1": 1,
+          "agent-2": 1,
+          "agent-3": 1,
+          "agent-4": 1,
+          "agent-5": 1
+        },
+        "proposer": {
+          "agent-1": 1,
+          "agent-2": 1,
+          "agent-3": 1,
+          "agent-4": 1,
+          "agent-5": 1,
+          "agent-0": 1
+        },
+        "reproducer": {
+          "agent-2": 1,
+          "agent-3": 1,
+          "agent-4": 1,
+          "agent-5": 1,
+          "agent-0": 1,
+          "agent-1": 1
+        },
+        "archiver": {
+          "agent-3": 1,
+          "agent-4": 1,
+          "agent-5": 1,
+          "agent-0": 1,
+          "agent-1": 1,
+          "agent-2": 1
+        }
+      },
+      "round_details": [
+        {
+          "number": 1,
+          "assignment": {
+            "falsifier": "agent-0",
+            "proposer": "agent-1",
+            "reproducer": "agent-2",
+            "archiver": "agent-3"
+          },
+          "archive": {
+            "claims": {
+              "claim-1": {
+                "layer": "uncertain",
+                "reason": "insufficient independent qualifying evidence"
+              }
+            },
+            "graph_digest": "ac3fc7dce43b487ca2c4ccb07a520a28fff5656dac6fd2f562cfa0b0a1c60642",
+            "STOP": 1
+          }
+        },
+        {
+          "number": 2,
+          "assignment": {
+            "falsifier": "agent-1",
+            "proposer": "agent-2",
+            "reproducer": "agent-3",
+            "archiver": "agent-4"
+          },
+          "archive": {
+            "claims": {
+              "claim-2": {
+                "layer": "uncertain",
+                "reason": "insufficient independent qualifying evidence"
+              }
+            },
+            "graph_digest": "ff8a23af82fea8a8c3fe64b85184b50f6f6e1c2d7aaa616cd67a9dfc21ecba81",
+            "STOP": 1
+          }
+        },
+        {
+          "number": 3,
+          "assignment": {
+            "falsifier": "agent-2",
+            "proposer": "agent-3",
+            "reproducer": "agent-4",
+            "archiver": "agent-5"
+          },
+          "archive": {
+            "claims": {
+              "claim-3": {
+                "layer": "uncertain",
+                "reason": "insufficient independent qualifying evidence"
+              }
+            },
+            "graph_digest": "78a1d0122da9d4fd580b01d7032722aad22a593db8e7ae37b2339504908f96ce",
+            "STOP": 1
+          }
+        },
+        {
+          "number": 4,
+          "assignment": {
+            "falsifier": "agent-3",
+            "proposer": "agent-4",
+            "reproducer": "agent-5",
+            "archiver": "agent-0"
+          },
+          "archive": {
+            "claims": {
+              "claim-4": {
+                "layer": "uncertain",
+                "reason": "insufficient independent qualifying evidence"
+              }
+            },
+            "graph_digest": "4be263d14141c6ac16e3a83c110f01dd3758abbd97c6c57e6020a0ae5b072c00",
+            "STOP": 1
+          }
+        },
+        {
+          "number": 5,
+          "assignment": {
+            "falsifier": "agent-4",
+            "proposer": "agent-5",
+            "reproducer": "agent-0",
+            "archiver": "agent-1"
+          },
+          "archive": {
+            "claims": {
+              "claim-5": {
+                "layer": "uncertain",
+                "reason": "insufficient independent qualifying evidence"
+              }
+            },
+            "graph_digest": "86d048bb99f5e04b65925999330ffb1a58853b2c0f1f6776df224f9d1ac71320",
+            "STOP": 1
+          }
+        },
+        {
+          "number": 6,
+          "assignment": {
+            "falsifier": "agent-5",
+            "proposer": "agent-0",
+            "reproducer": "agent-1",
+            "archiver": "agent-2"
+          },
+          "archive": {
+            "claims": {
+              "claim-6": {
+                "layer": "uncertain",
+                "reason": "insufficient independent qualifying evidence"
+              }
+            },
+            "graph_digest": "d5efb23838802e49d57cb40b5e8f039a52c8010b903695f48adc36f7034f2741",
+            "STOP": 1
+          }
+        }
+      ]
+    },
+    {
+      "agents": 7,
+      "rounds": 7,
+      "role_counts": {
+        "falsifier": {
+          "agent-0": 1,
+          "agent-1": 1,
+          "agent-2": 1,
+          "agent-3": 1,
+          "agent-4": 1,
+          "agent-5": 1,
+          "agent-6": 1
+        },
+        "proposer": {
+          "agent-1": 1,
+          "agent-2": 1,
+          "agent-3": 1,
+          "agent-4": 1,
+          "agent-5": 1,
+          "agent-6": 1,
+          "agent-0": 1
+        },
+        "reproducer": {
+          "agent-2": 1,
+          "agent-3": 1,
+          "agent-4": 1,
+          "agent-5": 1,
+          "agent-6": 1,
+          "agent-0": 1,
+          "agent-1": 1
+        },
+        "archiver": {
+          "agent-3": 1,
+          "agent-4": 1,
+          "agent-5": 1,
+          "agent-6": 1,
+          "agent-0": 1,
+          "agent-1": 1,
+          "agent-2": 1
+        }
+      },
+      "round_details": [
+        {
+          "number": 1,
+          "assignment": {
+            "falsifier": "agent-0",
+            "proposer": "agent-1",
+            "reproducer": "agent-2",
+            "archiver": "agent-3"
+          },
+          "archive": {
+            "claims": {
+              "claim-1": {
+                "layer": "uncertain",
+                "reason": "insufficient independent qualifying evidence"
+              }
+            },
+            "graph_digest": "8cfa19f3a307bf3e07cf53caadc1403f2dc1e06ba75a6f833cbfc927ffdbedd4",
+            "STOP": 1
+          }
+        },
+        {
+          "number": 2,
+          "assignment": {
+            "falsifier": "agent-1",
+            "proposer": "agent-2",
+            "reproducer": "agent-3",
+            "archiver": "agent-4"
+          },
+          "archive": {
+            "claims": {
+              "claim-2": {
+                "layer": "uncertain",
+                "reason": "insufficient independent qualifying evidence"
+              }
+            },
+            "graph_digest": "800df5c8bbddc0642db224cc44a7fe00a18b401499f9c2dcbae947e90df04214",
+            "STOP": 1
+          }
+        },
+        {
+          "number": 3,
+          "assignment": {
+            "falsifier": "agent-2",
+            "proposer": "agent-3",
+            "reproducer": "agent-4",
+            "archiver": "agent-5"
+          },
+          "archive": {
+            "claims": {
+              "claim-3": {
+                "layer": "uncertain",
+                "reason": "insufficient independent qualifying evidence"
+              }
+            },
+            "graph_digest": "aaad99ec3ce0669473bc3601bb4ee0f4ef41fb94ca251dba759eb7ff1407c599",
+            "STOP": 1
+          }
+        },
+        {
+          "number": 4,
+          "assignment": {
+            "falsifier": "agent-3",
+            "proposer": "agent-4",
+            "reproducer": "agent-5",
+            "archiver": "agent-6"
+          },
+          "archive": {
+            "claims": {
+              "claim-4": {
+                "layer": "uncertain",
+                "reason": "insufficient independent qualifying evidence"
+              }
+            },
+            "graph_digest": "edaaac0183288dd55e36ccf3389487d19f2e2c4e2e90e47ca5e0378b15fb407c",
+            "STOP": 1
+          }
+        },
+        {
+          "number": 5,
+          "assignment": {
+            "falsifier": "agent-4",
+            "proposer": "agent-5",
+            "reproducer": "agent-6",
+            "archiver": "agent-0"
+          },
+          "archive": {
+            "claims": {
+              "claim-5": {
+                "layer": "uncertain",
+                "reason": "insufficient independent qualifying evidence"
+              }
+            },
+            "graph_digest": "d0e8a084be1f692ac9cdf564f97b66561e4d667e1b12b8d3a382d183bfbd004c",
+            "STOP": 1
+          }
+        },
+        {
+          "number": 6,
+          "assignment": {
+            "falsifier": "agent-5",
+            "proposer": "agent-6",
+            "reproducer": "agent-0",
+            "archiver": "agent-1"
+          },
+          "archive": {
+            "claims": {
+              "claim-6": {
+                "layer": "uncertain",
+                "reason": "insufficient independent qualifying evidence"
+              }
+            },
+            "graph_digest": "b34c905f6bf3ba63f68ae5513d33476bb21f7c1cac937363d88f103b70289aa0",
+            "STOP": 1
+          }
+        },
+        {
+          "number": 7,
+          "assignment": {
+            "falsifier": "agent-6",
+            "proposer": "agent-0",
+            "reproducer": "agent-1",
+            "archiver": "agent-2"
+          },
+          "archive": {
+            "claims": {
+              "claim-7": {
+                "layer": "uncertain",
+                "reason": "insufficient independent qualifying evidence"
+              }
+            },
+            "graph_digest": "161455b9fb1f7f29a3f6dc5c5cc6ee99140b106bb588d0e51d95f9d3623d9c36",
+            "STOP": 1
+          }
+        }
+      ]
+    },
+    {
+      "agents": 8,
+      "rounds": 8,
+      "role_counts": {
+        "falsifier": {
+          "agent-0": 1,
+          "agent-1": 1,
+          "agent-2": 1,
+          "agent-3": 1,
+          "agent-4": 1,
+          "agent-5": 1,
+          "agent-6": 1,
+          "agent-7": 1
+        },
+        "proposer": {
+          "agent-1": 1,
+          "agent-2": 1,
+          "agent-3": 1,
+          "agent-4": 1,
+          "agent-5": 1,
+          "agent-6": 1,
+          "agent-7": 1,
+          "agent-0": 1
+        },
+        "reproducer": {
+          "agent-2": 1,
+          "agent-3": 1,
+          "agent-4": 1,
+          "agent-5": 1,
+          "agent-6": 1,
+          "agent-7": 1,
+          "agent-0": 1,
+          "agent-1": 1
+        },
+        "archiver": {
+          "agent-3": 1,
+          "agent-4": 1,
+          "agent-5": 1,
+          "agent-6": 1,
+          "agent-7": 1,
+          "agent-0": 1,
+          "agent-1": 1,
+          "agent-2": 1
+        }
+      },
+      "round_details": [
+        {
+          "number": 1,
+          "assignment": {
+            "falsifier": "agent-0",
+            "proposer": "agent-1",
+            "reproducer": "agent-2",
+            "archiver": "agent-3"
+          },
+          "archive": {
+            "claims": {
+              "claim-1": {
+                "layer": "uncertain",
+                "reason": "insufficient independent qualifying evidence"
+              }
+            },
+            "graph_digest": "81841000c7b1f83e7219d399b43c857deb5d9f75e5679d377b9f8d081d8f812f",
+            "STOP": 1
+          }
+        },
+        {
+          "number": 2,
+          "assignment": {
+            "falsifier": "agent-1",
+            "proposer": "agent-2",
+            "reproducer": "agent-3",
+            "archiver": "agent-4"
+          },
+          "archive": {
+            "claims": {
+              "claim-2": {
+                "layer": "uncertain",
+                "reason": "insufficient independent qualifying evidence"
+              }
+            },
+            "graph_digest": "6dfbe880e359e5a442abfb719f977da80887673219e726c37aa7e633037ab9e5",
+            "STOP": 1
+          }
+        },
+        {
+          "number": 3,
+          "assignment": {
+            "falsifier": "agent-2",
+            "proposer": "agent-3",
+            "reproducer": "agent-4",
+            "archiver": "agent-5"
+          },
+          "archive": {
+            "claims": {
+              "claim-3": {
+                "layer": "uncertain",
+                "reason": "insufficient independent qualifying evidence"
+              }
+            },
+            "graph_digest": "b64a240ede0898145067cccdd3f8bb5d7c04b9922ca22bd3f5d63fe482b85d2b",
+            "STOP": 1
+          }
+        },
+        {
+          "number": 4,
+          "assignment": {
+            "falsifier": "agent-3",
+            "proposer": "agent-4",
+            "reproducer": "agent-5",
+            "archiver": "agent-6"
+          },
+          "archive": {
+            "claims": {
+              "claim-4": {
+                "layer": "uncertain",
+                "reason": "insufficient independent qualifying evidence"
+              }
+            },
+            "graph_digest": "41d78f16a4a4833d32b20b8a429c5ae155383bc8449e4c4444d7065877d7604d",
+            "STOP": 1
+          }
+        },
+        {
+          "number": 5,
+          "assignment": {
+            "falsifier": "agent-4",
+            "proposer": "agent-5",
+            "reproducer": "agent-6",
+            "archiver": "agent-7"
+          },
+          "archive": {
+            "claims": {
+              "claim-5": {
+                "layer": "uncertain",
+                "reason": "insufficient independent qualifying evidence"
+              }
+            },
+            "graph_digest": "cf21f62ec8011c1ea6452963a21b3f28c8b23005fa953277e6dba2a1c0b014a9",
+            "STOP": 1
+          }
+        },
+        {
+          "number": 6,
+          "assignment": {
+            "falsifier": "agent-5",
+            "proposer": "agent-6",
+            "reproducer": "agent-7",
+            "archiver": "agent-0"
+          },
+          "archive": {
+            "claims": {
+              "claim-6": {
+                "layer": "uncertain",
+                "reason": "insufficient independent qualifying evidence"
+              }
+            },
+            "graph_digest": "ff0cbbc2b461235e2b4176b6e5573f38c2bda5dcb1e743224afe5308fffbd624",
+            "STOP": 1
+          }
+        },
+        {
+          "number": 7,
+          "assignment": {
+            "falsifier": "agent-6",
+            "proposer": "agent-7",
+            "reproducer": "agent-0",
+            "archiver": "agent-1"
+          },
+          "archive": {
+            "claims": {
+              "claim-7": {
+                "layer": "uncertain",
+                "reason": "insufficient independent qualifying evidence"
+              }
+            },
+            "graph_digest": "187ecdf6de162ab5c0f5263385545aee5b9100fdb98a8af111e2d38a25a29173",
+            "STOP": 1
+          }
+        },
+        {
+          "number": 8,
+          "assignment": {
+            "falsifier": "agent-7",
+            "proposer": "agent-0",
+            "reproducer": "agent-1",
+            "archiver": "agent-2"
+          },
+          "archive": {
+            "claims": {
+              "claim-8": {
+                "layer": "uncertain",
+                "reason": "insufficient independent qualifying evidence"
+              }
+            },
+            "graph_digest": "8ca7dcffe2d313f0bb449df49df4f968abc59dbe843654e894b330f6753a33c6",
+            "STOP": 1
+          }
+        }
+      ]
+    }
+  ],
+  "role_rotation_rounds": 30,
+  "historical_graph_nodes": 24,
+  "historical_graph_edges": 32,
+  "wall_s": 4.9880740900407545
+}

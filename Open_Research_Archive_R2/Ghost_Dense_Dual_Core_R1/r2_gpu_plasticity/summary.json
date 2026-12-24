@@ -1,0 +1,10 @@
+{
+  "cases": 16,
+  "full_buffers_exact": 32,
+  "weights_exact": 158400,
+  "eligibilities_exact": 158400,
+  "nonzero_mass_learning_roots": 6,
+  "E_L1_learning": 5.23293344461582,
+  "I_L1_learning": 1.2093753346782545,
+  "signed_zero_w": 3045
+}

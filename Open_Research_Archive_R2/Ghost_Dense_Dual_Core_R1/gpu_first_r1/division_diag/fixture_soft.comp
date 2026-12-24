@@ -1,0 +1,79 @@
+#version 450
+#extension GL_GOOGLE_include_directive : require
+#include "layout.h"
+layout(local_size_x=64) in;
+layout(set=0,binding=0,std430) buffer Data {uint b[];} data;
+#define B(i) data.b[i]
+#define F(i) uintBitsToFloat(B(i))
+#define U(f) floatBitsToUint(f)
+#define ABS(f) abs(f)
+#define PRECISE precise
+#define FROM(u) uintBitsToFloat(u)
+/* Integer restoring division for finite binary32 operands under CPU FTZ/DAZ.
+   mantissa normalized A/B in [1,2), remainder <B, 2*remainder <2^25,
+   hence 32-bit exact; 23 quotient fraction digits plus remainder for RNE.
+   e=-127 requires rounding on the subnormal grid then FTZ unless reaches min normal.
+   NaN/Inf input fallback unverified; no such operands in finite diagnostic. */
+uint softdivbits(uint ua,uint ub){
+ uint sa=(ua^ub)&0x80000000u;
+ uint ea=(ua>>23)&255u,eb=(ub>>23)&255u;
+ if(ea==255u||eb==255u)return U(FROM(ua)/FROM(ub));
+ if(eb==0u){if(ea==0u)return 0xffc00000u;return sa|0x7f800000u;}
+ if(ea==0u)return sa;
+ uint a=(ua&0x7fffffu)|0x800000u,b=(ub&0x7fffffu)|0x800000u;
+ int ex=int(ea)-int(eb);
+ if(a<b){a<<=1;ex--;}
+ if(ex>127)return sa|0x7f800000u;
+ if(ex<-127)return sa;
+ int n=ex==-127?22:23;
+ uint q=1u,rem=a-b;
+ for(int k=0;k<n;k++){rem<<=1;q<<=1;if(rem>=b){rem-=b;q|=1u;}}
+ uint twice=rem<<1;
+ if(twice>b||(twice==b&&(q&1u)!=0u))q++;
+ if(ex==-127)return sa|(q==0x800000u?0x00800000u:0u);
+ if(q==0x1000000u){q>>=1;ex++;if(ex>127)return sa|0x7f800000u;}
+ return sa|(uint(ex+127)<<23)|(q&0x7fffffu);
+}
+float softdivide(float a,float b){return FROM(softdivbits(U(a),U(b)));}
+
+/* One work item per branch, slot, field location or diagnostic value. */
+float clipx(float x,float lo,float hi){return x<lo?lo:x>hi?hi:x;}
+void run(uint id){
+ if(id<D){
+  PRECISE float acc=0.0f;
+  for(uint j=B(OFF+id);j<B(OFF+id+1);j++){
+   uint p=B(IX+j); if(B(FIRE+p/99u)!=0u)acc+=F(W+p);
+  }
+  PRECISE float h=clipx(.70f*F(H+id)+acc,-12.f,12.f);
+  PRECISE float phi=h==0.f?h:softdivide(h,1.f+.12f*ABS(h));
+  B(OUT_DRIVE+id)=U(acc);B(OUT_H+id)=U(h);B(OUT_PHI+id)=U(phi);
+ }
+ if(id<S){
+  uint src=id/99u, route=B(ROUTE+id),t=route&131071u,inh=(route>>20)&1u;
+  bool pre=B(FIRE+src)!=0u,post=B(FIRE+t)!=0u;
+  PRECISE float trace=.90f*F(TRACE+src)+(pre?.1f:0.f);
+  PRECISE float e=clipx(.985f*F(E+id)+(post?.15f*trace:0.f)-(pre&&!post?.012f:0.f),-1.f,1.f);
+  PRECISE float da=F(FIELD+(t*3u/10u)*20u+5u)-.25f;
+  PRECISE float g=da>.045f?da-.045f:da<-.045f?da+.045f:0.f;
+  PRECISE float gain=F(REC+t)*(1.f+.25f*F(PLASTIC+t));
+  PRECISE float delta=.035f*g*gain*e;
+  PRECISE float w=clipx(F(W+id)+delta,inh!=0u?-3.f:0.f,inh!=0u?0.f:3.f);
+  B(OUT_W+id)=U(w);B(OUT_E+id)=U(e);
+ }
+ if(id<C){
+  uint r=id/20u,k=id%20u;
+  PRECISE float x=F(FIELD+id),delta=0.f;
+  if(r>0u)delta+=.025f*(F(FIELD+id-20u)-x);
+  if(r+1u<30u)delta+=.025f*(F(FIELD+id+20u)-x);
+  PRECISE float v=x+delta;
+  PRECISE float dec=F(BASE+k)+(v-F(BASE+k))*F(DECAY+k);
+  B(OUT_FIELD+id)=U(dec);
+ }
+ if(id<Q){
+  PRECISE float x=F(STRESS+id);
+  PRECISE float y=x==0.f?x:softdivide(x,1.f+.12f*ABS(x));
+  B(OUT_STRESS+id)=U(y);
+ }
+}
+
+void main(){run(gl_GlobalInvocationID.x);}

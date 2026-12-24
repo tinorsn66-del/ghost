@@ -1,0 +1,18 @@
+=== Rusticl warning: Patched Mesa libclc not detected. Upstream libclc may contain known bugs or breaking changes and isn't guaranteed to work reliably. Please visit https://gitlab.freedesktop.org/karolherbst/mesa-libclc for more information. ===
+DEVICE: AMD BC-250 (radeonsi, gfx1013, ACO, DRM 3.64, 7.3.6-ogc4.1.fc45.x86_64)
+NEURONS: 100000
+SYNAPSES: 20000000
+STATE MAX ERROR: 0
+WEIGHT MAX ERROR: 0
+REFERENCE: PASS
+PHASE: 0 STIMULUS: 0 TIME: 0.396861 MEAN_ACTIVITY: 8.40714e-07 ACTIVE: 0 SATURATED: 0
+STEPS/s: 251.978
+PHASE: 1 STIMULUS: 0.1 TIME: 0.397366 MEAN_ACTIVITY: 0.0075767 ACTIVE: 17845 SATURATED: 0
+STEPS/s: 251.657
+PHASE: 2 STIMULUS: 0 TIME: 0.397629 MEAN_ACTIVITY: 9.56354e-07 ACTIVE: 0 SATURATED: 0
+STEPS/s: 251.491
+CHANGED SYNAPSES: 19987034
+MEAN WEIGHT CHANGE: 0.000769071
+GSYNAPSES/s: 5.03417
+GPU BUFFER MiB: 153.351
+NEURAL TEST: PASS

@@ -1,0 +1,21 @@
+{
+  "roots": 16,
+  "all_stage_buffers_exact": 48,
+  "accepted_bits_exact": 16,
+  "archived_EN_hash_exact": 16,
+  "archived_final_field_exact": 16,
+  "channels_positive": [
+    "AEA",
+    "AVP",
+    "DYN",
+    "END",
+    "ENK",
+    "ORX",
+    "OXT",
+    "SP"
+  ],
+  "region_fields_at_cap_counts": 0,
+  "max_field": 0.24385708570480347,
+  "receptor_changed_roots": 16,
+  "max_request_minus_accepted": 2.2184394765645266e-08
+}

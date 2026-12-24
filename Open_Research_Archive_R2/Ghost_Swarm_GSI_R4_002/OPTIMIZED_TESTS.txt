@@ -1,0 +1,14 @@
+test_all_probes (test_isolation.TestIsolation.test_all_probes) ... ok
+test_current_restricted_worker (test_isolation.TestIsolation.test_current_restricted_worker) ... ok
+test_dedicated_mount_only (test_isolation.TestIsolation.test_dedicated_mount_only) ... ok
+test_deny_syscall_selection (test_isolation.TestIsolation.test_deny_syscall_selection) ... ok
+test_malformed_rejected (test_isolation.TestIsolation.test_malformed_rejected) ... ok
+test_no_outside_file (test_isolation.TestIsolation.test_no_outside_file) ... ok
+test_raw_rejected (test_isolation.TestIsolation.test_raw_rejected) ... ok
+test_spoof_rejected (test_isolation.TestIsolation.test_spoof_rejected) ... ok
+test_unknown_script (test_isolation.TestIsolation.test_unknown_script) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.064s
+
+OK

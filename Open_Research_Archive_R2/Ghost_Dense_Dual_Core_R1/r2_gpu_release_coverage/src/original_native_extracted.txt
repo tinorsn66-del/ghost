@@ -1,0 +1,162 @@
+static float mod_release(const BNCell *c,const float delta[BN_C],uint32_t mask){
+    float m=0;
+#ifdef BN_MASK
+    mask &= (1u<<0)|(1u<<2)|(1u<<4)|(1u<<5)|(1u<<8)|(1u<<9)|(1u<<10)|(1u<<11)|(1u<<13)|(1u<<14)|(1u<<15)|(1u<<16)|(1u<<17)|(1u<<18)|(1u<<19);
+    while(mask){
+        unsigned k=(unsigned)__builtin_ctz(mask);
+        mask&=mask-1;
+        switch(k){
+        case 0: {
+            const float x=delta[0]*bn_read_receptor(c,0);
+            m+=x*(.1f);
+            break;
+        }
+        case 2: {
+            const float x=delta[2]*bn_read_receptor(c,2);
+            m+=x*(.2f);
+            break;
+        }
+        case 4: {
+            const float x=delta[4]*bn_read_receptor(c,4);
+            m+=x*(-.35f);
+            break;
+        }
+        case 5: {
+            const float x=delta[5]*bn_read_receptor(c,5);
+            m+=x*(.25f);
+            break;
+        }
+        case 8: {
+            const float x=delta[8]*bn_read_receptor(c,8);
+            m+=x*(-.55f);
+            break;
+        }
+        case 9: {
+            const float x=delta[9]*bn_read_receptor(c,9);
+            m+=x*(-.1f);
+            break;
+        }
+        case 10: {
+            const float x=delta[10]*bn_read_receptor(c,10);
+            m+=x*(.1f);
+            break;
+        }
+        case 11: {
+            const float x=delta[11]*bn_read_receptor(c,11);
+            m+=x*(.1f);
+            break;
+        }
+        case 13: {
+            const float x=delta[13]*bn_read_receptor(c,13);
+            m+=x*(.1f);
+            break;
+        }
+        case 14: {
+            const float x=delta[14]*bn_read_receptor(c,14);
+            m+=x*(-.2f);
+            break;
+        }
+        case 15: {
+            const float x=delta[15]*bn_read_receptor(c,15);
+            m+=x*(.15f);
+            break;
+        }
+        case 16: {
+            const float x=delta[16]*bn_read_receptor(c,16);
+            m+=x*(.12f);
+            break;
+        }
+        case 17: {
+            const float x=delta[17]*bn_read_receptor(c,17);
+            m+=x*(-.1f);
+            break;
+        }
+        case 18: {
+            const float x=delta[18]*bn_read_receptor(c,18);
+            m+=x*(.1f);
+            break;
+        }
+        case 19: {
+            const float x=delta[19]*bn_read_receptor(c,19);
+            m+=x*(-.15f);
+            break;
+        }
+        default: break;
+        }
+    }
+#else
+    if(mask&(1u<<0)){
+        const float x=delta[0]*bn_read_receptor(c,0);
+        m+=x*(.1f);
+    }
+    if(mask&(1u<<2)){
+        const float x=delta[2]*bn_read_receptor(c,2);
+        m+=x*(.2f);
+    }
+    if(mask&(1u<<4)){
+        const float x=delta[4]*bn_read_receptor(c,4);
+        m+=x*(-.35f);
+    }
+    if(mask&(1u<<5)){
+        const float x=delta[5]*bn_read_receptor(c,5);
+        m+=x*(.25f);
+    }
+    if(mask&(1u<<8)){
+        const float x=delta[8]*bn_read_receptor(c,8);
+        m+=x*(-.55f);
+    }
+    if(mask&(1u<<9)){
+        const float x=delta[9]*bn_read_receptor(c,9);
+        m+=x*(-.1f);
+    }
+    if(mask&(1u<<10)){
+        const float x=delta[10]*bn_read_receptor(c,10);
+        m+=x*(.1f);
+    }
+    if(mask&(1u<<11)){
+        const float x=delta[11]*bn_read_receptor(c,11);
+        m+=x*(.1f);
+    }
+    if(mask&(1u<<13)){
+        const float x=delta[13]*bn_read_receptor(c,13);
+        m+=x*(.1f);
+    }
+    if(mask&(1u<<14)){
+        const float x=delta[14]*bn_read_receptor(c,14);
+        m+=x*(-.2f);
+    }
+    if(mask&(1u<<15)){
+        const float x=delta[15]*bn_read_receptor(c,15);
+        m+=x*(.15f);
+    }
+    if(mask&(1u<<16)){
+        const float x=delta[16]*bn_read_receptor(c,16);
+        m+=x*(.12f);
+    }
+    if(mask&(1u<<17)){
+        const float x=delta[17]*bn_read_receptor(c,17);
+        m+=x*(-.1f);
+    }
+    if(mask&(1u<<18)){
+        const float x=delta[18]*bn_read_receptor(c,18);
+        m+=x*(.1f);
+    }
+    if(mask&(1u<<19)){
+        const float x=delta[19]*bn_read_receptor(c,19);
+        m+=x*(-.15f);
+    }
+#endif
+    return clip(m,-1,1);
+}
+static void release_delta(BNCell *c,float chemistry[BN_C],const float delta[BN_C],uint32_t mask){
+    unsigned k;
+    if(!c->fired)return;
+    const float m=mod_release(c,delta,mask);
+    for(k=0;k<BN_C;k++){
+        if(!(c->transmitters&(UINT32_C(1)<<k))) continue;
+        float amount=fminf(1-chemistry[k],bn_read_reserve(c,k)*.035f*(1+.5f*m));
+        amount=fmaxf(0,amount);
+        bn_write_reserve(c,k,bn_read_reserve(c,k)-amount);
+        chemistry[k]+=amount;
+    }
+}

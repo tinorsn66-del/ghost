@@ -1,0 +1,27 @@
+test_blind_parent (__main__.Suite.test_blind_parent) ... ok
+test_cross_provider_no_consent (__main__.Suite.test_cross_provider_no_consent) ... ok
+test_duplicate_request (__main__.Suite.test_duplicate_request) ... ok
+test_excerpt_add_duplicate_and_conflict (__main__.Suite.test_excerpt_add_duplicate_and_conflict) ... ok
+test_excerpt_not_delivery_receipt (__main__.Suite.test_excerpt_not_delivery_receipt) ... ok
+test_excerpt_offset_and_forgery (__main__.Suite.test_excerpt_offset_and_forgery) ... ok
+test_excerpt_overlap_and_metadata (__main__.Suite.test_excerpt_overlap_and_metadata) ... ok
+test_excerpt_upgrade_additive (__main__.Suite.test_excerpt_upgrade_additive) ... ok
+test_fixture_cannot_promote (__main__.Suite.test_fixture_cannot_promote) ... ok
+test_forbidden_provider (__main__.Suite.test_forbidden_provider) ... ok
+test_immutable_receipt (__main__.Suite.test_immutable_receipt) ... ok
+test_mutated_duplicate (__main__.Suite.test_mutated_duplicate) ... ok
+test_nonfinite_metric (__main__.Suite.test_nonfinite_metric) ... ok
+test_order_and_duplicate (__main__.Suite.test_order_and_duplicate) ... ok
+test_paid_or_uncertain (__main__.Suite.test_paid_or_uncertain) ... ok
+test_real_claim_guard_and_attestation_boundary (__main__.Suite.test_real_claim_guard_and_attestation_boundary) ... ok
+test_restart_persists (__main__.Suite.test_restart_persists) ... ok
+test_second_same_provider (__main__.Suite.test_second_same_provider) ... ok
+test_sequence_before_first (__main__.Suite.test_sequence_before_first) ... ok
+test_sequential_cross_parent (__main__.Suite.test_sequential_cross_parent) ... ok
+test_wrong_hash (__main__.Suite.test_wrong_hash) ... ok
+test_wrong_parent (__main__.Suite.test_wrong_parent) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.597s
+
+OK

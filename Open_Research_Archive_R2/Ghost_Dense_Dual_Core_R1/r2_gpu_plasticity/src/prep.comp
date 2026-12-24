@@ -1,0 +1,112 @@
+#version 450
+#extension GL_GOOGLE_include_directive : require
+#include "plastic_layout.h"
+layout(local_size_x=64) in;
+layout(set=0,binding=0,std430) buffer Data{uint b[];}data;
+#define B(i) data.b[i]
+#define F(i) uintBitsToFloat(B(i))
+#define U(f) floatBitsToUint(f)
+#define FROM(u) uintBitsToFloat(u)
+#define BN_C 20
+#define BN_D 8
+#define bn_read_receptor(c,k) c.receptor[k]
+#define bn_read_reserve(c,k) c.reserve[k]
+#define bn_write_reserve(c,k,v) c.reserve[k]=(v)
+struct BNCell{float v;float threshold;float recovery;float rate;float adaptation;float last_current;float dendrite[8];float gate[6];float receptor[20];float reserve[20];uint transmitters;uint refractory;uint fired;};
+float clip(float x,float lo,float hi){return x<lo?lo:x>hi?hi:x;}
+bool finiteword(uint x){return ((x>>23)&255u)!=255u;}
+bool finitef(float x){return finiteword(U(x));}
+BNCell loadcell(uint a){BNCell c;c.v=F(a);c.threshold=F(a+1);c.recovery=F(a+2);c.rate=F(a+3);c.adaptation=F(a+4);c.last_current=F(a+5);
+ for(uint k=0;k<8u;k++)c.dendrite[k]=F(a+6u+k);for(uint k=0;k<6u;k++)c.gate[k]=F(a+14u+k);
+ for(uint k=0;k<20u;k++){c.receptor[k]=F(a+20u+2u*k);c.reserve[k]=F(a+21u+2u*k);}
+ c.transmitters=B(a+60);c.refractory=B(a+61);c.fired=B(a+62);return c;}
+void storecell(uint a,BNCell c){B(a)=U(c.v);B(a+1)=U(c.threshold);B(a+2)=U(c.recovery);B(a+3)=U(c.rate);B(a+4)=U(c.adaptation);B(a+5)=U(c.last_current);
+ for(uint k=0;k<8u;k++)B(a+6u+k)=U(c.dendrite[k]);for(uint k=0;k<6u;k++)B(a+14u+k)=U(c.gate[k]);
+ for(uint k=0;k<20u;k++){B(a+20u+2u*k)=U(c.receptor[k]);B(a+21u+2u*k)=U(c.reserve[k]);}
+ B(a+60)=c.transmitters;B(a+61)=c.refractory;B(a+62)=c.fired;}
+float mod_plastic(BNCell c,float delta[BN_C],uint mask){
+    float m=0;
+    if((mask&(1u<<0))!=0u){
+        float x=delta[0]*bn_read_receptor(c,0);
+        m+=x*(.1f);
+    }
+    if((mask&(1u<<2))!=0u){
+        float x=delta[2]*bn_read_receptor(c,2);
+        m+=x*(.6f);
+    }
+    if((mask&(1u<<4))!=0u){
+        float x=delta[4]*bn_read_receptor(c,4);
+        m+=x*(-.2f);
+    }
+    if((mask&(1u<<5))!=0u){
+        float x=delta[5]*bn_read_receptor(c,5);
+        m+=x*(1);
+    }
+    if((mask&(1u<<6))!=0u){
+        float x=delta[6]*bn_read_receptor(c,6);
+        m+=x*(.15f);
+    }
+    if((mask&(1u<<7))!=0u){
+        float x=delta[7]*bn_read_receptor(c,7);
+        m+=x*(.1f);
+    }
+    if((mask&(1u<<8))!=0u){
+        float x=delta[8]*bn_read_receptor(c,8);
+        m+=x*(.3f);
+    }
+    if((mask&(1u<<9))!=0u){
+        float x=delta[9]*bn_read_receptor(c,9);
+        m+=x*(.12f);
+    }
+    if((mask&(1u<<10))!=0u){
+        float x=delta[10]*bn_read_receptor(c,10);
+        m+=x*(.35f);
+    }
+    if((mask&(1u<<11))!=0u){
+        float x=delta[11]*bn_read_receptor(c,11);
+        m+=x*(.1f);
+    }
+    if((mask&(1u<<12))!=0u){
+        float x=delta[12]*bn_read_receptor(c,12);
+        m+=x*(-.2f);
+    }
+    if((mask&(1u<<13))!=0u){
+        float x=delta[13]*bn_read_receptor(c,13);
+        m+=x*(.15f);
+    }
+    if((mask&(1u<<14))!=0u){
+        float x=delta[14]*bn_read_receptor(c,14);
+        m+=x*(-.3f);
+    }
+    if((mask&(1u<<15))!=0u){
+        float x=delta[15]*bn_read_receptor(c,15);
+        m+=x*(.4f);
+    }
+    if((mask&(1u<<16))!=0u){
+        float x=delta[16]*bn_read_receptor(c,16);
+        m+=x*(.15f);
+    }
+    if((mask&(1u<<17))!=0u){
+        float x=delta[17]*bn_read_receptor(c,17);
+        m+=x*(-.45f);
+    }
+    if((mask&(1u<<18))!=0u){
+        float x=delta[18]*bn_read_receptor(c,18);
+        m+=x*(.1f);
+    }
+    if((mask&(1u<<19))!=0u){
+        float x=delta[19]*bn_read_receptor(c,19);
+        m+=x*(-.25f);
+    }
+
+    return clip(m,-1,1);
+}
+
+void main(){uint i=gl_GlobalInvocationID.x;if(i>=100u)return;uint r=i*3u/10u;bool invalid=false;
+ uint pre=B(PREV+i);if(pre>1u||B(LEARNING)>1u)invalid=true;
+ float trace=.90f*F(TRACE+i)+(pre!=0u?.1f:0.f),plastic=F(PLASTIC+i);
+ BNCell c=loadcell(POSTCELL+i*L);float delta[20];for(uint k=0;k<20u;k++)delta[k]=F(DELTA+r*20u+k);
+ if(B(LEARNING)!=0u)plastic=mod_plastic(c,delta,B(MASK+r));
+ if(!finitef(trace)||!finitef(plastic))invalid=true;
+ B(OUT_PREV+i)=pre;B(OUT_TRACE+i)=U(trace);B(OUT_PLASTIC+i)=U(plastic);B(OUT_PREP_INVALID+i)=invalid?1u:0u;
+}

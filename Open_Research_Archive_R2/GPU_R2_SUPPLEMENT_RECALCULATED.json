@@ -1,0 +1,57 @@
+{
+  "combined_mask_rows": 160,
+  "combined_mask_positive_channels": [
+    "ACH",
+    "ADO",
+    "CORT",
+    "DA",
+    "EPI",
+    "GABA",
+    "GLU",
+    "GLY",
+    "HT5",
+    "MEL",
+    "NE",
+    "PRL"
+  ],
+  "single_channel_anchor_rows": 16,
+  "supplemental_positive_channels": [
+    "AEA",
+    "AVP",
+    "DYN",
+    "END",
+    "ENK",
+    "ORX",
+    "OXT",
+    "SP"
+  ],
+  "union_positive_channels": 20,
+  "archived_release_acceptance_source_hash_field_checks_pass": 16,
+  "plasticity_rows": 16,
+  "learning_nonzero_numeric_weight_roots": 6,
+  "signed_zero_weight_changes": 3045,
+  "E_L1": 5.23293344461582,
+  "I_L1": 1.2093753346782545,
+  "locked_unchanged_roots": 8,
+  "archive_integrity": {
+    "r2_gpu_release_ledger": {
+      "sha256": "8451295659f895ed04b2b6eb9e77bc73098d13cdbb244b0411378864ab6cab08",
+      "members": 132,
+      "crc": "PASS",
+      "reviewed_member_matches": 40
+    },
+    "r2_gpu_plasticity": {
+      "sha256": "e293455677a812aeedacabcefe68ef505dbe06f298ce446140d6a54a982e300f",
+      "members": 158,
+      "crc": "PASS",
+      "reviewed_member_matches": 19
+    },
+    "r2_gpu_release_coverage": {
+      "sha256": "4b217f30b9d22d103c20c7ec2afbe0248e5a72aa1404c2c5f39360ddaaffc049",
+      "members": 291,
+      "crc": "PASS",
+      "reviewed_member_matches": 44
+    }
+  },
+  "scope": "historical one-stage diagnostic checks; not full tick"
+}

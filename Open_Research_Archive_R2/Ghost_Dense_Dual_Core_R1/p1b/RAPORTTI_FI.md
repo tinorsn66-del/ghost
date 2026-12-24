@@ -1,0 +1,6 @@
+# P1b – 11 tavun häviötön reittitallennus
+**Tietorakenteen koe läpäisty. Ei integroitu hermoverkkoydin eikä suorituskykymittaus.**
+FP32 w/e tallennetaan bittipatternit sellaisenaan little-endian 8 tavuun; 3-tavuinen kohde/haara/EI: 17+3+1 bittiä, 3 varabittiä nollaksi. Ei kohdistamattomia pointer-casteja, uint8 byte-kopio. 1 600 000 route-tapausta, edustavat FP32 signed-zero ja subnormaalibitit, viereisten tavujen vartija, 4 invalid tapausta, 64-bittinen viimeisen slotin offset 5 499 999 989. 
+14 erillistä v4 checkpointtia (2 alkuperäistä kopioitua juurta ja 12 P1 päätepistettä) ×9900 =138600 slotin w/e-bittien ja kohteen/haaran/EI:n täsmällinen palautus. 108900 B/9900 paikkaa. Testi ei muuta eikä aja verkkoa. Lähde pack11.c ja run.log mukana.
+500m slotin datakoko 5,5 GB (verrattuna 6,0 GB packed12, säästö 0,5 GB; wide16 8,0 GB, säästö2,5 GB). P0:n muu minimi 0,121 GB R=30000; siis ~5,621 GB / 5,235 GiB yhden verkon minimille, ~11,243 GB kahdelle. Ei mahdu nykyiseen RAM-budjettiin turvallisesti. 
+**Seuraava mahdollista vasta erillisessä jatkossa:** 11B aidon CPU:n layout-kernelin bit-exact task-dynamics/EN parity ja mitattu suorituskyky; 8B FP32+implisiittinen reitti vain erikseen aidosti deterministiselle muuttumattomalle graafille. Ei P2-toteutusta. 
